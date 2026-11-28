@@ -9,6 +9,7 @@ import os
 import re
 import math
 import requests
+import time
 from datetime import datetime, timedelta, timezone
 
 # ==================== 配置 ====================
@@ -3417,11 +3418,29 @@ def build_env_gate(data):
     """
     url = ("https://push2.eastmoney.com/api/qt/ulist.np/get?fltt=2"
            "&secids=1.000001,0.399001&fields=f2,f3,f6,f104,f105,f106")
-    try:
-        j = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=12).json()
-        diff = (j.get("data") or {}).get("diff") or []
-    except Exception as e:
-        print(f"  ⚠ 环境闸取数失败：{e}")
+    # 【重试】2026-11-27：355 家涨停那天，14:37 一次超时就被判「禁止开仓」，
+    # 全天空仓——而 GitHub 自己的 schedule 在 19:15/19:54/20:59 都跑成功了，
+    # 说明接口是通的，只是那一刻没返回。把「暂时看不见」当成「真的看不见」，
+    # 代价是错过整个启动日。这里先重试三次（间隔 1.5 秒），三次都失败才降级。
+    diff, _err = [], None
+    for _try in range(3):
+        try:
+            j = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=8).json()
+            diff = (j.get("data") or {}).get("diff") or []
+            if len(diff) >= 2:
+                if _try:
+                    print(f"  ✅ 环境闸第 {_try + 1} 次重试成功")
+                break
+            _err = f"返回不完整(diff={len(diff)})"
+        except Exception as e:
+            _err = str(e)
+            if _try < 2:
+                print(f"  ↻ 环境闸取数失败（第 {_try + 1} 次）：{_err}，1.5 秒后重试")
+                time.sleep(1.5)
+
+    if len(diff) < 2:
+        e = _err or "空响应"
+        print(f"  ⚠ 环境闸三次均失败：{e}")
         # 【安全降级】参考 quant-forge：关键数据缺失一律判「禁止出手 + 零仓位」，
         # 绝不因为拿不到数就当成“没告警”。
         return {"ok": False, "asof": cn_now().strftime("%Y-%m-%d %H:%M"),
