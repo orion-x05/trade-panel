@@ -1074,7 +1074,7 @@
       "maxDrawdown": 0.0006
     }
   ],
-  "last_update": "2026-11-30T22:16:43.479374",
+  "last_update": "2026-12-01T01:17:01.187803",
   "trades": [],
   "market_trend": "neutral",
   "tuned_roles": {
@@ -1506,7 +1506,7 @@
     "active_roles": 1,
     "total_trades": 22,
     "roles_count": 7,
-    "last_update": "2026-11-30T21:11:03.009357"
+    "last_update": "2026-11-30T22:16:43.479374"
   },
   "data_version": 3,
   "theme_history": {
@@ -9845,34 +9845,34 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 4.37 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "ok",
+              "pass": true,
+              "value": "MA20 2.15 / MA60 2.06 · 收 3.48",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "warn",
+              "pass": true,
+              "value": "收 3.48 / 前高 3.16 · 量 0.19×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "no",
+              "pass": false,
+              "value": "5日 +61.9% · 5 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
@@ -9883,14 +9883,37 @@
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 4,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 2,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 9,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.3,
+            "target": 3.9,
+            "stop": 2.09,
+            "atr": 0.21,
+            "upside": 12.0,
+            "downside": -39.9,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 33.33,
+            "idx3": -1.45,
+            "dev": 34.78,
+            "limit": 20.0,
+            "remain": -14.78,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 102.08,
+            "limit10": 100.0,
+            "remain10": -2.08,
+            "risk10": "高",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 100.0,
+            "paozi": false
+          },
+          "passed": 4,
+          "known": 6,
+          "rsi6": 100.0,
+          "price": 3.48
         }
       },
       {
@@ -9928,34 +9951,34 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 2.55 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "ok",
+              "pass": true,
+              "value": "MA20 6.37 / MA60 6.00 · 收 9.45",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "ok",
+              "pass": true,
+              "value": "收 9.45 / 前高 8.59 · 量 1.28×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "no",
+              "pass": false,
+              "value": "5日 +61.3% · 5 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
@@ -9966,14 +9989,37 @@
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 0,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 8,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.29,
+            "target": 10.37,
+            "stop": 6.31,
+            "atr": 0.46,
+            "upside": 9.7,
+            "downside": -33.2,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 33.1,
+            "idx3": -1.45,
+            "dev": 34.55,
+            "limit": 20.0,
+            "remain": -14.55,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 67.0,
+            "limit10": 100.0,
+            "remain10": 33.0,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 70.6,
+            "paozi": false
+          },
+          "passed": 3,
+          "known": 6,
+          "rsi6": 100.0,
+          "price": 9.45
         }
       },
       {
@@ -10011,34 +10057,34 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 2.61 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 6.05 / MA60 6.27 · 收 8.54",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "warn",
+              "pass": true,
+              "value": "收 8.54 / 前高 7.76 · 量 0.07×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "no",
+              "pass": false,
+              "value": "5日 +43.3% · 4 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
@@ -10049,14 +10095,37 @@
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 3,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 7,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.35,
+            "target": 9.53,
+            "stop": 5.73,
+            "atr": 0.5,
+            "upside": 11.6,
+            "downside": -32.9,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 33.23,
+            "idx3": -1.45,
+            "dev": 34.68,
+            "limit": 20.0,
+            "remain": -14.68,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 56.85,
+            "limit10": 100.0,
+            "remain10": 43.15,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 57.6,
+            "paozi": false
+          },
+          "passed": 2,
+          "known": 6,
+          "rsi6": 95.8,
+          "price": 8.54
         }
       },
       {
@@ -10094,34 +10163,34 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 12.74 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 4.35 / MA60 4.59 · 收 5.30",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "ok",
+              "pass": true,
+              "value": "收 5.30 / 前高 4.82 · 量 1.32×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "warn",
+              "pass": true,
+              "value": "5日 +32.8% · 3 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
@@ -10132,14 +10201,37 @@
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 3,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 9,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.5,
+            "target": 6.02,
+            "stop": 3.87,
+            "atr": 0.36,
+            "upside": 13.6,
+            "downside": -27.0,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 33.17,
+            "idx3": -1.45,
+            "dev": 34.62,
+            "limit": 20.0,
+            "remain": -14.62,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 32.68,
+            "limit10": 100.0,
+            "remain10": 67.32,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 35.5,
+            "paozi": false
+          },
+          "passed": 3,
+          "known": 6,
+          "rsi6": 97.4,
+          "price": 5.3
         }
       },
       {
@@ -10177,34 +10269,34 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 2.70 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 32.14 / MA60 43.49 · 收 34.58",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "no",
+              "pass": false,
+              "value": "收 34.58 / 前高 36.52 · 量 1.74×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "ok",
+              "pass": true,
+              "value": "5日 +12.4% · 2 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
@@ -10215,14 +10307,37 @@
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 3,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 8,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.65,
+            "target": 38.92,
+            "stop": 27.88,
+            "atr": 2.17,
+            "upside": 12.6,
+            "downside": -19.4,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 21.98,
+            "idx3": -1.45,
+            "dev": 23.43,
+            "limit": 20.0,
+            "remain": -3.43,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 13.61,
+            "limit10": 100.0,
+            "remain10": 86.39,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 12.5,
+            "paozi": false
+          },
+          "passed": 3,
+          "known": 6,
+          "rsi6": 76.3,
+          "price": 34.58
         }
       },
       {
@@ -10260,34 +10375,34 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 12.64 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 12.35 / MA60 12.46 · 收 16.80",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "warn",
+              "pass": true,
+              "value": "收 16.80 / 前高 15.27 · 量 0.07×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "warn",
+              "pass": true,
+              "value": "5日 +25.8% · 3 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
@@ -10298,14 +10413,37 @@
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 3,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 8,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.46,
+            "target": 18.79,
+            "stop": 12.43,
+            "atr": 1.0,
+            "upside": 11.9,
+            "downside": -26.0,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 33.12,
+            "idx3": -1.45,
+            "dev": 34.57,
+            "limit": 20.0,
+            "remain": -14.57,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 56.52,
+            "limit10": 100.0,
+            "remain10": 43.48,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 56.4,
+            "paozi": false
+          },
+          "passed": 2,
+          "known": 6,
+          "rsi6": 76.9,
+          "price": 16.8
         }
       },
       {
@@ -10343,34 +10481,34 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 10.34 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 31.37 / MA60 34.13 · 收 46.38",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "warn",
+              "pass": true,
+              "value": "收 46.38 / 前高 38.65 · 量 0.68×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "no",
+              "pass": false,
+              "value": "5日 +71.3% · 2 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
@@ -10381,14 +10519,37 @@
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 6,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.38,
+            "target": 53.38,
+            "stop": 28.13,
+            "atr": 3.5,
+            "upside": 15.1,
+            "downside": -39.3,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 63.31,
+            "idx3": -1.45,
+            "dev": 64.76,
+            "limit": 30.0,
+            "remain": -34.76,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥30%（创业板/科创板）",
+            "dev10": 58.95,
+            "limit10": 100.0,
+            "remain10": 41.05,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 61.5,
+            "paozi": false
+          },
+          "passed": 2,
+          "known": 6,
+          "rsi6": 94.3,
+          "price": 46.38
         }
       },
       {
@@ -10426,34 +10587,34 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 3.52 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "no",
+              "pass": false,
+              "value": "MA20 12.87 / MA60 14.52 · 收 11.56",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "no",
+              "pass": false,
+              "value": "收 11.56 / 前高 16.50 · 量 0.25×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "ok",
+              "pass": true,
+              "value": "5日 +5.5% · 2 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
@@ -10464,14 +10625,37 @@
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 6,
+          "max_points": 12,
+          "rr": {
+            "ratio": 2.13,
+            "target": 16.5,
+            "stop": 9.24,
+            "atr": 1.16,
+            "upside": 42.7,
+            "downside": -20.1,
+            "ok": true
+          },
+          "abnormal": {
+            "dev3": 21.81,
+            "idx3": -1.45,
+            "dev": 23.26,
+            "limit": 20.0,
+            "remain": -3.26,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": -17.8,
+            "limit10": 100.0,
+            "remain10": 117.8,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": -19.4,
+            "paozi": false
+          },
+          "passed": 3,
+          "known": 6,
+          "rsi6": 67.6,
+          "price": 11.56
         }
       },
       {
@@ -10509,34 +10693,34 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 14.36 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 21.78 / MA60 23.09 · 收 25.37",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "warn",
+              "pass": true,
+              "value": "收 25.37 / 前高 24.60 · 量 0.14×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "warn",
+              "pass": true,
+              "value": "5日 +26.8% · 3 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
@@ -10547,14 +10731,37 @@
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 7,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.49,
+            "target": 28.72,
+            "stop": 18.54,
+            "atr": 1.67,
+            "upside": 13.2,
+            "downside": -26.9,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 33.18,
+            "idx3": -1.45,
+            "dev": 34.63,
+            "limit": 20.0,
+            "remain": -14.63,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 21.15,
+            "limit10": 100.0,
+            "remain10": 78.85,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 21.3,
+            "paozi": false
+          },
+          "passed": 2,
+          "known": 6,
+          "rsi6": 83.0,
+          "price": 25.37
         }
       },
       {
@@ -10592,34 +10799,34 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 11.73 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "ok",
+              "pass": true,
+              "value": "MA20 7.35 / MA60 7.12 · 收 10.08",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "warn",
+              "pass": true,
+              "value": "收 10.08 / 前高 9.16 · 量 0.11×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "warn",
+              "pass": true,
+              "value": "5日 +26.2% · 2 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
@@ -10630,14 +10837,37 @@
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 8,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.46,
+            "target": 11.16,
+            "stop": 7.75,
+            "atr": 0.54,
+            "upside": 10.7,
+            "downside": -23.1,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 18.03,
+            "idx3": -1.45,
+            "dev": 19.48,
+            "limit": 20.0,
+            "remain": 0.52,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 54.57,
+            "limit10": 100.0,
+            "remain10": 45.43,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 51.1,
+            "paozi": false
+          },
+          "passed": 3,
+          "known": 6,
+          "rsi6": 88.1,
+          "price": 10.08
         }
       },
       {
@@ -10675,34 +10905,34 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 52.15 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "ok",
+              "pass": true,
+              "value": "MA20 15.35 / MA60 14.43 · 收 22.99",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "warn",
+              "pass": true,
+              "value": "收 22.99 / 前高 20.90 · 量 0.08×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "no",
+              "pass": false,
+              "value": "5日 +38.1% · 2 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
@@ -10713,14 +10943,37 @@
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 7,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.5,
+            "target": 26.36,
+            "stop": 16.19,
+            "atr": 1.68,
+            "upside": 14.7,
+            "downside": -29.6,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 28.29,
+            "idx3": -1.45,
+            "dev": 29.74,
+            "limit": 20.0,
+            "remain": -9.74,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 69.75,
+            "limit10": 100.0,
+            "remain10": 30.25,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 104.2,
+            "paozi": false
+          },
+          "passed": 3,
+          "known": 6,
+          "rsi6": 90.4,
+          "price": 22.99
         }
       },
       {
@@ -10758,34 +11011,34 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 2.36 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 20.64 / MA60 22.32 · 收 24.28",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "warn",
+              "pass": true,
+              "value": "收 24.28 / 前高 22.17 · 量 0.17×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "ok",
+              "pass": true,
+              "value": "5日 +19.0% · 3 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
@@ -10796,14 +11049,37 @@
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 8,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.47,
+            "target": 27.47,
+            "stop": 17.44,
+            "atr": 1.59,
+            "upside": 13.1,
+            "downside": -28.2,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 33.11,
+            "idx3": -1.45,
+            "dev": 34.56,
+            "limit": 20.0,
+            "remain": -14.56,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 27.72,
+            "limit10": 100.0,
+            "remain10": 72.28,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 26.5,
+            "paozi": false
+          },
+          "passed": 3,
+          "known": 6,
+          "rsi6": 72.0,
+          "price": 24.28
         }
       },
       {
@@ -10841,34 +11117,34 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 4.83 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 3.46 / MA60 3.58 · 收 4.73",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "warn",
+              "pass": true,
+              "value": "收 4.73 / 前高 4.30 · 量 0.08×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "warn",
+              "pass": true,
+              "value": "5日 +27.8% · 3 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
@@ -10879,14 +11155,37 @@
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 7,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.45,
+            "target": 5.3,
+            "stop": 3.47,
+            "atr": 0.28,
+            "upside": 12.0,
+            "downside": -26.6,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 33.24,
+            "idx3": -1.45,
+            "dev": 34.69,
+            "limit": 20.0,
+            "remain": -14.69,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 55.47,
+            "limit10": 100.0,
+            "remain10": 44.53,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 62.0,
+            "paozi": false
+          },
+          "passed": 2,
+          "known": 6,
+          "rsi6": 87.5,
+          "price": 4.73
         }
       },
       {
@@ -10924,34 +11223,34 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "warn",
+              "pass": true,
+              "value": "5 日均额 1.87 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 8.28 / MA60 8.74 · 收 10.44",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "warn",
+              "pass": true,
+              "value": "收 10.44 / 前高 8.76 · 量 0.88×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "no",
+              "pass": false,
+              "value": "5日 +35.4% · 2 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
@@ -10962,14 +11261,37 @@
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
+          "points": 5,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.38,
+            "target": 11.72,
+            "stop": 7.06,
+            "atr": 0.64,
+            "upside": 12.2,
+            "downside": -32.4,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 45.0,
+            "idx3": -1.45,
+            "dev": 46.45,
+            "limit": 30.0,
+            "remain": -16.45,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥30%（创业板/科创板）",
+            "dev10": 31.51,
+            "limit10": 100.0,
+            "remain10": 68.49,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 28.9,
+            "paozi": false
+          },
           "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "known": 6,
+          "rsi6": 86.4,
+          "price": 10.44
         }
       },
       {
@@ -11007,34 +11329,34 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 3.85 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 14.41 / MA60 16.14 · 收 17.57",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "warn",
+              "pass": true,
+              "value": "收 17.57 / 前高 15.97 · 量 0.38×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "ok",
+              "pass": true,
+              "value": "5日 +16.8% · 3 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
@@ -11045,14 +11367,37 @@
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 8,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.52,
+            "target": 19.87,
+            "stop": 13.16,
+            "atr": 1.15,
+            "upside": 13.1,
+            "downside": -25.1,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 33.11,
+            "idx3": -1.45,
+            "dev": 34.56,
+            "limit": 20.0,
+            "remain": -14.56,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 33.73,
+            "limit10": 100.0,
+            "remain10": 66.27,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 26.9,
+            "paozi": false
+          },
+          "passed": 3,
+          "known": 6,
+          "rsi6": 72.4,
+          "price": 17.57
         }
       },
       {
@@ -11090,34 +11435,34 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 7.43 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 56.77 / MA60 65.38 · 收 59.97",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "no",
+              "pass": false,
+              "value": "收 59.97 / 前高 69.73 · 量 1.03×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "ok",
+              "pass": true,
+              "value": "5日 +12.0% · 2 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
@@ -11128,14 +11473,37 @@
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 7,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.86,
+            "target": 69.73,
+            "stop": 48.56,
+            "atr": 4.5,
+            "upside": 16.3,
+            "downside": -19.0,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 17.47,
+            "idx3": -1.45,
+            "dev": 18.92,
+            "limit": 20.0,
+            "remain": 1.08,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 10.32,
+            "limit10": 100.0,
+            "remain10": 89.68,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 15.5,
+            "paozi": false
+          },
+          "passed": 3,
+          "known": 6,
+          "rsi6": 73.7,
+          "price": 59.97
         }
       },
       {
@@ -11173,34 +11541,34 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "warn",
+              "pass": true,
+              "value": "5 日均额 1.17 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 6.01 / MA60 6.39 · 收 6.49",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "warn",
+              "pass": true,
+              "value": "收 6.49 / 前高 6.44 · 量 3.03×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "ok",
+              "pass": true,
+              "value": "5日 +16.3% · 2 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
@@ -11211,14 +11579,37 @@
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 7,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.48,
+            "target": 7.07,
+            "stop": 5.28,
+            "atr": 0.29,
+            "upside": 8.9,
+            "downside": -18.6,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 21.08,
+            "idx3": -1.45,
+            "dev": 22.53,
+            "limit": 20.0,
+            "remain": -2.53,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 11.8,
+            "limit10": 100.0,
+            "remain10": 88.2,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 5.7,
+            "paozi": false
+          },
+          "passed": 2,
+          "known": 6,
+          "rsi6": 83.8,
+          "price": 6.49
         }
       },
       {
@@ -11256,34 +11647,34 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 13.28 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "ok",
+              "pass": true,
+              "value": "MA20 49.54 / MA60 48.64 · 收 53.70",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "no",
+              "pass": false,
+              "value": "收 53.70 / 前高 56.17 · 量 1.16×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "ok",
+              "pass": true,
+              "value": "5日 +17.4% · 2 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
@@ -11294,14 +11685,37 @@
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 8,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.72,
+            "target": 60.86,
+            "stop": 43.7,
+            "atr": 3.58,
+            "upside": 13.3,
+            "downside": -18.6,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 19.63,
+            "idx3": -1.45,
+            "dev": 21.08,
+            "limit": 20.0,
+            "remain": -1.08,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 13.56,
+            "limit10": 100.0,
+            "remain10": 86.44,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 8.4,
+            "paozi": false
+          },
+          "passed": 4,
+          "known": 6,
+          "rsi6": 79.4,
+          "price": 53.7
         }
       },
       {
@@ -11339,34 +11753,34 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 9.90 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 28.30 / MA60 30.43 · 收 33.18",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "no",
+              "pass": false,
+              "value": "收 33.18 / 前高 33.37 · 量 1.52×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "warn",
+              "pass": true,
+              "value": "5日 +27.6% · 1 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
@@ -11377,14 +11791,37 @@
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 6,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.6,
+            "target": 38.7,
+            "stop": 23.94,
+            "atr": 2.76,
+            "upside": 16.6,
+            "downside": -27.8,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 32.93,
+            "idx3": -1.45,
+            "dev": 34.38,
+            "limit": 30.0,
+            "remain": -4.38,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥30%（创业板/科创板）",
+            "dev10": 14.29,
+            "limit10": 100.0,
+            "remain10": 85.71,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 23.9,
+            "paozi": false
+          },
+          "passed": 2,
+          "known": 6,
+          "rsi6": 82.6,
+          "price": 33.18
         }
       },
       {
@@ -11422,34 +11859,34 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 3.56 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "ok",
+              "pass": true,
+              "value": "MA20 27.71 / MA60 27.10 · 收 36.47",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "ok",
+              "pass": true,
+              "value": "收 36.47 / 前高 31.00 · 量 1.83×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "no",
+              "pass": false,
+              "value": "5日 +50.6% · 1 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
@@ -11460,14 +11897,37 @@
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 8,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.5,
+            "target": 42.48,
+            "stop": 24.48,
+            "atr": 3.0,
+            "upside": 16.5,
+            "downside": -32.9,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 39.3,
+            "idx3": -1.45,
+            "dev": 40.75,
+            "limit": 30.0,
+            "remain": -10.75,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥30%（创业板/科创板）",
+            "dev10": 36.54,
+            "limit10": 100.0,
+            "remain10": 63.46,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 39.0,
+            "paozi": false
+          },
+          "passed": 4,
+          "known": 6,
+          "rsi6": 85.9,
+          "price": 36.47
         }
       },
       {
@@ -11968,185 +12428,185 @@
     ],
     "lhb": {
       "ok": true,
-      "asof": "2026-11-27",
+      "asof": "2026-11-30",
       "count": 80,
       "rows": [
         {
-          "code": "300502",
-          "name": "新易盛",
-          "chg": 20.0,
-          "price": 226.84,
-          "net": 6.28,
-          "buy": 25.58,
-          "sell": 19.3,
-          "deal_amt": 44.88,
-          "explain": "2家机构买入，成功率27.76%",
-          "inst": true,
-          "d1": null,
-          "d2": null,
-          "d5": null
-        },
-        {
-          "code": "300666",
-          "name": "江丰电子",
-          "chg": 20.0,
-          "price": 209.03,
-          "net": 5.01,
-          "buy": 7.59,
-          "sell": 2.58,
-          "deal_amt": 10.17,
-          "explain": "3家机构买入，成功率37.83%",
-          "inst": true,
-          "d1": null,
-          "d2": null,
-          "d5": null
-        },
-        {
-          "code": "300604",
-          "name": "长川科技",
-          "chg": 20.0,
-          "price": 200.62,
-          "net": 4.44,
-          "buy": 11.86,
-          "sell": 7.41,
-          "deal_amt": 19.27,
-          "explain": "3家机构买入，成功率37.31%",
-          "inst": true,
-          "d1": null,
-          "d2": null,
-          "d5": null
-        },
-        {
-          "code": "002242",
-          "name": "九阳股份",
-          "chg": 0.6,
-          "price": 42.15,
-          "net": 3.63,
-          "buy": 11.97,
-          "sell": 8.34,
-          "deal_amt": 20.32,
-          "explain": "3家机构买入，成功率32.54%",
-          "inst": true,
-          "d1": null,
-          "d2": null,
-          "d5": null
-        },
-        {
-          "code": "301396",
-          "name": "宏景科技",
-          "chg": 20.0,
-          "price": 115.45,
-          "net": 3.39,
-          "buy": 7.65,
-          "sell": 4.26,
-          "deal_amt": 11.91,
-          "explain": "4家机构买入，成功率37.54%",
-          "inst": true,
-          "d1": null,
-          "d2": null,
-          "d5": null
-        },
-        {
-          "code": "300324",
-          "name": "旋极信息",
-          "chg": 20.04,
-          "price": 6.05,
-          "net": 2.81,
-          "buy": 6.31,
-          "sell": 3.5,
-          "deal_amt": 9.8,
-          "explain": "买一主买，成功率35.58%",
-          "inst": false,
-          "d1": null,
-          "d2": null,
-          "d5": null
-        },
-        {
-          "code": "688313",
-          "name": "仕佳光子",
+          "code": "300339",
+          "name": "润和软件",
           "chg": 20.01,
-          "price": 87.22,
-          "net": 2.19,
-          "buy": 6.6,
-          "sell": 4.41,
-          "deal_amt": 11.01,
-          "explain": "1家机构买入，成功率38.15%",
+          "price": 41.63,
+          "net": 6.66,
+          "buy": 11.48,
+          "sell": 4.81,
+          "deal_amt": 16.29,
+          "explain": "2家机构买入，成功率39.66%",
           "inst": true,
           "d1": null,
           "d2": null,
           "d5": null
         },
         {
-          "code": "301282",
-          "name": "金禄电子",
-          "chg": 18.07,
-          "price": 41.3,
-          "net": 1.91,
-          "buy": 5.39,
-          "sell": 3.48,
-          "deal_amt": 8.88,
-          "explain": "2家机构买入，成功率40.66%",
+          "code": "002261",
+          "name": "拓维信息",
+          "chg": 10.02,
+          "price": 25.37,
+          "net": 6.12,
+          "buy": 10.83,
+          "sell": 4.71,
+          "deal_amt": 15.54,
+          "explain": "1家机构买入，成功率40.55%",
           "inst": true,
           "d1": null,
           "d2": null,
           "d5": null
         },
         {
-          "code": "123255",
-          "name": "鼎龙转债",
+          "code": "600498",
+          "name": "烽火通信",
+          "chg": 10.01,
+          "price": 30.0,
+          "net": 4.05,
+          "buy": 13.37,
+          "sell": 9.33,
+          "deal_amt": 22.7,
+          "explain": "上海资金买入，成功率39.95%",
+          "inst": false,
+          "d1": null,
+          "d2": null,
+          "d5": null
+        },
+        {
+          "code": "688820",
+          "name": "盛合晶微",
           "chg": 20.0,
-          "price": 286.8,
-          "net": 0.72,
-          "buy": 5.87,
-          "sell": 5.15,
-          "deal_amt": 11.02,
-          "explain": "",
+          "price": 145.58,
+          "net": 3.47,
+          "buy": 14.6,
+          "sell": 11.12,
+          "deal_amt": 25.72,
+          "explain": "上海资金买入，成功率38.34%",
           "inst": false,
           "d1": null,
           "d2": null,
           "d5": null
         },
         {
-          "code": "600410",
-          "name": "华胜天成",
-          "chg": 10.0,
-          "price": 20.9,
-          "net": 0.69,
-          "buy": 11.56,
-          "sell": 10.87,
-          "deal_amt": 22.42,
-          "explain": "普通席位买入，成功率25.23%",
+          "code": "000158",
+          "name": "常山北明",
+          "chg": 10.02,
+          "price": 16.8,
+          "net": 3.19,
+          "buy": 4.21,
+          "sell": 1.03,
+          "deal_amt": 5.24,
+          "explain": "1家机构买入，成功率41.40%",
+          "inst": true,
+          "d1": null,
+          "d2": null,
+          "d5": null
+        },
+        {
+          "code": "002081",
+          "name": "金螳螂",
+          "chg": 9.96,
+          "price": 5.3,
+          "net": 2.78,
+          "buy": 7.58,
+          "sell": 4.8,
+          "deal_amt": 12.37,
+          "explain": "1家机构买入，成功率50.40%",
+          "inst": true,
+          "d1": null,
+          "d2": null,
+          "d5": null
+        },
+        {
+          "code": "301316",
+          "name": "慧博云通",
+          "chg": 20.0,
+          "price": 46.38,
+          "net": 2.6,
+          "buy": 6.53,
+          "sell": 3.93,
+          "deal_amt": 10.46,
+          "explain": "2家机构买入，成功率38.33%",
+          "inst": true,
+          "d1": null,
+          "d2": null,
+          "d5": null
+        },
+        {
+          "code": "300843",
+          "name": "胜蓝股份",
+          "chg": 20.0,
+          "price": 109.87,
+          "net": 2.36,
+          "buy": 7.37,
+          "sell": 5.01,
+          "deal_amt": 12.38,
+          "explain": "3家机构买入，成功率36.76%",
+          "inst": true,
+          "d1": null,
+          "d2": null,
+          "d5": null
+        },
+        {
+          "code": "300115",
+          "name": "长盈精密",
+          "chg": 20.0,
+          "price": 29.22,
+          "net": 2.0,
+          "buy": 6.41,
+          "sell": 4.41,
+          "deal_amt": 10.82,
+          "explain": "1家机构买入，成功率40.96%",
+          "inst": true,
+          "d1": null,
+          "d2": null,
+          "d5": null
+        },
+        {
+          "code": "688195",
+          "name": "腾景科技",
+          "chg": 20.0,
+          "price": 122.81,
+          "net": 1.52,
+          "buy": 4.98,
+          "sell": 3.47,
+          "deal_amt": 8.45,
+          "explain": "1家机构买入，成功率37.33%",
+          "inst": true,
+          "d1": null,
+          "d2": null,
+          "d5": null
+        },
+        {
+          "code": "600715",
+          "name": "文投控股",
+          "chg": 10.18,
+          "price": 3.03,
+          "net": 1.47,
+          "buy": 3.18,
+          "sell": 1.71,
+          "deal_amt": 4.89,
+          "explain": "普通席位买入，成功率39.92%",
           "inst": false,
           "d1": null,
           "d2": null,
           "d5": null
         },
         {
-          "code": "002771",
-          "name": "真视通",
-          "chg": 7.65,
-          "price": 21.1,
-          "net": 0.59,
-          "buy": 1.92,
-          "sell": 1.33,
-          "deal_amt": 3.24,
-          "explain": "普通席位买入，成功率38.63%",
-          "inst": false,
-          "d1": null,
-          "d2": null,
-          "d5": null
-        },
-        {
-          "code": "601091",
-          "name": "沈鼓集团",
-          "chg": 4.53,
-          "price": 17.31,
-          "net": 0.43,
-          "buy": 0.96,
-          "sell": 0.54,
-          "deal_amt": 1.5,
-          "explain": "普通席位买入，成功率37.77%",
-          "inst": false,
+          "code": "002086",
+          "name": "东方海洋",
+          "chg": 4.61,
+          "price": 4.54,
+          "net": 1.41,
+          "buy": 3.84,
+          "sell": 2.43,
+          "deal_amt": 6.26,
+          "explain": "1家机构买入，成功率32.33%",
+          "inst": true,
           "d1": null,
           "d2": null,
           "d5": null
@@ -12154,181 +12614,181 @@
       ],
       "top_net": [
         {
-          "code": "300502",
-          "name": "新易盛",
-          "chg": 20.0,
-          "price": 226.84,
-          "net": 6.28,
-          "buy": 25.58,
-          "sell": 19.3,
-          "deal_amt": 44.88,
-          "explain": "2家机构买入，成功率27.76%",
-          "inst": true,
-          "d1": null,
-          "d2": null,
-          "d5": null
-        },
-        {
-          "code": "300666",
-          "name": "江丰电子",
-          "chg": 20.0,
-          "price": 209.03,
-          "net": 5.01,
-          "buy": 7.59,
-          "sell": 2.58,
-          "deal_amt": 10.17,
-          "explain": "3家机构买入，成功率37.83%",
-          "inst": true,
-          "d1": null,
-          "d2": null,
-          "d5": null
-        },
-        {
-          "code": "300604",
-          "name": "长川科技",
-          "chg": 20.0,
-          "price": 200.62,
-          "net": 4.44,
-          "buy": 11.86,
-          "sell": 7.41,
-          "deal_amt": 19.27,
-          "explain": "3家机构买入，成功率37.31%",
-          "inst": true,
-          "d1": null,
-          "d2": null,
-          "d5": null
-        },
-        {
-          "code": "002242",
-          "name": "九阳股份",
-          "chg": 0.6,
-          "price": 42.15,
-          "net": 3.63,
-          "buy": 11.97,
-          "sell": 8.34,
-          "deal_amt": 20.32,
-          "explain": "3家机构买入，成功率32.54%",
-          "inst": true,
-          "d1": null,
-          "d2": null,
-          "d5": null
-        },
-        {
-          "code": "301396",
-          "name": "宏景科技",
-          "chg": 20.0,
-          "price": 115.45,
-          "net": 3.39,
-          "buy": 7.65,
-          "sell": 4.26,
-          "deal_amt": 11.91,
-          "explain": "4家机构买入，成功率37.54%",
-          "inst": true,
-          "d1": null,
-          "d2": null,
-          "d5": null
-        },
-        {
-          "code": "300324",
-          "name": "旋极信息",
-          "chg": 20.04,
-          "price": 6.05,
-          "net": 2.81,
-          "buy": 6.31,
-          "sell": 3.5,
-          "deal_amt": 9.8,
-          "explain": "买一主买，成功率35.58%",
-          "inst": false,
-          "d1": null,
-          "d2": null,
-          "d5": null
-        },
-        {
-          "code": "688313",
-          "name": "仕佳光子",
+          "code": "300339",
+          "name": "润和软件",
           "chg": 20.01,
-          "price": 87.22,
-          "net": 2.19,
-          "buy": 6.6,
-          "sell": 4.41,
-          "deal_amt": 11.01,
-          "explain": "1家机构买入，成功率38.15%",
+          "price": 41.63,
+          "net": 6.66,
+          "buy": 11.48,
+          "sell": 4.81,
+          "deal_amt": 16.29,
+          "explain": "2家机构买入，成功率39.66%",
           "inst": true,
           "d1": null,
           "d2": null,
           "d5": null
         },
         {
-          "code": "301282",
-          "name": "金禄电子",
-          "chg": 18.07,
-          "price": 41.3,
-          "net": 1.91,
-          "buy": 5.39,
-          "sell": 3.48,
-          "deal_amt": 8.88,
-          "explain": "2家机构买入，成功率40.66%",
+          "code": "002261",
+          "name": "拓维信息",
+          "chg": 10.02,
+          "price": 25.37,
+          "net": 6.12,
+          "buy": 10.83,
+          "sell": 4.71,
+          "deal_amt": 15.54,
+          "explain": "1家机构买入，成功率40.55%",
           "inst": true,
           "d1": null,
           "d2": null,
           "d5": null
         },
         {
-          "code": "123255",
-          "name": "鼎龙转债",
+          "code": "600498",
+          "name": "烽火通信",
+          "chg": 10.01,
+          "price": 30.0,
+          "net": 4.05,
+          "buy": 13.37,
+          "sell": 9.33,
+          "deal_amt": 22.7,
+          "explain": "上海资金买入，成功率39.95%",
+          "inst": false,
+          "d1": null,
+          "d2": null,
+          "d5": null
+        },
+        {
+          "code": "688820",
+          "name": "盛合晶微",
           "chg": 20.0,
-          "price": 286.8,
-          "net": 0.72,
-          "buy": 5.87,
-          "sell": 5.15,
-          "deal_amt": 11.02,
-          "explain": "",
+          "price": 145.58,
+          "net": 3.47,
+          "buy": 14.6,
+          "sell": 11.12,
+          "deal_amt": 25.72,
+          "explain": "上海资金买入，成功率38.34%",
           "inst": false,
           "d1": null,
           "d2": null,
           "d5": null
         },
         {
-          "code": "600410",
-          "name": "华胜天成",
-          "chg": 10.0,
-          "price": 20.9,
-          "net": 0.69,
-          "buy": 11.56,
-          "sell": 10.87,
-          "deal_amt": 22.42,
-          "explain": "普通席位买入，成功率25.23%",
+          "code": "000158",
+          "name": "常山北明",
+          "chg": 10.02,
+          "price": 16.8,
+          "net": 3.19,
+          "buy": 4.21,
+          "sell": 1.03,
+          "deal_amt": 5.24,
+          "explain": "1家机构买入，成功率41.40%",
+          "inst": true,
+          "d1": null,
+          "d2": null,
+          "d5": null
+        },
+        {
+          "code": "002081",
+          "name": "金螳螂",
+          "chg": 9.96,
+          "price": 5.3,
+          "net": 2.78,
+          "buy": 7.58,
+          "sell": 4.8,
+          "deal_amt": 12.37,
+          "explain": "1家机构买入，成功率50.40%",
+          "inst": true,
+          "d1": null,
+          "d2": null,
+          "d5": null
+        },
+        {
+          "code": "301316",
+          "name": "慧博云通",
+          "chg": 20.0,
+          "price": 46.38,
+          "net": 2.6,
+          "buy": 6.53,
+          "sell": 3.93,
+          "deal_amt": 10.46,
+          "explain": "2家机构买入，成功率38.33%",
+          "inst": true,
+          "d1": null,
+          "d2": null,
+          "d5": null
+        },
+        {
+          "code": "300843",
+          "name": "胜蓝股份",
+          "chg": 20.0,
+          "price": 109.87,
+          "net": 2.36,
+          "buy": 7.37,
+          "sell": 5.01,
+          "deal_amt": 12.38,
+          "explain": "3家机构买入，成功率36.76%",
+          "inst": true,
+          "d1": null,
+          "d2": null,
+          "d5": null
+        },
+        {
+          "code": "300115",
+          "name": "长盈精密",
+          "chg": 20.0,
+          "price": 29.22,
+          "net": 2.0,
+          "buy": 6.41,
+          "sell": 4.41,
+          "deal_amt": 10.82,
+          "explain": "1家机构买入，成功率40.96%",
+          "inst": true,
+          "d1": null,
+          "d2": null,
+          "d5": null
+        },
+        {
+          "code": "688195",
+          "name": "腾景科技",
+          "chg": 20.0,
+          "price": 122.81,
+          "net": 1.52,
+          "buy": 4.98,
+          "sell": 3.47,
+          "deal_amt": 8.45,
+          "explain": "1家机构买入，成功率37.33%",
+          "inst": true,
+          "d1": null,
+          "d2": null,
+          "d5": null
+        },
+        {
+          "code": "600715",
+          "name": "文投控股",
+          "chg": 10.18,
+          "price": 3.03,
+          "net": 1.47,
+          "buy": 3.18,
+          "sell": 1.71,
+          "deal_amt": 4.89,
+          "explain": "普通席位买入，成功率39.92%",
           "inst": false,
           "d1": null,
           "d2": null,
           "d5": null
         },
         {
-          "code": "002771",
-          "name": "真视通",
-          "chg": 7.65,
-          "price": 21.1,
-          "net": 0.59,
-          "buy": 1.92,
-          "sell": 1.33,
-          "deal_amt": 3.24,
-          "explain": "普通席位买入，成功率38.63%",
-          "inst": false,
-          "d1": null,
-          "d2": null,
-          "d5": null
-        },
-        {
-          "code": "601091",
-          "name": "沈鼓集团",
-          "chg": 4.53,
-          "price": 17.31,
-          "net": 0.43,
-          "buy": 0.96,
-          "sell": 0.54,
-          "deal_amt": 1.5,
-          "explain": "普通席位买入，成功率37.77%",
-          "inst": false,
+          "code": "002086",
+          "name": "东方海洋",
+          "chg": 4.61,
+          "price": 4.54,
+          "net": 1.41,
+          "buy": 3.84,
+          "sell": 2.43,
+          "deal_amt": 6.26,
+          "explain": "1家机构买入，成功率32.33%",
+          "inst": true,
           "d1": null,
           "d2": null,
           "d5": null
@@ -13619,22 +14079,22 @@
         "ref": null
       },
       {
-        "code": "300502",
-        "name": "新易盛",
+        "code": "300339",
+        "name": "润和软件",
         "basis": "龙虎榜净买",
-        "ref": 226.84
+        "ref": 41.63
       },
       {
-        "code": "300666",
-        "name": "江丰电子",
+        "code": "002261",
+        "name": "拓维信息",
         "basis": "龙虎榜净买",
-        "ref": 209.03
+        "ref": 25.37
       },
       {
-        "code": "300604",
-        "name": "长川科技",
+        "code": "600498",
+        "name": "烽火通信",
         "basis": "龙虎榜净买",
-        "ref": 200.62
+        "ref": 30.0
       }
     ],
     "mood": {
@@ -13659,9 +14119,9 @@
         "汉鑫科技（IT服务Ⅱ 后排，龙头 常山北明 3 板）",
         "慧博云通（IT服务Ⅱ 后排，龙头 常山北明 3 板）",
         "浙大网新（IT服务Ⅱ 后排，龙头 常山北明 3 板）",
-        "龙虎榜净买 新易盛（机构） +6.28 亿",
-        "龙虎榜净买 江丰电子（机构） +5.01 亿",
-        "龙虎榜净买 长川科技（机构） +4.44 亿"
+        "龙虎榜净买 润和软件（机构） +6.66 亿",
+        "龙虎榜净买 拓维信息（机构） +6.12 亿",
+        "龙虎榜净买 烽火通信 +4.05 亿"
       ],
       "invalid": "若明日涨停数跌破 53 家，或最高标断板，则本预期作废"
     }
@@ -14547,189 +15007,261 @@
         "ok": false,
         "note": "预期分歧 → 最高板 6（昨 6）"
       }
+    },
+    "2026-11-30": {
+      "expect": {
+        "dir": "谨慎",
+        "why": [
+          "首板晋级率 15.6%（<25%），接力效应弱",
+          "最高标 5 板，空间由它决定，断板则梯队塌",
+          "打板溢价：昨日涨停股今日均 +6.97%（401 只）",
+          "主线：汽车零部15家、通用设备12家、IT服务Ⅱ11家"
+        ],
+        "watch": [
+          "汉鑫科技（IT服务Ⅱ 后排，龙头 常山北明 3 板）",
+          "慧博云通（IT服务Ⅱ 后排，龙头 常山北明 3 板）",
+          "浙大网新（IT服务Ⅱ 后排，龙头 常山北明 3 板）",
+          "龙虎榜净买 润和软件（机构） +6.66 亿",
+          "龙虎榜净买 拓维信息（机构） +6.12 亿",
+          "龙虎榜净买 烽火通信 +4.05 亿"
+        ],
+        "invalid": "若明日涨停数跌破 53 家，或最高标断板，则本预期作废"
+      },
+      "mood": {
+        "n_zt": 106,
+        "max_lb": 5,
+        "boom": 136,
+        "boom_rate": 42.5,
+        "rate_1to2": 15.6,
+        "rate_2to3": 40.9,
+        "stage": "亢奋",
+        "emoji": "🔥"
+      },
+      "watch": [
+        {
+          "code": "920092",
+          "name": "汉鑫科技",
+          "basis": "后排二波",
+          "ref": null
+        },
+        {
+          "code": "301316",
+          "name": "慧博云通",
+          "basis": "后排二波",
+          "ref": null
+        },
+        {
+          "code": "600797",
+          "name": "浙大网新",
+          "basis": "后排二波",
+          "ref": null
+        },
+        {
+          "code": "300339",
+          "name": "润和软件",
+          "basis": "龙虎榜净买",
+          "ref": 41.63
+        },
+        {
+          "code": "002261",
+          "name": "拓维信息",
+          "basis": "龙虎榜净买",
+          "ref": 25.37
+        },
+        {
+          "code": "600498",
+          "name": "烽火通信",
+          "basis": "龙虎榜净买",
+          "ref": 30.0
+        }
+      ],
+      "result": {
+        "ok": true,
+        "note": "预期谨慎 → 今日涨停 106（昨 106）"
+      }
     }
   },
   "lhb": {
     "ok": true,
-    "asof": "2026-11-27",
+    "asof": "2026-11-30",
     "count": 80,
     "rows": [
       {
-        "code": "300502",
-        "name": "新易盛",
-        "chg": 20.0,
-        "price": 226.84,
-        "net": 6.28,
-        "buy": 25.58,
-        "sell": 19.3,
-        "deal_amt": 44.88,
-        "explain": "2家机构买入，成功率27.76%",
-        "inst": true,
-        "d1": null,
-        "d2": null,
-        "d5": null
-      },
-      {
-        "code": "300666",
-        "name": "江丰电子",
-        "chg": 20.0,
-        "price": 209.03,
-        "net": 5.01,
-        "buy": 7.59,
-        "sell": 2.58,
-        "deal_amt": 10.17,
-        "explain": "3家机构买入，成功率37.83%",
-        "inst": true,
-        "d1": null,
-        "d2": null,
-        "d5": null
-      },
-      {
-        "code": "300604",
-        "name": "长川科技",
-        "chg": 20.0,
-        "price": 200.62,
-        "net": 4.44,
-        "buy": 11.86,
-        "sell": 7.41,
-        "deal_amt": 19.27,
-        "explain": "3家机构买入，成功率37.31%",
-        "inst": true,
-        "d1": null,
-        "d2": null,
-        "d5": null
-      },
-      {
-        "code": "002242",
-        "name": "九阳股份",
-        "chg": 0.6,
-        "price": 42.15,
-        "net": 3.63,
-        "buy": 11.97,
-        "sell": 8.34,
-        "deal_amt": 20.32,
-        "explain": "3家机构买入，成功率32.54%",
-        "inst": true,
-        "d1": null,
-        "d2": null,
-        "d5": null
-      },
-      {
-        "code": "301396",
-        "name": "宏景科技",
-        "chg": 20.0,
-        "price": 115.45,
-        "net": 3.39,
-        "buy": 7.65,
-        "sell": 4.26,
-        "deal_amt": 11.91,
-        "explain": "4家机构买入，成功率37.54%",
-        "inst": true,
-        "d1": null,
-        "d2": null,
-        "d5": null
-      },
-      {
-        "code": "300324",
-        "name": "旋极信息",
-        "chg": 20.04,
-        "price": 6.05,
-        "net": 2.81,
-        "buy": 6.31,
-        "sell": 3.5,
-        "deal_amt": 9.8,
-        "explain": "买一主买，成功率35.58%",
-        "inst": false,
-        "d1": null,
-        "d2": null,
-        "d5": null
-      },
-      {
-        "code": "688313",
-        "name": "仕佳光子",
+        "code": "300339",
+        "name": "润和软件",
         "chg": 20.01,
-        "price": 87.22,
-        "net": 2.19,
-        "buy": 6.6,
-        "sell": 4.41,
-        "deal_amt": 11.01,
-        "explain": "1家机构买入，成功率38.15%",
+        "price": 41.63,
+        "net": 6.66,
+        "buy": 11.48,
+        "sell": 4.81,
+        "deal_amt": 16.29,
+        "explain": "2家机构买入，成功率39.66%",
         "inst": true,
         "d1": null,
         "d2": null,
         "d5": null
       },
       {
-        "code": "301282",
-        "name": "金禄电子",
-        "chg": 18.07,
-        "price": 41.3,
-        "net": 1.91,
-        "buy": 5.39,
-        "sell": 3.48,
-        "deal_amt": 8.88,
-        "explain": "2家机构买入，成功率40.66%",
+        "code": "002261",
+        "name": "拓维信息",
+        "chg": 10.02,
+        "price": 25.37,
+        "net": 6.12,
+        "buy": 10.83,
+        "sell": 4.71,
+        "deal_amt": 15.54,
+        "explain": "1家机构买入，成功率40.55%",
         "inst": true,
         "d1": null,
         "d2": null,
         "d5": null
       },
       {
-        "code": "123255",
-        "name": "鼎龙转债",
+        "code": "600498",
+        "name": "烽火通信",
+        "chg": 10.01,
+        "price": 30.0,
+        "net": 4.05,
+        "buy": 13.37,
+        "sell": 9.33,
+        "deal_amt": 22.7,
+        "explain": "上海资金买入，成功率39.95%",
+        "inst": false,
+        "d1": null,
+        "d2": null,
+        "d5": null
+      },
+      {
+        "code": "688820",
+        "name": "盛合晶微",
         "chg": 20.0,
-        "price": 286.8,
-        "net": 0.72,
-        "buy": 5.87,
-        "sell": 5.15,
-        "deal_amt": 11.02,
-        "explain": "",
+        "price": 145.58,
+        "net": 3.47,
+        "buy": 14.6,
+        "sell": 11.12,
+        "deal_amt": 25.72,
+        "explain": "上海资金买入，成功率38.34%",
         "inst": false,
         "d1": null,
         "d2": null,
         "d5": null
       },
       {
-        "code": "600410",
-        "name": "华胜天成",
-        "chg": 10.0,
-        "price": 20.9,
-        "net": 0.69,
-        "buy": 11.56,
-        "sell": 10.87,
-        "deal_amt": 22.42,
-        "explain": "普通席位买入，成功率25.23%",
+        "code": "000158",
+        "name": "常山北明",
+        "chg": 10.02,
+        "price": 16.8,
+        "net": 3.19,
+        "buy": 4.21,
+        "sell": 1.03,
+        "deal_amt": 5.24,
+        "explain": "1家机构买入，成功率41.40%",
+        "inst": true,
+        "d1": null,
+        "d2": null,
+        "d5": null
+      },
+      {
+        "code": "002081",
+        "name": "金螳螂",
+        "chg": 9.96,
+        "price": 5.3,
+        "net": 2.78,
+        "buy": 7.58,
+        "sell": 4.8,
+        "deal_amt": 12.37,
+        "explain": "1家机构买入，成功率50.40%",
+        "inst": true,
+        "d1": null,
+        "d2": null,
+        "d5": null
+      },
+      {
+        "code": "301316",
+        "name": "慧博云通",
+        "chg": 20.0,
+        "price": 46.38,
+        "net": 2.6,
+        "buy": 6.53,
+        "sell": 3.93,
+        "deal_amt": 10.46,
+        "explain": "2家机构买入，成功率38.33%",
+        "inst": true,
+        "d1": null,
+        "d2": null,
+        "d5": null
+      },
+      {
+        "code": "300843",
+        "name": "胜蓝股份",
+        "chg": 20.0,
+        "price": 109.87,
+        "net": 2.36,
+        "buy": 7.37,
+        "sell": 5.01,
+        "deal_amt": 12.38,
+        "explain": "3家机构买入，成功率36.76%",
+        "inst": true,
+        "d1": null,
+        "d2": null,
+        "d5": null
+      },
+      {
+        "code": "300115",
+        "name": "长盈精密",
+        "chg": 20.0,
+        "price": 29.22,
+        "net": 2.0,
+        "buy": 6.41,
+        "sell": 4.41,
+        "deal_amt": 10.82,
+        "explain": "1家机构买入，成功率40.96%",
+        "inst": true,
+        "d1": null,
+        "d2": null,
+        "d5": null
+      },
+      {
+        "code": "688195",
+        "name": "腾景科技",
+        "chg": 20.0,
+        "price": 122.81,
+        "net": 1.52,
+        "buy": 4.98,
+        "sell": 3.47,
+        "deal_amt": 8.45,
+        "explain": "1家机构买入，成功率37.33%",
+        "inst": true,
+        "d1": null,
+        "d2": null,
+        "d5": null
+      },
+      {
+        "code": "600715",
+        "name": "文投控股",
+        "chg": 10.18,
+        "price": 3.03,
+        "net": 1.47,
+        "buy": 3.18,
+        "sell": 1.71,
+        "deal_amt": 4.89,
+        "explain": "普通席位买入，成功率39.92%",
         "inst": false,
         "d1": null,
         "d2": null,
         "d5": null
       },
       {
-        "code": "002771",
-        "name": "真视通",
-        "chg": 7.65,
-        "price": 21.1,
-        "net": 0.59,
-        "buy": 1.92,
-        "sell": 1.33,
-        "deal_amt": 3.24,
-        "explain": "普通席位买入，成功率38.63%",
-        "inst": false,
-        "d1": null,
-        "d2": null,
-        "d5": null
-      },
-      {
-        "code": "601091",
-        "name": "沈鼓集团",
-        "chg": 4.53,
-        "price": 17.31,
-        "net": 0.43,
-        "buy": 0.96,
-        "sell": 0.54,
-        "deal_amt": 1.5,
-        "explain": "普通席位买入，成功率37.77%",
-        "inst": false,
+        "code": "002086",
+        "name": "东方海洋",
+        "chg": 4.61,
+        "price": 4.54,
+        "net": 1.41,
+        "buy": 3.84,
+        "sell": 2.43,
+        "deal_amt": 6.26,
+        "explain": "1家机构买入，成功率32.33%",
+        "inst": true,
         "d1": null,
         "d2": null,
         "d5": null
@@ -14737,181 +15269,181 @@
     ],
     "top_net": [
       {
-        "code": "300502",
-        "name": "新易盛",
-        "chg": 20.0,
-        "price": 226.84,
-        "net": 6.28,
-        "buy": 25.58,
-        "sell": 19.3,
-        "deal_amt": 44.88,
-        "explain": "2家机构买入，成功率27.76%",
-        "inst": true,
-        "d1": null,
-        "d2": null,
-        "d5": null
-      },
-      {
-        "code": "300666",
-        "name": "江丰电子",
-        "chg": 20.0,
-        "price": 209.03,
-        "net": 5.01,
-        "buy": 7.59,
-        "sell": 2.58,
-        "deal_amt": 10.17,
-        "explain": "3家机构买入，成功率37.83%",
-        "inst": true,
-        "d1": null,
-        "d2": null,
-        "d5": null
-      },
-      {
-        "code": "300604",
-        "name": "长川科技",
-        "chg": 20.0,
-        "price": 200.62,
-        "net": 4.44,
-        "buy": 11.86,
-        "sell": 7.41,
-        "deal_amt": 19.27,
-        "explain": "3家机构买入，成功率37.31%",
-        "inst": true,
-        "d1": null,
-        "d2": null,
-        "d5": null
-      },
-      {
-        "code": "002242",
-        "name": "九阳股份",
-        "chg": 0.6,
-        "price": 42.15,
-        "net": 3.63,
-        "buy": 11.97,
-        "sell": 8.34,
-        "deal_amt": 20.32,
-        "explain": "3家机构买入，成功率32.54%",
-        "inst": true,
-        "d1": null,
-        "d2": null,
-        "d5": null
-      },
-      {
-        "code": "301396",
-        "name": "宏景科技",
-        "chg": 20.0,
-        "price": 115.45,
-        "net": 3.39,
-        "buy": 7.65,
-        "sell": 4.26,
-        "deal_amt": 11.91,
-        "explain": "4家机构买入，成功率37.54%",
-        "inst": true,
-        "d1": null,
-        "d2": null,
-        "d5": null
-      },
-      {
-        "code": "300324",
-        "name": "旋极信息",
-        "chg": 20.04,
-        "price": 6.05,
-        "net": 2.81,
-        "buy": 6.31,
-        "sell": 3.5,
-        "deal_amt": 9.8,
-        "explain": "买一主买，成功率35.58%",
-        "inst": false,
-        "d1": null,
-        "d2": null,
-        "d5": null
-      },
-      {
-        "code": "688313",
-        "name": "仕佳光子",
+        "code": "300339",
+        "name": "润和软件",
         "chg": 20.01,
-        "price": 87.22,
-        "net": 2.19,
-        "buy": 6.6,
-        "sell": 4.41,
-        "deal_amt": 11.01,
-        "explain": "1家机构买入，成功率38.15%",
+        "price": 41.63,
+        "net": 6.66,
+        "buy": 11.48,
+        "sell": 4.81,
+        "deal_amt": 16.29,
+        "explain": "2家机构买入，成功率39.66%",
         "inst": true,
         "d1": null,
         "d2": null,
         "d5": null
       },
       {
-        "code": "301282",
-        "name": "金禄电子",
-        "chg": 18.07,
-        "price": 41.3,
-        "net": 1.91,
-        "buy": 5.39,
-        "sell": 3.48,
-        "deal_amt": 8.88,
-        "explain": "2家机构买入，成功率40.66%",
+        "code": "002261",
+        "name": "拓维信息",
+        "chg": 10.02,
+        "price": 25.37,
+        "net": 6.12,
+        "buy": 10.83,
+        "sell": 4.71,
+        "deal_amt": 15.54,
+        "explain": "1家机构买入，成功率40.55%",
         "inst": true,
         "d1": null,
         "d2": null,
         "d5": null
       },
       {
-        "code": "123255",
-        "name": "鼎龙转债",
+        "code": "600498",
+        "name": "烽火通信",
+        "chg": 10.01,
+        "price": 30.0,
+        "net": 4.05,
+        "buy": 13.37,
+        "sell": 9.33,
+        "deal_amt": 22.7,
+        "explain": "上海资金买入，成功率39.95%",
+        "inst": false,
+        "d1": null,
+        "d2": null,
+        "d5": null
+      },
+      {
+        "code": "688820",
+        "name": "盛合晶微",
         "chg": 20.0,
-        "price": 286.8,
-        "net": 0.72,
-        "buy": 5.87,
-        "sell": 5.15,
-        "deal_amt": 11.02,
-        "explain": "",
+        "price": 145.58,
+        "net": 3.47,
+        "buy": 14.6,
+        "sell": 11.12,
+        "deal_amt": 25.72,
+        "explain": "上海资金买入，成功率38.34%",
         "inst": false,
         "d1": null,
         "d2": null,
         "d5": null
       },
       {
-        "code": "600410",
-        "name": "华胜天成",
-        "chg": 10.0,
-        "price": 20.9,
-        "net": 0.69,
-        "buy": 11.56,
-        "sell": 10.87,
-        "deal_amt": 22.42,
-        "explain": "普通席位买入，成功率25.23%",
+        "code": "000158",
+        "name": "常山北明",
+        "chg": 10.02,
+        "price": 16.8,
+        "net": 3.19,
+        "buy": 4.21,
+        "sell": 1.03,
+        "deal_amt": 5.24,
+        "explain": "1家机构买入，成功率41.40%",
+        "inst": true,
+        "d1": null,
+        "d2": null,
+        "d5": null
+      },
+      {
+        "code": "002081",
+        "name": "金螳螂",
+        "chg": 9.96,
+        "price": 5.3,
+        "net": 2.78,
+        "buy": 7.58,
+        "sell": 4.8,
+        "deal_amt": 12.37,
+        "explain": "1家机构买入，成功率50.40%",
+        "inst": true,
+        "d1": null,
+        "d2": null,
+        "d5": null
+      },
+      {
+        "code": "301316",
+        "name": "慧博云通",
+        "chg": 20.0,
+        "price": 46.38,
+        "net": 2.6,
+        "buy": 6.53,
+        "sell": 3.93,
+        "deal_amt": 10.46,
+        "explain": "2家机构买入，成功率38.33%",
+        "inst": true,
+        "d1": null,
+        "d2": null,
+        "d5": null
+      },
+      {
+        "code": "300843",
+        "name": "胜蓝股份",
+        "chg": 20.0,
+        "price": 109.87,
+        "net": 2.36,
+        "buy": 7.37,
+        "sell": 5.01,
+        "deal_amt": 12.38,
+        "explain": "3家机构买入，成功率36.76%",
+        "inst": true,
+        "d1": null,
+        "d2": null,
+        "d5": null
+      },
+      {
+        "code": "300115",
+        "name": "长盈精密",
+        "chg": 20.0,
+        "price": 29.22,
+        "net": 2.0,
+        "buy": 6.41,
+        "sell": 4.41,
+        "deal_amt": 10.82,
+        "explain": "1家机构买入，成功率40.96%",
+        "inst": true,
+        "d1": null,
+        "d2": null,
+        "d5": null
+      },
+      {
+        "code": "688195",
+        "name": "腾景科技",
+        "chg": 20.0,
+        "price": 122.81,
+        "net": 1.52,
+        "buy": 4.98,
+        "sell": 3.47,
+        "deal_amt": 8.45,
+        "explain": "1家机构买入，成功率37.33%",
+        "inst": true,
+        "d1": null,
+        "d2": null,
+        "d5": null
+      },
+      {
+        "code": "600715",
+        "name": "文投控股",
+        "chg": 10.18,
+        "price": 3.03,
+        "net": 1.47,
+        "buy": 3.18,
+        "sell": 1.71,
+        "deal_amt": 4.89,
+        "explain": "普通席位买入，成功率39.92%",
         "inst": false,
         "d1": null,
         "d2": null,
         "d5": null
       },
       {
-        "code": "002771",
-        "name": "真视通",
-        "chg": 7.65,
-        "price": 21.1,
-        "net": 0.59,
-        "buy": 1.92,
-        "sell": 1.33,
-        "deal_amt": 3.24,
-        "explain": "普通席位买入，成功率38.63%",
-        "inst": false,
-        "d1": null,
-        "d2": null,
-        "d5": null
-      },
-      {
-        "code": "601091",
-        "name": "沈鼓集团",
-        "chg": 4.53,
-        "price": 17.31,
-        "net": 0.43,
-        "buy": 0.96,
-        "sell": 0.54,
-        "deal_amt": 1.5,
-        "explain": "普通席位买入，成功率37.77%",
-        "inst": false,
+        "code": "002086",
+        "name": "东方海洋",
+        "chg": 4.61,
+        "price": 4.54,
+        "net": 1.41,
+        "buy": 3.84,
+        "sell": 2.43,
+        "deal_amt": 6.26,
+        "explain": "1家机构买入，成功率32.33%",
+        "inst": true,
         "d1": null,
         "d2": null,
         "d5": null
@@ -14919,122 +15451,33 @@
     ]
   },
   "dip_pool": {
-    "ok": true,
+    "ok": false,
     "asof": "2026-11-30 11:03",
-    "rows": [
-      {
-        "code": "603322",
-        "name": "超讯科技",
-        "hybk": "通信服务",
-        "board_role": "卡位",
-        "board_leader": "润建股份",
-        "lbc": 1,
-        "type": "后排二波",
-        "why": "1板，回踩未破最近涨停日最低 18.11",
-        "price": 20.43,
-        "close": 20.34,
-        "winrate": null,
-        "wr_n": 0,
-        "chg": 3.18,
-        "pool_ds": "20261127",
-        "rr": {
-          "ratio": 1.16,
-          "target": 23.44,
-          "stop": 17.66,
-          "atr": 1.22,
-          "upside": 15.2,
-          "downside": -13.2,
-          "ok": false
-        },
-        "abnormal": {
-          "dev3": 12.38,
-          "idx3": -1.37,
-          "dev": 13.75,
-          "limit": 20.0,
-          "remain": 6.25,
-          "risk": "低",
-          "rule": "连3日累计偏离 ≥20%（主板）",
-          "dev10": -0.53,
-          "limit10": 100.0,
-          "remain10": 100.53,
-          "risk10": "低",
-          "rule10": "连10日累计偏离 ≥100%",
-          "ret20": -6.3,
-          "paozi": false
-        },
-        "chan": {
-          "px": 20.34,
-          "zone": "中枢下",
-          "fx": "bottom",
-          "bi_n": 17,
-          "dir": "down",
-          "zs": {
-            "zg": 28.94,
-            "zd": 25.96
-          },
-          "beichi": true,
-          "merged": 185
-        },
-        "chip": {
-          "px": 20.34,
-          "profit_ratio": 18.2,
-          "avg_cost": 25.31,
-          "support": 17.66,
-          "resistance": 31.78,
-          "concentration": 55.8,
-          "main_cost": 22.84,
-          "dist_main": -10.9
-        },
-        "anchors": {
-          "px": 20.34,
-          "anchors": {
-            "low": 22.84,
-            "breakout": 29.53,
-            "ma120": 26.3,
-            "turn": 22.71
-          },
-          "n": 4,
-          "avg_anchor": 25.34,
-          "spread": 26.9,
-          "dist_anchor": -19.7,
-          "agree": false
-        },
-        "flow": {
-          "main": -0.05,
-          "main_pct": -5.79,
-          "xl": 0.0,
-          "lg": -0.05
-        },
-        "open": 20.19,
-        "live": true
-      }
-    ],
+    "rows": [],
     "stat": {
-      "cand": 447,
-      "no_k": 102,
-      "sealed": 117,
-      "no_type": 3,
-      "vol_high": 196,
-      "turn_high": 28
+      "cand": 226,
+      "no_k": 0,
+      "sealed": 226,
+      "no_type": 0
     },
     "basis": "近3日涨停 → 今日回调未封板 → 五类位置 + 回调位赔率"
   },
   "trade_date": "2026-11-30",
   "env_gate": {
     "ok": true,
-    "asof": "2026-11-30 11:08",
-    "amt": 13143.0,
-    "amt_est": 29294.0,
-    "amt_used": 29294.0,
-    "up": 4001,
-    "down": 1151,
-    "flat": 146,
-    "breadth": 0.755,
+    "asof": "2026-12-01 01:16",
+    "amt": 23237.0,
+    "amt_est": null,
+    "amt_used": 23237.0,
+    "up": 4643,
+    "down": 547,
+    "flat": 108,
+    "breadth": 0.876,
     "zt": 106,
     "flags": [],
     "pos_cap": 1.0,
     "pass": true,
-    "up_ratio": 0.755,
+    "up_ratio": 0.876,
     "zt_count": 106
   },
   "force_close": [],
@@ -21242,6 +21685,288 @@
           "6": "no"
         }
       }
+    ],
+    "2026-12-01": [
+      {
+        "code": "603030",
+        "name": "全筑股份",
+        "score": 65.1,
+        "close": 3.48,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "ok",
+          "4": "warn",
+          "5": "no",
+          "6": "ok"
+        }
+      },
+      {
+        "code": "002872",
+        "name": "天圣制药",
+        "score": 57.9,
+        "close": 9.45,
+        "gates": {
+          "1": "warn",
+          "2": "ok",
+          "3": "ok",
+          "4": "ok",
+          "5": "no",
+          "6": "warn"
+        }
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "score": 53.8,
+        "close": 8.54,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "warn",
+          "4": "warn",
+          "5": "no",
+          "6": "warn"
+        }
+      },
+      {
+        "code": "002081",
+        "name": "金 螳 螂",
+        "score": 53.2,
+        "close": 5.3,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "warn",
+          "4": "ok",
+          "5": "warn",
+          "6": "warn"
+        }
+      },
+      {
+        "code": "002990",
+        "name": "盛视科技",
+        "score": 46.7,
+        "close": 34.58,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "warn",
+          "4": "no",
+          "5": "ok",
+          "6": "warn"
+        }
+      },
+      {
+        "code": "000158",
+        "name": "常山北明",
+        "score": 46.6,
+        "close": 16.8,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "warn",
+          "4": "warn",
+          "5": "warn",
+          "6": "warn"
+        }
+      },
+      {
+        "code": "301316",
+        "name": "慧博云通",
+        "score": 44.4,
+        "close": 46.38,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "warn",
+          "4": "warn",
+          "5": "no",
+          "6": "no"
+        }
+      },
+      {
+        "code": "000766",
+        "name": "通化金马",
+        "score": 44.1,
+        "close": 11.56,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "no",
+          "4": "no",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "002261",
+        "name": "拓维信息",
+        "score": 43.9,
+        "close": 25.37,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "warn",
+          "4": "warn",
+          "5": "warn",
+          "6": "no"
+        }
+      },
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "score": 43.2,
+        "close": 10.08,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "ok",
+          "4": "warn",
+          "5": "warn",
+          "6": "no"
+        }
+      },
+      {
+        "code": "600410",
+        "name": "华胜天成",
+        "score": 43.2,
+        "close": 22.99,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "ok",
+          "4": "warn",
+          "5": "no",
+          "6": "no"
+        }
+      },
+      {
+        "code": "600520",
+        "name": "三佳科技",
+        "score": 41.2,
+        "close": 24.28,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "warn",
+          "4": "warn",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "000889",
+        "name": "中嘉博创",
+        "score": 41.1,
+        "close": 4.73,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "warn",
+          "4": "warn",
+          "5": "warn",
+          "6": "no"
+        }
+      },
+      {
+        "code": "300047",
+        "name": "天源迪科",
+        "score": 40.8,
+        "close": 10.44,
+        "gates": {
+          "1": "ok",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "no",
+          "6": "no"
+        }
+      },
+      {
+        "code": "603386",
+        "name": "骏亚科技",
+        "score": 40.3,
+        "close": 17.57,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "warn",
+          "4": "warn",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "001339",
+        "name": "智微智能",
+        "score": 39.7,
+        "close": 59.97,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "warn",
+          "4": "no",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "600797",
+        "name": "浙大网新",
+        "score": 39.4,
+        "close": 6.49,
+        "gates": {
+          "1": "ok",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "603667",
+        "name": "五洲新春",
+        "score": 39.1,
+        "close": 53.7,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "ok",
+          "4": "no",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "300607",
+        "name": "拓斯达",
+        "score": 38.5,
+        "close": 33.18,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "warn",
+          "4": "no",
+          "5": "warn",
+          "6": "no"
+        }
+      },
+      {
+        "code": "300652",
+        "name": "雷迪克",
+        "score": 38.4,
+        "close": 36.47,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "ok",
+          "4": "ok",
+          "5": "no",
+          "6": "no"
+        }
+      }
     ]
   },
   "gate_stats": {},
@@ -21254,10 +21979,10 @@
     "sum_ret": 0.0
   },
   "review_stats": {
-    "n": 12,
-    "hit": 10
+    "n": 13,
+    "hit": 11
   },
-  "llm_observe_day": "2026-11-28",
+  "llm_observe_day": "2026-12-01",
   "premium": {
     "首板": {
       "n": 373,
@@ -21284,30 +22009,30 @@
   },
   "overseas": {
     "ok": true,
-    "asof": "2026-11-30 11:08",
+    "asof": "2026-12-01 01:16",
     "indexes": {
       "道琼斯": {
-        "px": 50774.94,
-        "chg": 1.18,
-        "time": "2026-11-27 13:38:45"
+        "px": 50864.0,
+        "chg": 0.18,
+        "time": "2026-11-30 12:16:40"
       },
       "纳斯达克": {
-        "px": 24129.5,
-        "chg": 2.31,
-        "time": "2026-11-27 14:15:59"
+        "px": 24447.89,
+        "chg": 1.32,
+        "time": "2026-11-30 12:16:40"
       },
       "标普500": {
-        "px": 7297.49,
-        "chg": 1.6,
-        "time": "2026-11-27 13:38:39"
+        "px": 7346.8,
+        "chg": 0.68,
+        "time": "2026-11-30 12:16:40"
       },
       "恒生指数": {
-        "px": 22750.2,
-        "chg": 0.24,
-        "time": "2026/11/30 10:53:47"
+        "px": 22902.43,
+        "chg": 0.92,
+        "time": "2026/11/30 18:31:11"
       }
     },
-    "worst": 1.6,
+    "worst": 0.68,
     "risk": "低"
   },
   "zt_archive": {
@@ -28872,29 +29597,19 @@
   },
   "auction_gap": {
     "ok": true,
-    "asof": "2026-11-30 22:16",
+    "asof": "2026-12-01 01:16",
     "status": "estimated",
     "note": "已过竞价窗口，量为盘中累计，仅作参考",
     "top_gap": [
       {
-        "code": "300047",
-        "name": "天源迪科",
-        "prev": 8.7,
-        "open": 10.44,
-        "gap": 20.0,
-        "price": 10.44,
-        "chg": 20.0,
-        "vol": 199945
-      },
-      {
-        "code": "002642",
-        "name": "荣联科技",
-        "prev": 9.16,
-        "open": 10.08,
-        "gap": 10.04,
-        "price": 10.08,
-        "chg": 10.04,
-        "vol": 157443
+        "code": "002197",
+        "name": "证通电子",
+        "prev": 7.76,
+        "open": 8.54,
+        "gap": 10.05,
+        "price": 8.54,
+        "chg": 10.05,
+        "vol": 36338
       },
       {
         "code": "002445",
@@ -28907,6 +29622,16 @@
         "vol": 1056606
       },
       {
+        "code": "002930",
+        "name": "宏川智慧",
+        "prev": 6.68,
+        "open": 7.35,
+        "gap": 10.03,
+        "price": 7.35,
+        "chg": 10.03,
+        "vol": 28583
+      },
+      {
         "code": "000158",
         "name": "常山北明",
         "prev": 15.27,
@@ -28915,6 +29640,56 @@
         "price": 16.8,
         "chg": 10.02,
         "vol": 79065
+      },
+      {
+        "code": "600520",
+        "name": "三佳科技",
+        "prev": 22.07,
+        "open": 24.28,
+        "gap": 10.01,
+        "price": 24.28,
+        "chg": 10.01,
+        "vol": 27343
+      },
+      {
+        "code": "603373",
+        "name": "安邦护卫",
+        "prev": 36.07,
+        "open": 39.68,
+        "gap": 10.01,
+        "price": 39.68,
+        "chg": 10.01,
+        "vol": 4579
+      },
+      {
+        "code": "603061",
+        "name": "金海通",
+        "prev": 190.67,
+        "open": 209.74,
+        "gap": 10.0,
+        "price": 209.74,
+        "chg": 10.0,
+        "vol": 10767
+      },
+      {
+        "code": "603608",
+        "name": "天创股份",
+        "prev": 14.8,
+        "open": 16.28,
+        "gap": 10.0,
+        "price": 16.28,
+        "chg": 10.0,
+        "vol": 19129
+      },
+      {
+        "code": "600410",
+        "name": "华胜天成",
+        "prev": 20.9,
+        "open": 22.99,
+        "gap": 10.0,
+        "price": 22.99,
+        "chg": 10.0,
+        "vol": 272200
       },
       {
         "code": "000409",
@@ -28927,6 +29702,16 @@
         "vol": 95755
       },
       {
+        "code": "603080",
+        "name": "新疆火炬",
+        "prev": 16.94,
+        "open": 18.63,
+        "gap": 9.98,
+        "price": 18.63,
+        "chg": 9.98,
+        "vol": 11988
+      },
+      {
         "code": "000062",
         "name": "深圳华强",
         "prev": 18.4,
@@ -28935,16 +29720,6 @@
         "price": 20.24,
         "chg": 10.0,
         "vol": 158996
-      },
-      {
-        "code": "600381",
-        "name": "青海春天",
-        "prev": 3.84,
-        "open": 4.22,
-        "gap": 9.9,
-        "price": 4.22,
-        "chg": 9.9,
-        "vol": 16868
       },
       {
         "code": "600797",
@@ -28957,24 +29732,14 @@
         "vol": 434132
       },
       {
-        "code": "002436",
-        "name": "兴森科技",
-        "prev": 26.41,
-        "open": 29.0,
-        "gap": 9.81,
-        "price": 29.05,
-        "chg": 10.0,
-        "vol": 1369764
-      },
-      {
-        "code": "300663",
-        "name": "科蓝软件",
-        "prev": 6.64,
-        "open": 7.29,
-        "gap": 9.79,
-        "price": 7.97,
-        "chg": 20.03,
-        "vol": 817246
+        "code": "603386",
+        "name": "骏亚科技",
+        "prev": 15.97,
+        "open": 17.53,
+        "gap": 9.77,
+        "price": 17.57,
+        "chg": 10.02,
+        "vol": 122939
       },
       {
         "code": "000034",
@@ -28985,68 +29750,18 @@
         "price": 23.49,
         "chg": 10.02,
         "vol": 520910
-      },
-      {
-        "code": "000026",
-        "name": "飞亚达",
-        "prev": 21.86,
-        "open": 23.67,
-        "gap": 8.28,
-        "price": 24.05,
-        "chg": 10.02,
-        "vol": 69341
-      },
-      {
-        "code": "688827",
-        "name": "钶锐锶",
-        "prev": 86.84,
-        "open": 94.0,
-        "gap": 8.25,
-        "price": 104.21,
-        "chg": 20.0,
-        "vol": 4719455
-      },
-      {
-        "code": "002536",
-        "name": "飞龙股份",
-        "prev": 24.42,
-        "open": 26.35,
-        "gap": 7.9,
-        "price": 26.86,
-        "chg": 9.99,
-        "vol": 388653
-      },
-      {
-        "code": "603306",
-        "name": "华懋科技",
-        "prev": 39.61,
-        "open": 42.55,
-        "gap": 7.42,
-        "price": 43.57,
-        "chg": 10.0,
-        "vol": 79606
       }
     ],
     "top_low": [
       {
-        "code": "301313",
-        "name": "凡拓数创",
-        "prev": 80.09,
-        "open": 75.01,
-        "gap": -6.34,
-        "price": 96.11,
-        "chg": 20.0,
-        "vol": 414631
-      },
-      {
-        "code": "605018",
-        "name": "长华集团",
-        "prev": 12.64,
-        "open": 12.29,
-        "gap": -2.77,
-        "price": 13.9,
-        "chg": 9.97,
-        "vol": 405200
+        "code": "601519",
+        "name": "大智慧",
+        "prev": 7.56,
+        "open": 7.21,
+        "gap": -4.63,
+        "price": 7.52,
+        "chg": -0.53,
+        "vol": 925457
       },
       {
         "code": "300059",
@@ -29059,54 +29774,14 @@
         "vol": 3748910
       },
       {
-        "code": "600030",
-        "name": "中信证券",
-        "prev": 26.19,
-        "open": 25.99,
-        "gap": -0.76,
-        "price": 26.28,
-        "chg": 0.34,
-        "vol": 1447015
-      },
-      {
-        "code": "300750",
-        "name": "宁德时代",
-        "prev": 215.89,
-        "open": 214.29,
-        "gap": -0.74,
-        "price": 218.8,
-        "chg": 1.35,
-        "vol": 750765
-      },
-      {
-        "code": "600036",
-        "name": "招商银行",
-        "prev": 42.58,
-        "open": 42.3,
-        "gap": -0.66,
-        "price": 41.99,
-        "chg": -1.39,
-        "vol": 1481030
-      },
-      {
-        "code": "601012",
-        "name": "隆基绿能",
-        "prev": 10.97,
-        "open": 10.9,
-        "gap": -0.64,
-        "price": 10.99,
-        "chg": 0.18,
-        "vol": 1232891
-      },
-      {
-        "code": "600276",
-        "name": "恒瑞医药",
-        "prev": 48.87,
-        "open": 48.56,
-        "gap": -0.63,
-        "price": 49.0,
-        "chg": 0.27,
-        "vol": 549545
+        "code": "000716",
+        "name": "黑芝麻",
+        "prev": 5.0,
+        "open": 4.93,
+        "gap": -1.4,
+        "price": 5.5,
+        "chg": 10.0,
+        "vol": 353585
       },
       {
         "code": "601888",
@@ -29119,14 +29794,64 @@
         "vol": 223727
       },
       {
-        "code": "603286",
-        "name": "日盈电子",
-        "prev": 51.31,
-        "open": 51.0,
-        "gap": -0.6,
-        "price": 56.44,
-        "chg": 10.0,
-        "vol": 71230
+        "code": "000333",
+        "name": "美的集团",
+        "prev": 92.51,
+        "open": 92.0,
+        "gap": -0.55,
+        "price": 92.58,
+        "chg": 0.08,
+        "vol": 394701
+      },
+      {
+        "code": "600519",
+        "name": "贵州茅台",
+        "prev": 1472.36,
+        "open": 1465.0,
+        "gap": -0.5,
+        "price": 1465.5,
+        "chg": -0.47,
+        "vol": 47754
+      },
+      {
+        "code": "002164",
+        "name": "宁波东力",
+        "prev": 23.17,
+        "open": 23.09,
+        "gap": -0.35,
+        "price": 25.49,
+        "chg": 10.01,
+        "vol": 774459
+      },
+      {
+        "code": "600009",
+        "name": "上海机场",
+        "prev": 23.58,
+        "open": 23.52,
+        "gap": -0.25,
+        "price": 23.77,
+        "chg": 0.81,
+        "vol": 131744
+      },
+      {
+        "code": "000596",
+        "name": "古井贡酒",
+        "prev": 104.66,
+        "open": 104.5,
+        "gap": -0.15,
+        "price": 102.99,
+        "chg": -1.6,
+        "vol": 64827
+      },
+      {
+        "code": "300015",
+        "name": "爱尔眼科",
+        "prev": 8.82,
+        "open": 8.81,
+        "gap": -0.11,
+        "price": 8.79,
+        "chg": -0.34,
+        "vol": 893954
       }
     ]
   },
