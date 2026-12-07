@@ -1211,7 +1211,7 @@
       "maxDrawdown": 0.0006
     }
   ],
-  "last_update": "2026-12-07T18:32:20.230913",
+  "last_update": "2026-12-07T18:56:21.903200",
   "trades": [],
   "market_trend": "neutral",
   "tuned_roles": {
@@ -1313,7 +1313,7 @@
     "D3": 0.016,
     "D4": 0.0,
     "D5": 0.005,
-    "D6": 0.02,
+    "D6": 0.003,
     "D7": 0.001
   },
   "role_reflect": {
@@ -1596,7 +1596,7 @@
       "conviction": 0.7,
       "patience": 0.5,
       "mood": -0.121,
-      "drawdown": 0.02,
+      "drawdown": 0.003,
       "reflect": {
         "bad_sectors": [],
         "bad_trends": [],
@@ -1631,9 +1631,9 @@
     }
   },
   "dashboard_summary": {
-    "total_assets": 703331.5,
-    "total_pnl": 3331.5,
-    "total_pnl_pct": 0.0048,
+    "total_assets": 703756.5,
+    "total_pnl": 3756.5,
+    "total_pnl_pct": 0.0054,
     "best_role": {
       "id": "D4",
       "name": "啸",
@@ -1647,7 +1647,7 @@
     "active_roles": 2,
     "total_trades": 22,
     "roles_count": 7,
-    "last_update": "2026-12-05T00:15:50.485060"
+    "last_update": "2026-12-07T18:32:20.230913"
   },
   "data_version": 3,
   "theme_history": {
@@ -27617,10 +27617,30 @@
   },
   "auction_gap": {
     "ok": true,
-    "asof": "2026-12-07 18:31",
+    "asof": "2026-12-07 18:56",
     "status": "estimated",
     "note": "已过竞价窗口，量为盘中累计，仅作参考",
     "top_gap": [
+      {
+        "code": "603838",
+        "name": "四通股份",
+        "prev": 12.86,
+        "open": 14.15,
+        "gap": 10.03,
+        "price": 14.15,
+        "chg": 10.03,
+        "vol": 3380
+      },
+      {
+        "code": "603038",
+        "name": "华立股份",
+        "prev": 13.06,
+        "open": 14.37,
+        "gap": 10.03,
+        "price": 14.37,
+        "chg": 10.03,
+        "vol": 37551
+      },
       {
         "code": "603232",
         "name": "格尔软件",
@@ -27742,34 +27762,14 @@
         "vol": 8738105
       },
       {
-        "code": "601899",
-        "name": "紫金矿业",
-        "prev": 24.05,
-        "open": 24.41,
-        "gap": 1.5,
-        "price": 24.35,
-        "chg": 1.25,
-        "vol": 1665607
-      },
-      {
-        "code": "600571",
-        "name": "信雅达",
-        "prev": 10.69,
-        "open": 10.78,
-        "gap": 0.84,
-        "price": 10.21,
-        "chg": -4.49,
-        "vol": 662580
-      },
-      {
-        "code": "600029",
-        "name": "南方航空",
-        "prev": 4.87,
-        "open": 4.91,
-        "gap": 0.82,
-        "price": 4.97,
-        "chg": 2.05,
-        "vol": 802650
+        "code": "002959",
+        "name": "小熊电器",
+        "prev": 38.45,
+        "open": 39.43,
+        "gap": 2.55,
+        "price": 39.76,
+        "chg": 3.41,
+        "vol": 167046
       }
     ],
     "top_low": [
@@ -27844,16 +27844,6 @@
         "vol": 579878
       },
       {
-        "code": "603169",
-        "name": "兰石重装",
-        "prev": 5.7,
-        "open": 5.59,
-        "gap": -1.93,
-        "price": 5.5,
-        "chg": -3.51,
-        "vol": 1238423
-      },
-      {
         "code": "600588",
         "name": "用友网络",
         "prev": 8.57,
@@ -27872,6 +27862,16 @@
         "price": 8.34,
         "chg": 4.12,
         "vol": 1668862
+      },
+      {
+        "code": "300750",
+        "name": "宁德时代",
+        "prev": 205.02,
+        "open": 203.0,
+        "gap": -0.99,
+        "price": 205.8,
+        "chg": 0.38,
+        "vol": 412437
       }
     ]
   },
