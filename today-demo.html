@@ -1281,7 +1281,17 @@ body::after{   /* 暗角 */
   function decide(d) {
     const lu = d.last_update ? new Date(d.last_update.replace('T', ' ')) : null;
     const mins = lu ? (Date.now() - lu.getTime()) / 60000 : 99999;
-    const stale = mins > 30;
+    /* 与 index.html 同口径：昨日收盘数据在今日首轮跑批（9:35 + 宽限）前不算过期；
+       盘中只有「已有今日数据却超 30 分钟」或「10:20 后仍停在昨收」才判过期 */
+    const _now = new Date();
+    const _t = _now.getHours() * 60 + _now.getMinutes();
+    const _dow = _now.getDay();
+    const _inSession = _dow >= 1 && _dow <= 5 && _t >= 570 && _t <= 900;
+    const _ymd = _now.getFullYear() + '-' + String(_now.getMonth() + 1).padStart(2, '0')
+      + '-' + String(_now.getDate()).padStart(2, '0');
+    const _td = String((d && d.trade_date) || '').slice(0, 10);
+    const _freshToday = _td === _ymd;
+    const stale = _inSession && (_freshToday ? mins > 30 : _t > 620);
     const trend = d.market_trend || 'range';
     const ld = d.limit_decoded || {};
     const zt = ld.zt_count, lb = ld.max_lb, mood = ld.mood || '';
