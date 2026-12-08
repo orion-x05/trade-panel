@@ -1441,25 +1441,53 @@ body::after{   /* 暗角 */
     const dow = now.getDay();
     const t = now.getHours() * 60 + now.getMinutes();
     const inSession = dow >= 1 && dow <= 5 && t >= 570 && t <= 900;
+    const preOpen = dow >= 1 && dow <= 5 && t >= 540 && t < 570;   // 9:00-9:30 盘前
     const hhmm = raw ? raw.slice(11, 16) : '--:--';
     const dayTxt = lu ? (lu.toDateString() === now.toDateString() ? '今日'
       : (lu.getMonth() + 1) + '/' + lu.getDate()) : '';
 
+    /* 用「数据所属交易日」判断新鲜度，而不是拿时钟硬减 30 分钟：
+       昨日收盘数据在今日首轮跑批（9:35）完成前，本来就是最新可得数据，不该喊过期；
+       一旦 9:35 + 45 分钟宽限过去还停在昨日数据，才是真过期（GitHub cron 没跑）。
+       计划跑批：9:35/10:00/10:30/11:00/11:30/13:30/14:00/14:30/15:00/15:05/15:30 */
+    const FIRST = 575;      // 9:35 首轮
+    const GRACE = 45;       // 计划后 45 分钟内视为正常延迟
+    const ymd = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0')
+      + '-' + String(now.getDate()).padStart(2, '0');
+    const td = String(d.trade_date || '').slice(0, 10);   // 数据所属交易日
+    const freshToday = td === ymd;                        // 是否今日盘中数据
+    const tdTxt = td.slice(5) || dayTxt;
+
     if (inSession) {
-      return mins > 30
-        ? { label: '已过期', hint: Math.floor(mins) + ' 分钟未更新', stale: true }
-        : { label: '正常', hint: '盘中 · ' + hhmm, stale: false };
+      if (freshToday) {
+        return mins > 30
+          ? { label: '已过期', hint: Math.floor(mins) + ' 分钟未更新', stale: true }
+          : { label: '正常', hint: '盘中 · ' + hhmm, stale: false };
+      }
+      /* 还没拿到今日数据 */
+      if (t <= FIRST + GRACE) {
+        return { label: '昨收', stale: false,
+          hint: '昨收 ' + tdTxt + ' · ' + hhmm + ' 更新 · 今日首轮待跑' };
+      }
+      return { label: '已过期', stale: true,
+        hint: '今日 9:35 起未产出数据 · 最新仍是昨收 ' + tdTxt
+          + '（' + hhmm + ' 更新，已 ' + Math.floor(mins) + ' 分钟）' };
     }
-    /* 收盘后/夜里/周末：只要还是最近这份收盘数据，就不算过期 */
+    /* 停更超过 4 天：无论什么时段都算过期 */
     if (mins > 60 * 24 * 4) {
       return { label: '已过期', hint: Math.floor(mins / 1440) + ' 天未更新', stale: true };
     }
+    if (preOpen) {
+      return { label: '盘前', stale: false, hint: '昨收 ' + tdTxt + ' · ' + hhmm + ' 更新 · 待 9:35' };
+    }
+    /* 收盘后/夜里/周末：只要还是最近这份收盘数据，就不算过期 */
     return { label: '已收盘', hint: (dayTxt + ' ' + hhmm).trim(), stale: false };
   }
 
   function decide(d) {
     const st = dataState(d);
-    const mins = st.stale ? Math.floor((Date.now() - new Date(String(d.last_update).replace('T', ' '))) / 60000) : 0;
+    const _lu = new Date(String(d.last_update || '').replace('T', ' '));
+    const mins = st.stale ? (isNaN(_lu) ? 0 : Math.floor((Date.now() - _lu) / 60000)) : 0;
     const stale = st.stale;
     const trend = d.market_trend || 'range';
     const ld = d.limit_decoded || {};
