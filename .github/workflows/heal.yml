@@ -1,48 +1,107 @@
 name: 交易引擎自愈检查
 
-# 每个交易日上午 9:40（北京时间）检查一次：若 9:35 的定时任务没触发成功，自动补跑一次，
-# 防止 GitHub 定时器偶发跳票导致盘中数据不更新
+# 盘中每 20 分钟检查一次「data.json 是否已经落后」，落后就补跑一次交易引擎。
+# 背景：GitHub 自带的 schedule 在高峰期会延迟数小时（11-27 曾把 11 个 cron 全堆到次日凌晨），
+# 导致盘中数据不更新、前端喊「已过期」。单次 9:40 的检查兜不住，改成高频看门狗 + 数据新鲜度判断。
 on:
   schedule:
-    - cron: '40 1 * * 1-5'   # 北京时间 09:40，周一至周五
+    # 北京时间 9:07~15:47 每 20 分钟（UTC 1:07~7:47），用非常规分钟点避开整点高峰排队
+    - cron: '7,27,47 1-7 * * 1-5'
   workflow_dispatch:
 
+concurrency:
+  group: heal-check
+  cancel-in-progress: false
+
 permissions:
-  actions: write   # 需要权限手动触发交易引擎 workflow
+  actions: write    # 需要权限派发 trade.yml
+  contents: read
 
 jobs:
   heal:
     runs-on: ubuntu-latest
     steps:
-      - name: 检查今天是否已跑过交易引擎，没跑则自动补跑
+      - name: 检查数据新鲜度，落后则自动补跑
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 - <<'PYEOF'
-          import json, urllib.request, datetime, os
+          import json, os, datetime, urllib.request
+          from datetime import timedelta, timezone
+
           tok = os.environ["GH_TOKEN"]
           base = "https://api.github.com/repos/orion-x05/trade-panel"
-          def gh(url):
-              req = urllib.request.Request(base + url, headers={"Authorization": "token " + tok, "Accept": "application/vnd.github+json"})
+          BJ = timezone(timedelta(hours=8))
+
+          def gh(url, method="GET", payload=None):
+              req = urllib.request.Request(
+                  base + url, method=method,
+                  data=json.dumps(payload).encode() if payload else None,
+                  headers={"Authorization": "token " + tok,
+                           "Accept": "application/vnd.github+json",
+                           "Content-Type": "application/json"})
               with urllib.request.urlopen(req) as r:
-                  return json.loads(r.read().decode())
-          # 用 GitHub 服务器同款 UTC 日期判断"今天"
-          today = datetime.datetime.utcnow().strftime("%Y-%m-%d")
-          # 查今天的所有 run，筛出交易引擎 workflow（按名字匹配，排除本检查任务和 Pages 构建）
-          runs = gh("/actions/runs?created=>=" + today + "&per_page=100").get("workflow_runs", [])
-          trade_runs = [r for r in runs if r.get("name") == "AI交易引擎定时任务"]
-          if trade_runs:
-              latest = trade_runs[0]
-              print("✅ 今天(UTC " + today + ")已触发交易任务，无需补跑")
-              print("   最新 run:", latest["id"], "状态:", latest["status"], "结果:", latest.get("conclusion"), "触发时间:", latest["created_at"])
+                  body = r.read().decode()
+                  return json.loads(body) if body.strip() else {}
+
+          now = datetime.datetime.now(BJ)
+          hm = now.hour * 60 + now.minute
+
+          # 只在盘中窗口兜底：9:30-11:35、12:55-15:10（避开午休与收盘后）
+          in_win = now.weekday() < 5 and ((570 <= hm <= 695) or (775 <= hm <= 910))
+          if not in_win:
+              print("非盘中窗口，跳过")
               raise SystemExit(0)
-          # 今天还没跑过 → 手动补跑一次（force_summary 传 false，不强制发推送，与定时触发行为一致）
-          print("⚠️ 今天(UTC " + today + ")尚未触发交易任务，自动补跑一次")
-          req = urllib.request.Request(
-              base + "/actions/workflows/trade.yml/dispatches",
-              data=json.dumps({"ref": "main", "inputs": {"force_summary": "false"}}).encode(),
-              headers={"Authorization": "token " + tok, "Content-Type": "application/json", "Accept": "application/vnd.github+json"},
-              method="POST")
+
+          # 1) 有正在排队/运行的任务 → 不重复派发
+          runs = gh("/actions/runs?per_page=20").get("workflow_runs", [])
+          busy = [r for r in runs
+                  if r.get("name") == "AI交易引擎定时任务"
+                  and r.get("status") in ("queued", "in_progress", "requested", "waiting", "pending")]
+          if busy:
+              print("已有运行中的交易任务，跳过：run " + str(busy[0]["id"]))
+              raise SystemExit(0)
+
+          # 2) 最近 30 分钟内跑完过一次 → 说明跑过了，是数据本身没变，再派也没用
+          def _age_min(iso):
+              try:
+                  dt = datetime.datetime.strptime(iso, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+                  return (datetime.datetime.now(timezone.utc) - dt).total_seconds() / 60
+              except Exception:
+                  return 9999
+
+          recent_ok = [r for r in runs
+                       if r.get("name") == "AI交易引擎定时任务"
+                       and r.get("status") == "completed"
+                       and _age_min(r.get("created_at", "")) < 30]
+          if recent_ok:
+              print("最近 30 分钟内已跑过（run %s，%.0f 分钟前），跳过"
+                    % (recent_ok[0]["id"], _age_min(recent_ok[0].get("created_at", ""))))
+              raise SystemExit(0)
+
+          # 3) 看 data.json 的 last_update 落后多久（绕过 CDN 缓存）
+          url = ("https://raw.githubusercontent.com/orion-x05/trade-panel/main/data.json?nocache="
+                 + str(int(now.timestamp())))
+          req = urllib.request.Request(url, headers={"Cache-Control": "no-cache"})
           with urllib.request.urlopen(req) as r:
-              print("✅ 补跑已提交，HTTP", r.status)
+              d = json.loads(r.read().decode())
+
+          raw = str(d.get("last_update", "")).replace("T", " ")
+          try:
+              lu = datetime.datetime.fromisoformat(raw)
+              if lu.tzinfo is None:
+                  lu = lu.replace(tzinfo=BJ)
+              lag = (now - lu).total_seconds() / 60
+          except Exception:
+              lu, lag = None, 9999
+              raw = raw or "--"
+
+          if lag > 40:
+              print("⚠️ 数据落后 %.0f 分钟（last_update=%s，trade_date=%s），派发一次补跑"
+                    % (lag, raw, d.get("trade_date")))
+              gh("/actions/workflows/trade.yml/dispatches", "POST",
+                 {"ref": "main", "inputs": {"force_summary": "false"}})
+              print("✅ 补跑已提交")
+          else:
+              print("数据新鲜（落后 %.0f 分钟），无需补跑" % lag)
           PYEOF
