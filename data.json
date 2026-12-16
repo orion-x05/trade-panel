@@ -208,9 +208,9 @@
         101707.419,
         102131.419,
         101917.174,
-        101875.174
+        101861.174
       ],
-      "asset": 101875.174,
+      "asset": 101861.174,
       "asset_history": [
         100000,
         100000,
@@ -251,11 +251,11 @@
         101707.419,
         102131.419,
         101917.174,
-        101875.174
+        101861.174
       ],
       "winRate": 0.4,
       "plRatio": 3.3,
-      "sharpe": 2.46,
+      "sharpe": 2.44,
       "maxDrawdown": 0.0143
     },
     {
@@ -950,9 +950,9 @@
         101198.455,
         101216.455,
         101386.029,
-        101201.029
+        101166.029
       ],
-      "asset": 101201.029,
+      "asset": 101166.029,
       "asset_history": [
         100000,
         100000,
@@ -993,11 +993,11 @@
         101198.455,
         101216.455,
         101386.029,
-        101201.029
+        101166.029
       ],
       "winRate": 0.25,
       "plRatio": 10.85,
-      "sharpe": 1.94,
+      "sharpe": 1.87,
       "maxDrawdown": 0.0066
     },
     {
@@ -1274,7 +1274,7 @@
       "maxDrawdown": 0.0006
     }
   ],
-  "last_update": "2026-12-16T10:34:00.980934",
+  "last_update": "2026-12-16T10:51:12.082923",
   "trades": [],
   "market_trend": "bull",
   "tuned_roles": {
@@ -1380,7 +1380,7 @@
     "D2": 0.004,
     "D3": 0.015,
     "D4": 0.0,
-    "D5": 0.003,
+    "D5": 0.002,
     "D6": 0.002,
     "D7": 0.001
   },
@@ -1438,7 +1438,7 @@
     }
   },
   "market_sentiment": {
-    "breadth": 0.12,
+    "breadth": 0.2,
     "divergent": false,
     "pessimism": 0.14,
     "contagion": 0.43
@@ -1640,7 +1640,7 @@
       "conviction": 1.3,
       "patience": 1.4,
       "mood": 0.159,
-      "drawdown": 0.003,
+      "drawdown": 0.002,
       "reflect": {
         "bad_sectors": [],
         "bad_trends": [
@@ -1699,9 +1699,9 @@
     }
   },
   "dashboard_summary": {
-    "total_assets": 703458.83,
-    "total_pnl": 3458.83,
-    "total_pnl_pct": 0.0049,
+    "total_assets": 703579.83,
+    "total_pnl": 3579.83,
+    "total_pnl_pct": 0.0051,
     "best_role": {
       "id": "D4",
       "name": "啸",
@@ -1715,7 +1715,7 @@
     "active_roles": 2,
     "total_trades": 24,
     "roles_count": 7,
-    "last_update": "2026-12-16T10:09:15.744078"
+    "last_update": "2026-12-16T10:34:00.980934"
   },
   "data_version": 3,
   "theme_history": {
@@ -3411,10 +3411,14 @@
         "max_lb": 3
       },
       "半导体": {
+        "n": 3,
+        "max_lb": 2
+      },
+      "电池": {
         "n": 2,
         "max_lb": 2
       },
-      "通用设备": {
+      "汽车零部": {
         "n": 1,
         "max_lb": 2
       },
@@ -3427,6 +3431,14 @@
         "max_lb": 1
       },
       "消费电子": {
+        "n": 1,
+        "max_lb": 1
+      },
+      "电机Ⅱ": {
+        "n": 1,
+        "max_lb": 1
+      },
+      "电力": {
         "n": 1,
         "max_lb": 1
       },
@@ -3445,14 +3457,6 @@
       "化学原料": {
         "n": 1,
         "max_lb": 1
-      },
-      "其他电子": {
-        "n": 1,
-        "max_lb": 1
-      },
-      "电网设备": {
-        "n": 1,
-        "max_lb": 1
       }
     }
   },
@@ -3464,20 +3468,20 @@
         "n": 2,
         "max_lb": 3,
         "lb_sum": 5,
-        "seal": 4.23,
+        "seal": 4.06,
         "boom": 0,
         "stocks": [
           {
             "name": "首开股份",
             "code": "600376",
             "lbc": 3,
-            "fund": 1.44
+            "fund": 1.23
           },
           {
             "name": "广宇集团",
             "code": "002133",
             "lbc": 2,
-            "fund": 2.79
+            "fund": 2.83
           }
         ],
         "avg_lb": 2.5,
@@ -3494,14 +3498,14 @@
         "n": 1,
         "max_lb": 3,
         "lb_sum": 3,
-        "seal": 1.61,
+        "seal": 1.32,
         "boom": 0,
         "stocks": [
           {
             "name": "中旗新材",
             "code": "001212",
             "lbc": 3,
-            "fund": 1.61
+            "fund": 1.32
           }
         ],
         "avg_lb": 3.0,
@@ -3515,77 +3519,113 @@
       },
       {
         "name": "半导体",
-        "n": 2,
+        "n": 3,
         "max_lb": 2,
-        "lb_sum": 3,
-        "seal": 10.4,
+        "lb_sum": 4,
+        "seal": 12.14,
         "boom": 0,
         "stocks": [
           {
             "name": "电科芯片",
             "code": "600877",
             "lbc": 2,
-            "fund": 2.2
+            "fund": 1.96
           },
           {
             "name": "至纯科技",
             "code": "603690",
             "lbc": 1,
-            "fund": 8.2
+            "fund": 5.25
+          },
+          {
+            "name": "大为股份",
+            "code": "002213",
+            "lbc": 1,
+            "fund": 4.93
           }
         ],
-        "avg_lb": 1.5,
-        "stage": "退潮",
-        "emoji": "🌊",
+        "avg_lb": 1.3,
+        "stage": "发酵",
+        "emoji": "🚀",
         "p_n": 3,
-        "delta_n": -1,
+        "delta_n": 0,
         "sector_pct": 10.0,
-        "sector_limit_count": 2,
+        "sector_limit_count": 3,
         "sector_rank": 3
       },
       {
-        "name": "通用设备",
+        "name": "电池",
+        "n": 2,
+        "max_lb": 2,
+        "lb_sum": 3,
+        "seal": 2.36,
+        "boom": 2,
+        "stocks": [
+          {
+            "name": "紫竹高科",
+            "code": "002058",
+            "lbc": 2,
+            "fund": 1.37
+          },
+          {
+            "name": "璞源材料",
+            "code": "603196",
+            "lbc": 1,
+            "fund": 0.99
+          }
+        ],
+        "avg_lb": 1.5,
+        "stage": "发酵",
+        "emoji": "🚀",
+        "p_n": 2,
+        "delta_n": 0,
+        "sector_pct": 10.0,
+        "sector_limit_count": 2,
+        "sector_rank": 4
+      },
+      {
+        "name": "汽车零部",
         "n": 1,
         "max_lb": 2,
         "lb_sum": 2,
-        "seal": 0.33,
-        "boom": 0,
+        "seal": 1.05,
+        "boom": 1,
         "stocks": [
           {
-            "name": "华之杰",
-            "code": "603400",
+            "name": "铁流股份",
+            "code": "603926",
             "lbc": 2,
-            "fund": 0.33
+            "fund": 1.05
           }
         ],
         "avg_lb": 2.0,
-        "stage": "发酵",
-        "emoji": "🚀",
-        "p_n": 0,
-        "delta_n": 1,
+        "stage": "退潮",
+        "emoji": "🌊",
+        "p_n": 3,
+        "delta_n": -2,
         "sector_pct": 10.0,
         "sector_limit_count": 1,
-        "sector_rank": 4
+        "sector_rank": 5
       },
       {
         "name": "软件开发",
         "n": 2,
         "max_lb": 1,
         "lb_sum": 2,
-        "seal": 7.16,
+        "seal": 6.14,
         "boom": 1,
         "stocks": [
           {
             "name": "天融信",
             "code": "002212",
             "lbc": 1,
-            "fund": 3.61
+            "fund": 3.17
           },
           {
             "name": "思特奇",
             "code": "300608",
             "lbc": 1,
-            "fund": 3.55
+            "fund": 2.97
           }
         ],
         "avg_lb": 1.0,
@@ -3595,27 +3635,27 @@
         "delta_n": 2,
         "sector_pct": 14.96,
         "sector_limit_count": 2,
-        "sector_rank": 5
+        "sector_rank": 6
       },
       {
         "name": "环境治理",
         "n": 2,
         "max_lb": 1,
         "lb_sum": 2,
-        "seal": 1.69,
+        "seal": 1.71,
         "boom": 0,
         "stocks": [
           {
             "name": "华控赛格",
             "code": "000068",
             "lbc": 1,
-            "fund": 0.67
+            "fund": 0.68
           },
           {
             "name": "金圆股份",
             "code": "000546",
             "lbc": 1,
-            "fund": 1.02
+            "fund": 1.03
           }
         ],
         "avg_lb": 1.0,
@@ -3625,21 +3665,21 @@
         "delta_n": 1,
         "sector_pct": 10.13,
         "sector_limit_count": 2,
-        "sector_rank": 6
+        "sector_rank": 7
       },
       {
         "name": "消费电子",
         "n": 1,
         "max_lb": 1,
         "lb_sum": 1,
-        "seal": 5.2,
+        "seal": 4.9,
         "boom": 0,
         "stocks": [
           {
             "name": "国光电器",
             "code": "002045",
             "lbc": 1,
-            "fund": 5.2
+            "fund": 4.9
           }
         ],
         "avg_lb": 1.0,
@@ -3649,21 +3689,69 @@
         "delta_n": 1,
         "sector_pct": 9.98,
         "sector_limit_count": 1,
-        "sector_rank": 7
+        "sector_rank": 8
+      },
+      {
+        "name": "电机Ⅱ",
+        "n": 1,
+        "max_lb": 1,
+        "lb_sum": 1,
+        "seal": 4.51,
+        "boom": 1,
+        "stocks": [
+          {
+            "name": "鸣志电器",
+            "code": "603728",
+            "lbc": 1,
+            "fund": 4.51
+          }
+        ],
+        "avg_lb": 1.0,
+        "stage": "退潮",
+        "emoji": "🌊",
+        "p_n": 3,
+        "delta_n": -2,
+        "sector_pct": 10.01,
+        "sector_limit_count": 1,
+        "sector_rank": 9
+      },
+      {
+        "name": "电力",
+        "n": 1,
+        "max_lb": 1,
+        "lb_sum": 1,
+        "seal": 3.16,
+        "boom": 0,
+        "stocks": [
+          {
+            "name": "京运通",
+            "code": "601908",
+            "lbc": 1,
+            "fund": 3.16
+          }
+        ],
+        "avg_lb": 1.0,
+        "stage": "退潮",
+        "emoji": "🌊",
+        "p_n": 2,
+        "delta_n": -1,
+        "sector_pct": 10.0,
+        "sector_limit_count": 1,
+        "sector_rank": 10
       },
       {
         "name": "能源金属",
         "n": 1,
         "max_lb": 1,
         "lb_sum": 1,
-        "seal": 2.97,
+        "seal": 2.65,
         "boom": 1,
         "stocks": [
           {
             "name": "永杉锂业",
             "code": "603399",
             "lbc": 1,
-            "fund": 2.97
+            "fund": 2.65
           }
         ],
         "avg_lb": 1.0,
@@ -3673,21 +3761,21 @@
         "delta_n": 1,
         "sector_pct": 10.04,
         "sector_limit_count": 1,
-        "sector_rank": 8
+        "sector_rank": 11
       },
       {
         "name": "广告营销",
         "n": 1,
         "max_lb": 1,
         "lb_sum": 1,
-        "seal": 2.56,
+        "seal": 2.51,
         "boom": 1,
         "stocks": [
           {
             "name": "智度股份",
             "code": "000676",
             "lbc": 1,
-            "fund": 2.56
+            "fund": 2.51
           }
         ],
         "avg_lb": 1.0,
@@ -3697,21 +3785,21 @@
         "delta_n": 1,
         "sector_pct": 10.05,
         "sector_limit_count": 1,
-        "sector_rank": 9
+        "sector_rank": 12
       },
       {
         "name": "摩托车及",
         "n": 1,
         "max_lb": 1,
         "lb_sum": 1,
-        "seal": 2.01,
+        "seal": 1.97,
         "boom": 0,
         "stocks": [
           {
             "name": "千里科技",
             "code": "601777",
             "lbc": 1,
-            "fund": 2.01
+            "fund": 1.97
           }
         ],
         "avg_lb": 1.0,
@@ -3721,21 +3809,21 @@
         "delta_n": 1,
         "sector_pct": 10.06,
         "sector_limit_count": 1,
-        "sector_rank": 10
+        "sector_rank": 13
       },
       {
         "name": "化学原料",
         "n": 1,
         "max_lb": 1,
         "lb_sum": 1,
-        "seal": 1.81,
+        "seal": 1.78,
         "boom": 1,
         "stocks": [
           {
             "name": "航锦科技",
             "code": "000818",
             "lbc": 1,
-            "fund": 1.81
+            "fund": 1.78
           }
         ],
         "avg_lb": 1.0,
@@ -3745,55 +3833,7 @@
         "delta_n": 1,
         "sector_pct": 10.0,
         "sector_limit_count": 1,
-        "sector_rank": 11
-      },
-      {
-        "name": "其他电子",
-        "n": 1,
-        "max_lb": 1,
-        "lb_sum": 1,
-        "seal": 0.97,
-        "boom": 0,
-        "stocks": [
-          {
-            "name": "睿能科技",
-            "code": "603933",
-            "lbc": 1,
-            "fund": 0.97
-          }
-        ],
-        "avg_lb": 1.0,
-        "stage": "启动",
-        "emoji": "🌱",
-        "p_n": 0,
-        "delta_n": 1,
-        "sector_pct": 9.98,
-        "sector_limit_count": 1,
-        "sector_rank": 12
-      },
-      {
-        "name": "电网设备",
-        "n": 1,
-        "max_lb": 1,
-        "lb_sum": 1,
-        "seal": 0.67,
-        "boom": 4,
-        "stocks": [
-          {
-            "name": "远程股份",
-            "code": "002692",
-            "lbc": 1,
-            "fund": 0.67
-          }
-        ],
-        "avg_lb": 1.0,
-        "stage": "启动",
-        "emoji": "🌱",
-        "p_n": 0,
-        "delta_n": 1,
-        "sector_pct": 10.03,
-        "sector_limit_count": 1,
-        "sector_rank": 13
+        "sector_rank": 14
       }
     ],
     "ladder": {
@@ -3804,14 +3844,14 @@
           "code": "600376",
           "lbc": 3,
           "hybk": "房地产开",
-          "fund": 1.44
+          "fund": 1.23
         },
         {
           "name": "中旗新材",
           "code": "001212",
           "lbc": 3,
           "hybk": "装修建材",
-          "fund": 1.61
+          "fund": 1.32
         }
       ],
       "lb2": [
@@ -3820,21 +3860,28 @@
           "code": "002133",
           "lbc": 2,
           "hybk": "房地产开",
-          "fund": 2.79
-        },
-        {
-          "name": "华之杰",
-          "code": "603400",
-          "lbc": 2,
-          "hybk": "通用设备",
-          "fund": 0.33
+          "fund": 2.83
         },
         {
           "name": "电科芯片",
           "code": "600877",
           "lbc": 2,
           "hybk": "半导体",
-          "fund": 2.2
+          "fund": 1.96
+        },
+        {
+          "name": "紫竹高科",
+          "code": "002058",
+          "lbc": 2,
+          "hybk": "电池",
+          "fund": 1.37
+        },
+        {
+          "name": "铁流股份",
+          "code": "603926",
+          "lbc": 2,
+          "hybk": "汽车零部",
+          "fund": 1.05
         }
       ],
       "lb1": [
@@ -3843,92 +3890,120 @@
           "code": "601777",
           "lbc": 1,
           "hybk": "摩托车及",
-          "fund": 2.01
+          "fund": 1.97
         },
         {
           "name": "国光电器",
           "code": "002045",
           "lbc": 1,
           "hybk": "消费电子",
-          "fund": 5.2
+          "fund": 4.9
         },
         {
           "name": "智度股份",
           "code": "000676",
           "lbc": 1,
           "hybk": "广告营销",
-          "fund": 2.56
+          "fund": 2.51
+        },
+        {
+          "name": "鸣志电器",
+          "code": "603728",
+          "lbc": 1,
+          "hybk": "电机Ⅱ",
+          "fund": 4.51
         },
         {
           "name": "远程股份",
           "code": "002692",
           "lbc": 1,
           "hybk": "电网设备",
-          "fund": 0.67
+          "fund": 0.65
         },
         {
           "name": "华控赛格",
           "code": "000068",
           "lbc": 1,
           "hybk": "环境治理",
-          "fund": 0.67
+          "fund": 0.68
+        },
+        {
+          "name": "璞源材料",
+          "code": "603196",
+          "lbc": 1,
+          "hybk": "电池",
+          "fund": 0.99
         },
         {
           "name": "天融信",
           "code": "002212",
           "lbc": 1,
           "hybk": "软件开发",
-          "fund": 3.61
+          "fund": 3.17
         },
         {
           "name": "航锦科技",
           "code": "000818",
           "lbc": 1,
           "hybk": "化学原料",
-          "fund": 1.81
+          "fund": 1.78
         },
         {
           "name": "金圆股份",
           "code": "000546",
           "lbc": 1,
           "hybk": "环境治理",
-          "fund": 1.02
+          "fund": 1.03
         },
         {
           "name": "睿能科技",
           "code": "603933",
           "lbc": 1,
           "hybk": "其他电子",
-          "fund": 0.97
+          "fund": 0.91
         },
         {
           "name": "思特奇",
           "code": "300608",
           "lbc": 1,
           "hybk": "软件开发",
-          "fund": 3.55
+          "fund": 2.97
         },
         {
           "name": "永杉锂业",
           "code": "603399",
           "lbc": 1,
           "hybk": "能源金属",
-          "fund": 2.97
+          "fund": 2.65
         },
         {
           "name": "至纯科技",
           "code": "603690",
           "lbc": 1,
           "hybk": "半导体",
-          "fund": 8.2
+          "fund": 5.25
+        },
+        {
+          "name": "大为股份",
+          "code": "002213",
+          "lbc": 1,
+          "hybk": "半导体",
+          "fund": 4.93
+        },
+        {
+          "name": "京运通",
+          "code": "601908",
+          "lbc": 1,
+          "hybk": "电力",
+          "fund": 3.16
         }
       ]
     },
-    "zt_count": 17,
-    "dt_count": 20,
-    "zt_tc": 17,
-    "dt_tc": 20,
-    "asof": "2026-12-16 10:31"
+    "zt_count": 22,
+    "dt_count": 16,
+    "zt_tc": 22,
+    "dt_tc": 16,
+    "asof": "2026-12-16 10:49"
   },
   "limit_decoded": {
     "ok": true,
@@ -3939,7 +4014,7 @@
         "zdp": 10.07,
         "lbc": 3,
         "limit_type": "连板",
-        "fund": 1.44,
+        "fund": 1.23,
         "hs": 1.6,
         "zbc": 0,
         "hybk": "房地产开",
@@ -3953,8 +4028,8 @@
         "zdp": 10.0,
         "lbc": 3,
         "limit_type": "连板",
-        "fund": 1.61,
-        "hs": 9.5,
+        "fund": 1.32,
+        "hs": 9.7,
         "zbc": 0,
         "hybk": "装修建材",
         "fbt": "10:19",
@@ -3967,27 +4042,13 @@
         "zdp": 9.92,
         "lbc": 2,
         "limit_type": "连板",
-        "fund": 2.79,
+        "fund": 2.83,
         "hs": 5.5,
         "zbc": 0,
         "hybk": "房地产开",
         "fbt": "09:30",
         "ltsz": 21.3,
-        "decode": "房地产开方向2板，题材发酵中段，明日是3进4的关键验证；早盘快速封板，资金抢筹坚决，隔日溢价概率高；封单2.79亿，封板结实。"
-      },
-      {
-        "code": "603400",
-        "name": "华之杰",
-        "zdp": 10.0,
-        "lbc": 2,
-        "limit_type": "连板",
-        "fund": 0.33,
-        "hs": 6.0,
-        "zbc": 0,
-        "hybk": "通用设备",
-        "fbt": "09:30",
-        "ltsz": 13.6,
-        "decode": "通用设备方向2板，题材发酵中段，明日是3进4的关键验证；早盘快速封板，资金抢筹坚决，隔日溢价概率高。"
+        "decode": "房地产开方向2板，题材发酵中段，明日是3进4的关键验证；早盘快速封板，资金抢筹坚决，隔日溢价概率高；封单2.83亿，封板结实。"
       },
       {
         "code": "600877",
@@ -3995,13 +4056,41 @@
         "zdp": 9.98,
         "lbc": 2,
         "limit_type": "连板",
-        "fund": 2.2,
-        "hs": 5.4,
+        "fund": 1.96,
+        "hs": 5.5,
         "zbc": 0,
         "hybk": "半导体",
         "fbt": "09:51",
         "ltsz": 147.4,
-        "decode": "半导体方向2板，题材发酵中段，明日是3进4的关键验证；封单2.2亿，封板结实。"
+        "decode": "半导体方向2板，题材发酵中段，明日是3进4的关键验证。"
+      },
+      {
+        "code": "002058",
+        "name": "紫竹高科",
+        "zdp": 10.0,
+        "lbc": 2,
+        "limit_type": "连板",
+        "fund": 1.37,
+        "hs": 16.3,
+        "zbc": 1,
+        "hybk": "电池",
+        "fbt": "10:08",
+        "ltsz": 33.9,
+        "decode": "电池方向2板，题材发酵中段，明日是3进4的关键验证；换手率16.3%，筹码剧烈交换。"
+      },
+      {
+        "code": "603926",
+        "name": "铁流股份",
+        "zdp": 10.0,
+        "lbc": 2,
+        "limit_type": "连板",
+        "fund": 1.05,
+        "hs": 8.9,
+        "zbc": 1,
+        "hybk": "汽车零部",
+        "fbt": "10:44",
+        "ltsz": 58.4,
+        "decode": "汽车零部方向2板，题材发酵中段，明日是3进4的关键验证。"
       },
       {
         "code": "601777",
@@ -4009,13 +4098,13 @@
         "zdp": 10.06,
         "lbc": 1,
         "limit_type": "首板",
-        "fund": 2.01,
-        "hs": 0.3,
+        "fund": 1.97,
+        "hs": 0.4,
         "zbc": 0,
         "hybk": "摩托车及",
         "fbt": "09:25",
         "ltsz": 306.5,
-        "decode": "摩托车及方向首板，题材扩散或新方向试探，关注次日能否连板确认；早盘快速封板，资金抢筹坚决，隔日溢价概率高；封单2.01亿，封板结实。"
+        "decode": "摩托车及方向首板，题材扩散或新方向试探，关注次日能否连板确认；早盘快速封板，资金抢筹坚决，隔日溢价概率高。"
       },
       {
         "code": "002045",
@@ -4023,13 +4112,13 @@
         "zdp": 9.98,
         "lbc": 1,
         "limit_type": "首板",
-        "fund": 5.2,
-        "hs": 4.4,
+        "fund": 4.9,
+        "hs": 4.5,
         "zbc": 0,
         "hybk": "消费电子",
         "fbt": "09:30",
         "ltsz": 62.5,
-        "decode": "消费电子方向首板，题材扩散或新方向试探，关注次日能否连板确认；早盘快速封板，资金抢筹坚决，隔日溢价概率高；封单5.2亿，封板结实。"
+        "decode": "消费电子方向首板，题材扩散或新方向试探，关注次日能否连板确认；早盘快速封板，资金抢筹坚决，隔日溢价概率高；封单4.9亿，封板结实。"
       },
       {
         "code": "000676",
@@ -4037,13 +4126,27 @@
         "zdp": 10.05,
         "lbc": 1,
         "limit_type": "首板",
-        "fund": 2.56,
-        "hs": 6.6,
+        "fund": 2.51,
+        "hs": 6.7,
         "zbc": 1,
         "hybk": "广告营销",
         "fbt": "09:32",
         "ltsz": 85.0,
-        "decode": "广告营销方向首板，题材扩散或新方向试探，关注次日能否连板确认；早盘快速封板，资金抢筹坚决，隔日溢价概率高；封单2.56亿，封板结实。"
+        "decode": "广告营销方向首板，题材扩散或新方向试探，关注次日能否连板确认；早盘快速封板，资金抢筹坚决，隔日溢价概率高；封单2.51亿，封板结实。"
+      },
+      {
+        "code": "603728",
+        "name": "鸣志电器",
+        "zdp": 10.01,
+        "lbc": 1,
+        "limit_type": "首板",
+        "fund": 4.51,
+        "hs": 4.3,
+        "zbc": 1,
+        "hybk": "电机Ⅱ",
+        "fbt": "09:33",
+        "ltsz": 253.2,
+        "decode": "电机Ⅱ方向首板，题材扩散或新方向试探，关注次日能否连板确认；早盘快速封板，资金抢筹坚决，隔日溢价概率高；封单4.51亿，封板结实。"
       },
       {
         "code": "002692",
@@ -4051,8 +4154,8 @@
         "zdp": 10.03,
         "lbc": 1,
         "limit_type": "首板",
-        "fund": 0.67,
-        "hs": 10.5,
+        "fund": 0.65,
+        "hs": 10.6,
         "zbc": 4,
         "hybk": "电网设备",
         "fbt": "09:34",
@@ -4065,7 +4168,7 @@
         "zdp": 10.19,
         "lbc": 1,
         "limit_type": "首板",
-        "fund": 0.67,
+        "fund": 0.68,
         "hs": 2.2,
         "zbc": 0,
         "hybk": "环境治理",
@@ -4074,18 +4177,32 @@
         "decode": "环境治理方向首板，题材扩散或新方向试探，关注次日能否连板确认；早盘快速封板，资金抢筹坚决，隔日溢价概率高。"
       },
       {
+        "code": "603196",
+        "name": "璞源材料",
+        "zdp": 10.01,
+        "lbc": 1,
+        "limit_type": "首板",
+        "fund": 0.99,
+        "hs": 3.2,
+        "zbc": 1,
+        "hybk": "电池",
+        "fbt": "09:38",
+        "ltsz": 36.5,
+        "decode": "电池方向首板，题材扩散或新方向试探，关注次日能否连板确认。"
+      },
+      {
         "code": "002212",
         "name": "天融信",
         "zdp": 9.94,
         "lbc": 1,
         "limit_type": "首板",
-        "fund": 3.61,
-        "hs": 7.8,
+        "fund": 3.17,
+        "hs": 8.0,
         "zbc": 1,
         "hybk": "软件开发",
         "fbt": "09:42",
         "ltsz": 81.3,
-        "decode": "软件开发方向首板，题材扩散或新方向试探，关注次日能否连板确认；封单3.61亿，封板结实。"
+        "decode": "软件开发方向首板，题材扩散或新方向试探，关注次日能否连板确认；封单3.17亿，封板结实。"
       },
       {
         "code": "000818",
@@ -4093,7 +4210,7 @@
         "zdp": 10.0,
         "lbc": 1,
         "limit_type": "首板",
-        "fund": 1.81,
+        "fund": 1.78,
         "hs": 7.6,
         "zbc": 1,
         "hybk": "化学原料",
@@ -4107,7 +4224,7 @@
         "zdp": 10.08,
         "lbc": 1,
         "limit_type": "首板",
-        "fund": 1.02,
+        "fund": 1.03,
         "hs": 1.9,
         "zbc": 0,
         "hybk": "环境治理",
@@ -4121,7 +4238,7 @@
         "zdp": 9.98,
         "lbc": 1,
         "limit_type": "首板",
-        "fund": 0.97,
+        "fund": 0.91,
         "hs": 2.6,
         "zbc": 0,
         "hybk": "其他电子",
@@ -4135,13 +4252,13 @@
         "zdp": 19.98,
         "lbc": 1,
         "limit_type": "首板",
-        "fund": 3.55,
-        "hs": 14.3,
+        "fund": 2.97,
+        "hs": 14.5,
         "zbc": 0,
         "hybk": "软件开发",
         "fbt": "09:54",
         "ltsz": 32.7,
-        "decode": "软件开发方向首板，题材扩散或新方向试探，关注次日能否连板确认；封单3.55亿，封板结实。"
+        "decode": "软件开发方向首板，题材扩散或新方向试探，关注次日能否连板确认；封单2.97亿，封板结实。"
       },
       {
         "code": "603399",
@@ -4149,13 +4266,13 @@
         "zdp": 10.04,
         "lbc": 1,
         "limit_type": "首板",
-        "fund": 2.97,
-        "hs": 8.8,
+        "fund": 2.65,
+        "hs": 9.0,
         "zbc": 1,
         "hybk": "能源金属",
         "fbt": "09:59",
         "ltsz": 55.0,
-        "decode": "能源金属方向首板，题材扩散或新方向试探，关注次日能否连板确认；封单2.97亿，封板结实。"
+        "decode": "能源金属方向首板，题材扩散或新方向试探，关注次日能否连板确认；封单2.65亿，封板结实。"
       },
       {
         "code": "603690",
@@ -4163,13 +4280,41 @@
         "zdp": 10.03,
         "lbc": 1,
         "limit_type": "首板",
-        "fund": 8.2,
-        "hs": 6.2,
+        "fund": 5.25,
+        "hs": 6.6,
         "zbc": 0,
         "hybk": "半导体",
         "fbt": "10:18",
         "ltsz": 80.3,
-        "decode": "半导体方向首板，题材扩散或新方向试探，关注次日能否连板确认；封单8.2亿，封板结实。"
+        "decode": "半导体方向首板，题材扩散或新方向试探，关注次日能否连板确认；封单5.25亿，封板结实。"
+      },
+      {
+        "code": "002213",
+        "name": "大为股份",
+        "zdp": 10.0,
+        "lbc": 1,
+        "limit_type": "首板",
+        "fund": 4.93,
+        "hs": 8.2,
+        "zbc": 0,
+        "hybk": "半导体",
+        "fbt": "10:46",
+        "ltsz": 45.8,
+        "decode": "半导体方向首板，题材扩散或新方向试探，关注次日能否连板确认；封单4.93亿，封板结实。"
+      },
+      {
+        "code": "601908",
+        "name": "京运通",
+        "zdp": 10.0,
+        "lbc": 1,
+        "limit_type": "首板",
+        "fund": 3.16,
+        "hs": 2.0,
+        "zbc": 0,
+        "hybk": "电力",
+        "fbt": "10:47",
+        "ltsz": 66.4,
+        "decode": "电力方向首板，题材扩散或新方向试探，关注次日能否连板确认；封单3.16亿，封板结实。"
       }
     ],
     "dt_rows": [
@@ -4183,20 +4328,11 @@
         "ltsz": 59.1
       },
       {
-        "code": "000409",
-        "name": "云鼎科技",
-        "zdp": -9.98,
-        "days": 2,
-        "hs": 8.6,
-        "hybk": "IT服务Ⅱ",
-        "ltsz": 53.3
-      },
-      {
         "code": "000530",
         "name": "冰山冷热",
         "zdp": -10.02,
         "days": 2,
-        "hs": 10.2,
+        "hs": 10.3,
         "hybk": "通用设备",
         "ltsz": 66.8
       },
@@ -4232,43 +4368,16 @@
         "name": "荣联科技",
         "zdp": -9.97,
         "days": 2,
-        "hs": 15.4,
+        "hs": 15.6,
         "hybk": "IT服务Ⅱ",
         "ltsz": 74.1
-      },
-      {
-        "code": "605577",
-        "name": "龙版传媒",
-        "zdp": -10.02,
-        "days": 2,
-        "hs": 3.7,
-        "hybk": "出版",
-        "ltsz": 70.7
-      },
-      {
-        "code": "000759",
-        "name": "中百集团",
-        "zdp": -9.92,
-        "days": 1,
-        "hs": 13.3,
-        "hybk": "一般零售",
-        "ltsz": 35.1
-      },
-      {
-        "code": "603030",
-        "name": "全筑股份",
-        "zdp": -9.96,
-        "days": 1,
-        "hs": 9.4,
-        "hybk": "装修装饰",
-        "ltsz": 28.6
       },
       {
         "code": "603629",
         "name": "利通电子",
         "zdp": -10.0,
         "days": 1,
-        "hs": 6.0,
+        "hs": 6.2,
         "hybk": "消费电子",
         "ltsz": 195.2
       },
@@ -4277,7 +4386,7 @@
         "name": "协鑫能科",
         "zdp": -9.97,
         "days": 1,
-        "hs": 1.2,
+        "hs": 1.3,
         "hybk": "电力",
         "ltsz": 164.1
       },
@@ -4340,7 +4449,7 @@
         "name": "神州信息",
         "zdp": -9.96,
         "days": 1,
-        "hs": 14.0,
+        "hs": 15.6,
         "hybk": "IT服务Ⅱ",
         "ltsz": 122.4
       },
@@ -4354,17 +4463,17 @@
         "ltsz": 46.0
       }
     ],
-    "zt_count": 17,
-    "dt_count": 20,
-    "zt_tc": 17,
-    "dt_tc": 20,
-    "boom": 8,
+    "zt_count": 22,
+    "dt_count": 16,
+    "zt_tc": 22,
+    "dt_tc": 16,
+    "boom": 12,
     "max_lb": 3,
     "early": 8,
-    "seal_sum": 41.6,
+    "seal_sum": 51.8,
     "mood": "低迷",
     "mood_emoji": "🧊",
-    "asof": "2026-12-16 10:31",
+    "asof": "2026-12-16 10:49",
     "trade_date": "2026-12-16"
   },
   "research_feed": {
@@ -4890,15 +4999,6 @@
         "code": "000516",
         "name": "国际医学",
         "date": "2026-12-14",
-        "orgs": "恒盈资产",
-        "num": 4,
-        "sum": 8,
-        "way": "特定对象调研"
-      },
-      {
-        "code": "000516",
-        "name": "国际医学",
-        "date": "2026-12-14",
         "orgs": "招商基金",
         "num": 6,
         "sum": 8,
@@ -4910,6 +5010,24 @@
         "date": "2026-12-14",
         "orgs": "和谐汇一",
         "num": 5,
+        "sum": 8,
+        "way": "特定对象调研"
+      },
+      {
+        "code": "000516",
+        "name": "国际医学",
+        "date": "2026-12-14",
+        "orgs": "腾跃基金",
+        "num": 8,
+        "sum": 8,
+        "way": "特定对象调研"
+      },
+      {
+        "code": "000516",
+        "name": "国际医学",
+        "date": "2026-12-14",
+        "orgs": "国联基金",
+        "num": 7,
         "sum": 8,
         "way": "特定对象调研"
       },
@@ -4935,37 +5053,19 @@
         "code": "000516",
         "name": "国际医学",
         "date": "2026-12-14",
+        "orgs": "恒盈资产",
+        "num": 4,
+        "sum": 8,
+        "way": "特定对象调研"
+      },
+      {
+        "code": "000516",
+        "name": "国际医学",
+        "date": "2026-12-14",
         "orgs": "广发基金",
         "num": 3,
         "sum": 8,
         "way": "特定对象调研"
-      },
-      {
-        "code": "000516",
-        "name": "国际医学",
-        "date": "2026-12-14",
-        "orgs": "国联基金",
-        "num": 7,
-        "sum": 8,
-        "way": "特定对象调研"
-      },
-      {
-        "code": "000516",
-        "name": "国际医学",
-        "date": "2026-12-14",
-        "orgs": "腾跃基金",
-        "num": 8,
-        "sum": 8,
-        "way": "特定对象调研"
-      },
-      {
-        "code": "001314",
-        "name": "亿道信息",
-        "date": "2026-12-15",
-        "orgs": "华鑫证券",
-        "num": 1,
-        "sum": 8,
-        "way": "特定对象调研,现场参观"
       },
       {
         "code": "001314",
@@ -4973,24 +5073,6 @@
         "date": "2026-12-15",
         "orgs": "全新好私募基金",
         "num": 6,
-        "sum": 8,
-        "way": "特定对象调研,现场参观"
-      },
-      {
-        "code": "001314",
-        "name": "亿道信息",
-        "date": "2026-12-15",
-        "orgs": "华润银行",
-        "num": 7,
-        "sum": 8,
-        "way": "特定对象调研,现场参观"
-      },
-      {
-        "code": "001314",
-        "name": "亿道信息",
-        "date": "2026-12-15",
-        "orgs": "五矿证券",
-        "num": 8,
         "sum": 8,
         "way": "特定对象调研,现场参观"
       },
@@ -5007,8 +5089,17 @@
         "code": "001314",
         "name": "亿道信息",
         "date": "2026-12-15",
-        "orgs": "红思客资产",
-        "num": 3,
+        "orgs": "五矿证券",
+        "num": 8,
+        "sum": 8,
+        "way": "特定对象调研,现场参观"
+      },
+      {
+        "code": "001314",
+        "name": "亿道信息",
+        "date": "2026-12-15",
+        "orgs": "华润银行",
+        "num": 7,
         "sum": 8,
         "way": "特定对象调研,现场参观"
       },
@@ -5025,8 +5116,26 @@
         "code": "001314",
         "name": "亿道信息",
         "date": "2026-12-15",
+        "orgs": "华鑫证券",
+        "num": 1,
+        "sum": 8,
+        "way": "特定对象调研,现场参观"
+      },
+      {
+        "code": "001314",
+        "name": "亿道信息",
+        "date": "2026-12-15",
         "orgs": "首创证券",
         "num": 4,
+        "sum": 8,
+        "way": "特定对象调研,现场参观"
+      },
+      {
+        "code": "001314",
+        "name": "亿道信息",
+        "date": "2026-12-15",
+        "orgs": "红思客资产",
+        "num": 3,
         "sum": 8,
         "way": "特定对象调研,现场参观"
       },
@@ -5034,8 +5143,35 @@
         "code": "002215",
         "name": "诺普信",
         "date": "2026-12-15",
-        "orgs": "国联安基金",
-        "num": 12,
+        "orgs": "青骊投资",
+        "num": 17,
+        "sum": 27,
+        "way": "分析师会议"
+      },
+      {
+        "code": "002215",
+        "name": "诺普信",
+        "date": "2026-12-15",
+        "orgs": "鲸域资产",
+        "num": 16,
+        "sum": 27,
+        "way": "分析师会议"
+      },
+      {
+        "code": "002215",
+        "name": "诺普信",
+        "date": "2026-12-15",
+        "orgs": "上海玖鹏资产",
+        "num": 19,
+        "sum": 27,
+        "way": "分析师会议"
+      },
+      {
+        "code": "002215",
+        "name": "诺普信",
+        "date": "2026-12-15",
+        "orgs": "青银理财",
+        "num": 18,
         "sum": 27,
         "way": "分析师会议"
       },
@@ -5052,8 +5188,8 @@
         "code": "002215",
         "name": "诺普信",
         "date": "2026-12-15",
-        "orgs": "和谐健康保险",
-        "num": 14,
+        "orgs": "国联安基金",
+        "num": 12,
         "sum": 27,
         "way": "分析师会议"
       },
@@ -5061,40 +5197,13 @@
         "code": "002215",
         "name": "诺普信",
         "date": "2026-12-15",
-        "orgs": "T. Rowe Price",
-        "num": 4,
-        "sum": 27,
-        "way": "分析师会议"
-      },
-      {
-        "code": "002215",
-        "name": "诺普信",
-        "date": "2026-12-15",
-        "orgs": "柏基投资",
-        "num": 5,
-        "sum": 27,
-        "way": "分析师会议"
-      },
-      {
-        "code": "002215",
-        "name": "诺普信",
-        "date": "2026-12-15",
-        "orgs": "浙江银万私募",
-        "num": 3,
-        "sum": 27,
-        "way": "分析师会议"
-      },
-      {
-        "code": "002215",
-        "name": "诺普信",
-        "date": "2026-12-15",
-        "orgs": "国泰海通证券",
-        "num": 1,
+        "orgs": "华宝基金",
+        "num": 15,
         "sum": 27,
         "way": "分析师会议"
       }
     ],
-    "asof": "2026-12-16 10:32"
+    "asof": "2026-12-16 10:50"
   },
   "yesterday_perf": {
     "ok": true,
@@ -5103,7 +5212,7 @@
         "code": "600719",
         "name": "大连热电",
         "yesterday_board_count": 3,
-        "today_pct": 3.08,
+        "today_pct": 0.67,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5111,7 +5220,7 @@
         "code": "001259",
         "name": "利仁科技",
         "yesterday_board_count": 2,
-        "today_pct": -8.06,
+        "today_pct": -7.57,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5127,7 +5236,7 @@
         "code": "000572",
         "name": "海马汽车",
         "yesterday_board_count": 2,
-        "today_pct": -7.92,
+        "today_pct": -7.62,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5151,7 +5260,7 @@
         "code": "600375",
         "name": "汉马科技",
         "yesterday_board_count": 1,
-        "today_pct": 2.22,
+        "today_pct": 2.53,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5159,15 +5268,15 @@
         "code": "603400",
         "name": "华之杰",
         "yesterday_board_count": 1,
-        "today_pct": 4.55,
-        "is_zt_today": true,
-        "lbc_today": 2
+        "today_pct": 5.69,
+        "is_zt_today": false,
+        "lbc_today": 0
       },
       {
         "code": "603119",
         "name": "浙江荣泰",
         "yesterday_board_count": 1,
-        "today_pct": 1.65,
+        "today_pct": 5.64,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5175,7 +5284,7 @@
         "code": "300278",
         "name": "华昌达",
         "yesterday_board_count": 1,
-        "today_pct": 3.87,
+        "today_pct": 6.54,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5183,7 +5292,7 @@
         "code": "002480",
         "name": "新筑股份",
         "yesterday_board_count": 1,
-        "today_pct": -3.72,
+        "today_pct": -3.55,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5191,7 +5300,7 @@
         "code": "003021",
         "name": "兆威机电",
         "yesterday_board_count": 1,
-        "today_pct": 4.31,
+        "today_pct": 6.71,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5199,7 +5308,7 @@
         "code": "002031",
         "name": "巨轮智能",
         "yesterday_board_count": 1,
-        "today_pct": 3.14,
+        "today_pct": 3.92,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5207,7 +5316,7 @@
         "code": "603637",
         "name": "镇海股份",
         "yesterday_board_count": 1,
-        "today_pct": -4.74,
+        "today_pct": -3.19,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5215,15 +5324,15 @@
         "code": "002058",
         "name": "紫竹高科",
         "yesterday_board_count": 1,
-        "today_pct": 4.56,
-        "is_zt_today": false,
-        "lbc_today": 0
+        "today_pct": 10.0,
+        "is_zt_today": true,
+        "lbc_today": 2
       },
       {
         "code": "600403",
         "name": "大有能源",
         "yesterday_board_count": 1,
-        "today_pct": -0.84,
+        "today_pct": -2.36,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5231,7 +5340,7 @@
         "code": "002674",
         "name": "兴业科技",
         "yesterday_board_count": 1,
-        "today_pct": -2.16,
+        "today_pct": 0.06,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5239,7 +5348,7 @@
         "code": "600903",
         "name": "贵州燃气",
         "yesterday_board_count": 1,
-        "today_pct": 1.46,
+        "today_pct": 1.63,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5255,7 +5364,7 @@
         "code": "301513",
         "name": "尚水智能",
         "yesterday_board_count": 1,
-        "today_pct": 2.1,
+        "today_pct": 4.28,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5263,7 +5372,7 @@
         "code": "603200",
         "name": "上海洗霸",
         "yesterday_board_count": 1,
-        "today_pct": -1.65,
+        "today_pct": 1.6,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5271,7 +5380,7 @@
         "code": "000593",
         "name": "德龙汇能",
         "yesterday_board_count": 1,
-        "today_pct": -0.58,
+        "today_pct": 0.19,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5279,7 +5388,7 @@
         "code": "603203",
         "name": "快克智能",
         "yesterday_board_count": 1,
-        "today_pct": -0.17,
+        "today_pct": 0.22,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5287,7 +5396,7 @@
         "code": "600171",
         "name": "上海贝岭",
         "yesterday_board_count": 1,
-        "today_pct": 5.13,
+        "today_pct": 4.58,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5303,7 +5412,7 @@
         "code": "600658",
         "name": "电子城",
         "yesterday_board_count": 1,
-        "today_pct": -6.0,
+        "today_pct": -5.52,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5311,7 +5420,7 @@
         "code": "000559",
         "name": "万向钱潮",
         "yesterday_board_count": 1,
-        "today_pct": -1.99,
+        "today_pct": -0.25,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5319,7 +5428,7 @@
         "code": "002077",
         "name": "大港股份",
         "yesterday_board_count": 1,
-        "today_pct": 3.77,
+        "today_pct": 3.48,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5327,7 +5436,7 @@
         "code": "603135",
         "name": "中重科技",
         "yesterday_board_count": 1,
-        "today_pct": -3.02,
+        "today_pct": -2.13,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5335,7 +5444,7 @@
         "code": "605488",
         "name": "福莱新材",
         "yesterday_board_count": 1,
-        "today_pct": -9.11,
+        "today_pct": -6.05,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5343,15 +5452,15 @@
         "code": "603926",
         "name": "铁流股份",
         "yesterday_board_count": 1,
-        "today_pct": 6.83,
-        "is_zt_today": false,
-        "lbc_today": 0
+        "today_pct": 10.0,
+        "is_zt_today": true,
+        "lbc_today": 2
       },
       {
         "code": "002576",
         "name": "通达动力",
         "yesterday_board_count": 1,
-        "today_pct": -0.48,
+        "today_pct": 1.57,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5359,7 +5468,7 @@
         "code": "002364",
         "name": "中恒电气",
         "yesterday_board_count": 2,
-        "today_pct": -4.27,
+        "today_pct": -3.46,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5375,7 +5484,7 @@
         "code": "301502",
         "name": "华阳智能",
         "yesterday_board_count": 1,
-        "today_pct": -3.59,
+        "today_pct": -2.18,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5383,7 +5492,7 @@
         "code": "601127",
         "name": "赛力斯",
         "yesterday_board_count": 1,
-        "today_pct": -3.24,
+        "today_pct": -3.02,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5391,7 +5500,7 @@
         "code": "605555",
         "name": "德昌股份",
         "yesterday_board_count": 1,
-        "today_pct": -1.17,
+        "today_pct": -0.17,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5399,7 +5508,7 @@
         "code": "603316",
         "name": "诚邦股份",
         "yesterday_board_count": 1,
-        "today_pct": 7.88,
+        "today_pct": 7.18,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5407,7 +5516,7 @@
         "code": "000890",
         "name": "法尔胜",
         "yesterday_board_count": 1,
-        "today_pct": -6.03,
+        "today_pct": -7.88,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -5415,20 +5524,20 @@
         "code": "600641",
         "name": "先导基电",
         "yesterday_board_count": 1,
-        "today_pct": -0.66,
+        "today_pct": 0.15,
         "is_zt_today": false,
         "lbc_today": 0
       }
     ],
     "promote": {
       "base_1to2": 34,
-      "hit_1to2": 3,
+      "hit_1to2": 4,
       "base_2to3": 5,
       "hit_2to3": 2
     },
     "basis": "昨日池实绩",
     "reason": "",
-    "asof": "2026-12-16 10:32"
+    "asof": "2026-12-16 10:50"
   },
   "margin_leverage": {
     "signal": {
@@ -5458,15 +5567,15 @@
     "end_date": "2026-12-16",
     "days": 57,
     "start": 3949.91,
-    "cur": 3615.96,
-    "ret_pct": -8.45,
+    "cur": 3624.19,
+    "ret_pct": -8.25,
     "max_drawdown": -12.04
   },
   "last_month_push": "2026-11",
   "score_pool": {
     "ok": true,
-    "asof": "2026-12-16 10:31",
-    "universe": 17,
+    "asof": "2026-12-16 10:49",
+    "universe": 22,
     "basis": "涨停梯队 + 题材热度 + 机构共识",
     "rows": [
       {
@@ -5506,7 +5615,7 @@
               "name": "流动性",
               "level": "no",
               "pass": false,
-              "value": "5 日均额 0.54 亿",
+              "value": "5 日均额 0.55 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
@@ -5522,7 +5631,7 @@
               "name": "量价触发",
               "level": "ok",
               "pass": true,
-              "value": "收 2.77 / 前高 2.52 · 量 2.68×",
+              "value": "收 2.77 / 前高 2.52 · 量 2.71×",
               "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
@@ -5555,15 +5664,15 @@
           },
           "abnormal": {
             "dev3": 20.96,
-            "idx3": 0.0,
-            "dev": 20.96,
+            "idx3": -1.74,
+            "dev": 22.7,
             "limit": 20.0,
-            "remain": -0.96,
+            "remain": -2.7,
             "risk": "高",
             "rule": "连3日累计偏离 ≥20%（主板）",
-            "dev10": 23.11,
+            "dev10": 28.33,
             "limit10": 100.0,
-            "remain10": 76.89,
+            "remain10": 71.67,
             "risk10": "低",
             "rule10": "连10日累计偏离 ≥100%",
             "ret20": 20.4,
@@ -5581,15 +5690,15 @@
         "hybk": "装修建材",
         "lbc": 3,
         "zdp": 10.0,
-        "hs": 9.5,
+        "hs": 9.7,
         "zbc": 0,
         "ltsz": 59.0,
         "consensus": 0,
-        "score": 53.2,
+        "score": 50.4,
         "parts": {
           "board": 12.9,
-          "seal": 16.1,
-          "turn": 12.2,
+          "seal": 13.2,
+          "turn": 12.3,
           "theme": 12.0,
           "inst": 0.0,
           "penalty": -0.0
@@ -5612,7 +5721,7 @@
               "name": "流动性",
               "level": "ok",
               "pass": true,
-              "value": "5 日均额 4.09 亿",
+              "value": "5 日均额 4.10 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
@@ -5628,7 +5737,7 @@
               "name": "量价触发",
               "level": "ok",
               "pass": true,
-              "value": "收 32.68 / 前高 29.71 · 量 1.44×",
+              "value": "收 32.68 / 前高 29.71 · 量 1.46×",
               "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
@@ -5644,7 +5753,7 @@
               "name": "评分与风控",
               "level": "warn",
               "pass": true,
-              "value": "评分 53.2",
+              "value": "评分 50.4",
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
@@ -5661,15 +5770,15 @@
           },
           "abnormal": {
             "dev3": 33.12,
-            "idx3": 0.0,
-            "dev": 33.12,
+            "idx3": -1.74,
+            "dev": 34.86,
             "limit": 20.0,
-            "remain": -13.12,
+            "remain": -14.86,
             "risk": "高",
             "rule": "连3日累计偏离 ≥20%（主板）",
-            "dev10": 32.9,
+            "dev10": 38.12,
             "limit10": 100.0,
-            "remain10": 67.1,
+            "remain10": 61.88,
             "risk10": "低",
             "rule10": "连10日累计偏离 ≥100%",
             "ret20": 30.0,
@@ -5691,10 +5800,10 @@
         "zbc": 0,
         "ltsz": 81.8,
         "consensus": 0,
-        "score": 50.6,
+        "score": 48.5,
         "parts": {
           "board": 12.9,
-          "seal": 14.4,
+          "seal": 12.3,
           "turn": 8.3,
           "theme": 15.0,
           "inst": 0.0,
@@ -5716,52 +5825,75 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "warn",
+              "pass": true,
+              "value": "5 日均额 1.43 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 2.45 / MA60 2.75 · 收 3.17",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "warn",
+              "pass": true,
+              "value": "收 3.17 / 前高 2.88 · 量 0.80×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "warn",
+              "pass": true,
+              "value": "5日 +34.9% · 3 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
               "name": "评分与风控",
               "level": "warn",
               "pass": true,
-              "value": "评分 50.6",
+              "value": "评分 48.5",
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 3,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
+          "points": 7,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.33,
+            "target": 3.46,
+            "stop": 2.31,
+            "atr": 0.14,
+            "upside": 9.0,
+            "downside": -27.1,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 33.19,
+            "idx3": -1.74,
+            "dev": 34.93,
+            "limit": 20.0,
+            "remain": -14.93,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 36.21,
+            "limit10": 100.0,
+            "remain10": 63.79,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 29.4,
+            "paozi": false
+          },
           "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "known": 6,
+          "rsi6": 90.3,
+          "price": 3.17
         }
       },
       {
@@ -5770,22 +5902,22 @@
         "hybk": "半导体",
         "lbc": 2,
         "zdp": 9.98,
-        "hs": 5.4,
+        "hs": 5.5,
         "zbc": 0,
         "ltsz": 147.4,
         "consensus": 0,
-        "score": 47.8,
+        "score": 47.4,
         "parts": {
           "board": 8.6,
-          "seal": 20.0,
+          "seal": 19.6,
           "turn": 10.2,
           "theme": 9.0,
           "inst": 0.0,
           "penalty": -0.0
         },
-        "board_role": "独苗",
+        "board_role": "龙头",
         "board_leader": "电科芯片",
-        "sector_n": 2,
+        "sector_n": 3,
         "gates": {
           "items": [
             {
@@ -5799,52 +5931,181 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 3.99 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 10.00 / MA60 10.57 · 收 12.45",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "ok",
+              "pass": true,
+              "value": "收 12.45 / 前高 11.32 · 量 2.07×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "ok",
+              "pass": true,
+              "value": "5日 +16.4% · 2 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
               "name": "评分与风控",
               "level": "warn",
               "pass": true,
-              "value": "评分 47.8",
+              "value": "评分 47.4",
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 3,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 10,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.59,
+            "target": 13.82,
+            "stop": 10.14,
+            "atr": 0.69,
+            "upside": 11.0,
+            "downside": -18.6,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 18.46,
+            "idx3": -1.65,
+            "dev": 20.11,
+            "limit": 20.0,
+            "remain": -0.11,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 29.33,
+            "limit10": 100.0,
+            "remain10": 70.67,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 26.8,
+            "paozi": false
+          },
+          "passed": 4,
+          "known": 6,
+          "rsi6": 86.7,
+          "price": 12.45
+        }
+      },
+      {
+        "code": "002213",
+        "name": "大为股份",
+        "hybk": "半导体",
+        "lbc": 1,
+        "zdp": 10.0,
+        "hs": 8.2,
+        "zbc": 0,
+        "ltsz": 45.8,
+        "consensus": 0,
+        "score": 44.9,
+        "parts": {
+          "board": 4.3,
+          "seal": 20.0,
+          "turn": 11.6,
+          "theme": 9.0,
+          "inst": 0.0,
+          "penalty": -0.0
+        },
+        "board_role": "跟风",
+        "board_leader": "电科芯片",
+        "sector_n": 3,
+        "gates": {
+          "items": [
+            {
+              "k": "1",
+              "name": "市值与状态",
+              "level": "ok",
+              "pass": true,
+              "value": "45.8 亿",
+              "rule": "优选 30~300 亿 / 可接受 20~800 亿 · 非 ST"
+            },
+            {
+              "k": "2",
+              "name": "流动性",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 2.34 亿",
+              "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
+            },
+            {
+              "k": "3",
+              "name": "趋势过滤",
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 19.88 / MA60 22.61 · 收 22.12",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
+            },
+            {
+              "k": "4",
+              "name": "量价触发",
+              "level": "ok",
+              "pass": true,
+              "value": "收 22.12 / 前高 21.38 · 量 1.64×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
+            },
+            {
+              "k": "5",
+              "name": "过热控制",
+              "level": "ok",
+              "pass": true,
+              "value": "5日 +7.7% · 1 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
+            },
+            {
+              "k": "6",
+              "name": "评分与风控",
+              "level": "no",
+              "pass": false,
+              "value": "评分 44.9",
+              "rule": "优选 ≥60 / 可接受 ≥45"
+            }
+          ],
+          "points": 9,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.86,
+            "target": 24.65,
+            "stop": 19.18,
+            "atr": 1.26,
+            "upside": 11.4,
+            "downside": -13.3,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 9.23,
+            "idx3": -1.65,
+            "dev": 10.88,
+            "limit": 20.0,
+            "remain": 9.12,
+            "risk": "低",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 12.69,
+            "limit10": 100.0,
+            "remain10": 87.31,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 8.0,
+            "paozi": false
+          },
+          "passed": 4,
+          "known": 6,
+          "rsi6": 77.8,
+          "price": 22.12
         }
       },
       {
@@ -5853,22 +6114,22 @@
         "hybk": "半导体",
         "lbc": 1,
         "zdp": 10.03,
-        "hs": 6.2,
+        "hs": 6.6,
         "zbc": 0,
         "ltsz": 80.3,
         "consensus": 0,
-        "score": 43.9,
+        "score": 44.1,
         "parts": {
           "board": 4.3,
           "seal": 20.0,
-          "turn": 10.6,
+          "turn": 10.8,
           "theme": 9.0,
           "inst": 0.0,
           "penalty": -0.0
         },
-        "board_role": "独苗",
+        "board_role": "跟风",
         "board_leader": "电科芯片",
-        "sector_n": 2,
+        "sector_n": 3,
         "gates": {
           "items": [
             {
@@ -5882,52 +6143,181 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 3.64 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 18.54 / MA60 20.10 · 收 20.96",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "ok",
+              "pass": true,
+              "value": "收 20.96 / 前高 19.74 · 量 1.55×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "ok",
+              "pass": true,
+              "value": "5日 +9.9% · 1 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
               "name": "评分与风控",
               "level": "no",
               "pass": false,
-              "value": "评分 43.9",
+              "value": "评分 44.1",
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 9,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.8,
+            "target": 23.38,
+            "stop": 17.95,
+            "atr": 1.21,
+            "upside": 11.6,
+            "downside": -14.4,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 12.03,
+            "idx3": -1.65,
+            "dev": 13.68,
+            "limit": 20.0,
+            "remain": 6.32,
+            "risk": "低",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 12.77,
+            "limit10": 100.0,
+            "remain10": 87.23,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 13.0,
+            "paozi": false
+          },
+          "passed": 4,
+          "known": 6,
+          "rsi6": 73.6,
+          "price": 20.96
+        }
+      },
+      {
+        "code": "002058",
+        "name": "紫竹高科",
+        "hybk": "电池",
+        "lbc": 2,
+        "zdp": 10.0,
+        "hs": 16.3,
+        "zbc": 1,
+        "ltsz": 33.9,
+        "consensus": 0,
+        "score": 39.6,
+        "parts": {
+          "board": 8.6,
+          "seal": 13.7,
+          "turn": 14.3,
+          "theme": 6.0,
+          "inst": 0.0,
+          "penalty": -3.0
+        },
+        "board_role": "独苗",
+        "board_leader": "紫竹高科",
+        "sector_n": 2,
+        "gates": {
+          "items": [
+            {
+              "k": "1",
+              "name": "市值与状态",
+              "level": "ok",
+              "pass": true,
+              "value": "33.9 亿",
+              "rule": "优选 30~300 亿 / 可接受 20~800 亿 · 非 ST"
+            },
+            {
+              "k": "2",
+              "name": "流动性",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 3.15 亿",
+              "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
+            },
+            {
+              "k": "3",
+              "name": "趋势过滤",
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 19.70 / MA60 19.98 · 收 23.66",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
+            },
+            {
+              "k": "4",
+              "name": "量价触发",
+              "level": "ok",
+              "pass": true,
+              "value": "收 23.66 / 前高 21.51 · 量 1.87×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
+            },
+            {
+              "k": "5",
+              "name": "过热控制",
+              "level": "warn",
+              "pass": true,
+              "value": "5日 +26.6% · 2 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
+            },
+            {
+              "k": "6",
+              "name": "评分与风控",
+              "level": "no",
+              "pass": false,
+              "value": "评分 39.6",
+              "rule": "优选 ≥60 / 可接受 ≥45"
+            }
+          ],
+          "points": 8,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.58,
+            "target": 26.76,
+            "stop": 18.29,
+            "atr": 1.55,
+            "upside": 13.1,
+            "downside": -22.7,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 18.83,
+            "idx3": -1.65,
+            "dev": 20.48,
+            "limit": 20.0,
+            "remain": -0.48,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 26.28,
+            "limit10": 100.0,
+            "remain10": 73.72,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 25.1,
+            "paozi": false
+          },
+          "passed": 3,
+          "known": 6,
+          "rsi6": 75.5,
+          "price": 23.66
         }
       },
       {
@@ -5936,16 +6326,16 @@
         "hybk": "软件开发",
         "lbc": 1,
         "zdp": 19.98,
-        "hs": 14.3,
+        "hs": 14.5,
         "zbc": 0,
         "ltsz": 32.7,
         "consensus": 0,
-        "score": 42.0,
+        "score": 39.1,
         "parts": {
           "board": 4.3,
           "seal": 20.0,
-          "turn": 14.7,
-          "theme": 3.0,
+          "turn": 14.8,
+          "theme": 0.0,
           "inst": 0.0,
           "penalty": -0.0
         },
@@ -5965,135 +6355,75 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "warn",
+              "pass": true,
+              "value": "5 日均额 1.61 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 9.14 / MA60 9.54 · 收 10.75",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "warn",
+              "pass": true,
+              "value": "收 10.75 / 前高 9.97 · 量 5.05×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
-            },
-            {
-              "k": "6",
-              "name": "评分与风控",
-              "level": "no",
-              "pass": false,
-              "value": "评分 42.0",
-              "rule": "优选 ≥60 / 可接受 ≥45"
-            }
-          ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
-        }
-      },
-      {
-        "code": "002212",
-        "name": "天融信",
-        "hybk": "软件开发",
-        "lbc": 1,
-        "zdp": 9.94,
-        "hs": 7.8,
-        "zbc": 1,
-        "ltsz": 81.3,
-        "consensus": 0,
-        "score": 35.7,
-        "parts": {
-          "board": 4.3,
-          "seal": 20.0,
-          "turn": 11.4,
-          "theme": 3.0,
-          "inst": 0.0,
-          "penalty": -3.0
-        },
-        "board_role": "独苗",
-        "board_leader": "天融信",
-        "sector_n": 2,
-        "gates": {
-          "items": [
-            {
-              "k": "1",
-              "name": "市值与状态",
               "level": "ok",
               "pass": true,
-              "value": "81.3 亿",
-              "rule": "优选 30~300 亿 / 可接受 20~800 亿 · 非 ST"
-            },
-            {
-              "k": "2",
-              "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
-              "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
-            },
-            {
-              "k": "3",
-              "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
-            },
-            {
-              "k": "4",
-              "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
-            },
-            {
-              "k": "5",
-              "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "value": "5日 +16.0% · 1 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
               "name": "评分与风控",
               "level": "no",
               "pass": false,
-              "value": "评分 35.7",
+              "value": "评分 39.1",
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 7,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.76,
+            "target": 12.15,
+            "stop": 8.91,
+            "atr": 0.7,
+            "upside": 13.0,
+            "downside": -17.1,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 17.36,
+            "idx3": -1.65,
+            "dev": 19.01,
+            "limit": 30.0,
+            "remain": 10.99,
+            "risk": "低",
+            "rule": "连3日累计偏离 ≥30%（创业板/科创板）",
+            "dev10": 13.65,
+            "limit10": 100.0,
+            "remain10": 86.35,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 22.3,
+            "paozi": false
+          },
+          "passed": 2,
+          "known": 6,
+          "rsi6": 75.9,
+          "price": 10.75
         }
       },
       {
@@ -6102,15 +6432,15 @@
         "hybk": "消费电子",
         "lbc": 1,
         "zdp": 9.98,
-        "hs": 4.4,
+        "hs": 4.5,
         "zbc": 0,
         "ltsz": 62.5,
         "consensus": 0,
-        "score": 34.0,
+        "score": 34.1,
         "parts": {
           "board": 4.3,
           "seal": 20.0,
-          "turn": 9.7,
+          "turn": 9.8,
           "theme": 0.0,
           "inst": 0.0,
           "penalty": -0.0
@@ -6131,52 +6461,75 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 5.40 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 9.14 / MA60 9.16 · 收 11.13",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "warn",
+              "pass": true,
+              "value": "收 11.13 / 前高 10.12 · 量 0.45×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "warn",
+              "pass": true,
+              "value": "5日 +27.1% · 1 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
               "name": "评分与风控",
               "level": "no",
               "pass": false,
-              "value": "评分 34.0",
+              "value": "评分 34.1",
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 7,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.5,
+            "target": 12.49,
+            "stop": 8.43,
+            "atr": 0.68,
+            "upside": 12.2,
+            "downside": -24.3,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 16.54,
+            "idx3": -1.74,
+            "dev": 18.28,
+            "limit": 20.0,
+            "remain": 1.72,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 27.53,
+            "limit10": 100.0,
+            "remain10": 72.47,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 24.8,
+            "paozi": false
+          },
+          "passed": 2,
+          "known": 6,
+          "rsi6": 82.8,
+          "price": 11.13
         }
       },
       {
@@ -6185,15 +6538,15 @@
         "hybk": "能源金属",
         "lbc": 1,
         "zdp": 10.04,
-        "hs": 8.8,
+        "hs": 9.0,
         "zbc": 1,
         "ltsz": 55.0,
         "consensus": 0,
-        "score": 33.2,
+        "score": 33.3,
         "parts": {
           "board": 4.3,
           "seal": 20.0,
-          "turn": 11.9,
+          "turn": 12.0,
           "theme": 0.0,
           "inst": 0.0,
           "penalty": -3.0
@@ -6214,52 +6567,287 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 2.01 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 9.56 / MA60 11.01 · 收 10.74",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "warn",
+              "pass": true,
+              "value": "收 10.74 / 前高 10.06 · 量 3.64×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "ok",
+              "pass": true,
+              "value": "5日 +12.6% · 1 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
               "name": "评分与风控",
               "level": "no",
               "pass": false,
-              "value": "评分 33.2",
+              "value": "评分 33.3",
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 8,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.72,
+            "target": 11.69,
+            "stop": 9.41,
+            "atr": 0.48,
+            "upside": 8.9,
+            "downside": -12.4,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 12.11,
+            "idx3": -1.74,
+            "dev": 13.85,
+            "limit": 20.0,
+            "remain": 6.15,
+            "risk": "低",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 13.92,
+            "limit10": 100.0,
+            "remain10": 86.08,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 13.3,
+            "paozi": false
+          },
+          "passed": 3,
+          "known": 6,
+          "rsi6": 81.1,
+          "price": 10.74
+        }
+      },
+      {
+        "code": "002212",
+        "name": "天融信",
+        "hybk": "软件开发",
+        "lbc": 1,
+        "zdp": 9.94,
+        "hs": 8.0,
+        "zbc": 1,
+        "ltsz": 81.3,
+        "consensus": 0,
+        "score": 32.8,
+        "parts": {
+          "board": 4.3,
+          "seal": 20.0,
+          "turn": 11.5,
+          "theme": 0.0,
+          "inst": 0.0,
+          "penalty": -3.0
+        },
+        "board_role": "独苗",
+        "board_leader": "天融信",
+        "sector_n": 2,
+        "gates": {
+          "items": [
+            {
+              "k": "1",
+              "name": "市值与状态",
+              "level": "ok",
+              "pass": true,
+              "value": "81.3 亿",
+              "rule": "优选 30~300 亿 / 可接受 20~800 亿 · 非 ST"
+            },
+            {
+              "k": "2",
+              "name": "流动性",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 6.60 亿",
+              "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
+            },
+            {
+              "k": "3",
+              "name": "趋势过滤",
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 5.98 / MA60 6.42 · 收 6.97",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
+            },
+            {
+              "k": "4",
+              "name": "量价触发",
+              "level": "warn",
+              "pass": true,
+              "value": "收 6.97 / 前高 6.84 · 量 0.80×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
+            },
+            {
+              "k": "5",
+              "name": "过热控制",
+              "level": "ok",
+              "pass": true,
+              "value": "5日 +1.9% · 1 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
+            },
+            {
+              "k": "6",
+              "name": "评分与风控",
+              "level": "no",
+              "pass": false,
+              "value": "评分 32.8",
+              "rule": "优选 ≥60 / 可接受 ≥45"
+            }
+          ],
+          "points": 8,
+          "max_points": 12,
+          "rr": {
+            "ratio": 1.3,
+            "target": 7.93,
+            "stop": 6.23,
+            "atr": 0.48,
+            "upside": 13.8,
+            "downside": -10.6,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 4.65,
+            "idx3": -1.74,
+            "dev": 6.39,
+            "limit": 20.0,
+            "remain": 13.61,
+            "risk": "低",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 17.1,
+            "limit10": 100.0,
+            "remain10": 82.9,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 25.1,
+            "paozi": false
+          },
+          "passed": 3,
+          "known": 6,
+          "rsi6": 66.4,
+          "price": 6.97
+        }
+      },
+      {
+        "code": "601908",
+        "name": "京运通",
+        "hybk": "电力",
+        "lbc": 1,
+        "zdp": 10.0,
+        "hs": 2.0,
+        "zbc": 0,
+        "ltsz": 66.4,
+        "consensus": 0,
+        "score": 32.8,
+        "parts": {
+          "board": 4.3,
+          "seal": 20.0,
+          "turn": 8.5,
+          "theme": 0.0,
+          "inst": 0.0,
+          "penalty": -0.0
+        },
+        "board_role": "独苗",
+        "board_leader": "京运通",
+        "sector_n": 1,
+        "gates": {
+          "items": [
+            {
+              "k": "1",
+              "name": "市值与状态",
+              "level": "ok",
+              "pass": true,
+              "value": "66.4 亿",
+              "rule": "优选 30~300 亿 / 可接受 20~800 亿 · 非 ST"
+            },
+            {
+              "k": "2",
+              "name": "流动性",
+              "level": "no",
+              "pass": false,
+              "value": "5 日均额 0.72 亿",
+              "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
+            },
+            {
+              "k": "3",
+              "name": "趋势过滤",
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 2.54 / MA60 2.73 · 收 2.75",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
+            },
+            {
+              "k": "4",
+              "name": "量价触发",
+              "level": "ok",
+              "pass": true,
+              "value": "收 2.75 / 前高 2.74 · 量 2.39×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
+            },
+            {
+              "k": "5",
+              "name": "过热控制",
+              "level": "ok",
+              "pass": true,
+              "value": "5日 +11.3% · 1 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
+            },
+            {
+              "k": "6",
+              "name": "评分与风控",
+              "level": "no",
+              "pass": false,
+              "value": "评分 32.8",
+              "rule": "优选 ≥60 / 可接受 ≥45"
+            }
+          ],
+          "points": 7,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.79,
+            "target": 2.99,
+            "stop": 2.45,
+            "atr": 0.12,
+            "upside": 8.6,
+            "downside": -10.9,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 10.0,
+            "idx3": -1.74,
+            "dev": 11.74,
+            "limit": 20.0,
+            "remain": 8.26,
+            "risk": "低",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 9.39,
+            "limit10": 100.0,
+            "remain10": 90.61,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 5.8,
+            "paozi": false
+          },
+          "passed": 3,
+          "known": 6,
+          "rsi6": 81.6,
+          "price": 2.75
         }
       },
       {
@@ -6268,15 +6856,15 @@
         "hybk": "广告营销",
         "lbc": 1,
         "zdp": 10.05,
-        "hs": 6.6,
+        "hs": 6.7,
         "zbc": 1,
         "ltsz": 85.0,
         "consensus": 0,
-        "score": 32.1,
+        "score": 32.2,
         "parts": {
           "board": 4.3,
           "seal": 20.0,
-          "turn": 10.8,
+          "turn": 10.9,
           "theme": 0.0,
           "inst": 0.0,
           "penalty": -3.0
@@ -6297,52 +6885,75 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 3.76 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 6.29 / MA60 6.54 · 收 6.79",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "no",
+              "pass": false,
+              "value": "收 6.79 / 前高 7.00 · 量 1.68×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "ok",
+              "pass": true,
+              "value": "5日 +8.1% · 1 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
               "name": "评分与风控",
               "level": "no",
               "pass": false,
-              "value": "评分 32.1",
+              "value": "评分 32.2",
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 7,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.98,
+            "target": 7.56,
+            "stop": 6.0,
+            "atr": 0.39,
+            "upside": 11.4,
+            "downside": -11.6,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 9.52,
+            "idx3": -1.74,
+            "dev": 11.26,
+            "limit": 20.0,
+            "remain": 8.74,
+            "risk": "低",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 6.71,
+            "limit10": 100.0,
+            "remain10": 93.29,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 13.0,
+            "paozi": false
+          },
+          "passed": 3,
+          "known": 6,
+          "rsi6": 64.6,
+          "price": 6.79
         }
       },
       {
@@ -6351,14 +6962,14 @@
         "hybk": "摩托车及",
         "lbc": 1,
         "zdp": 10.06,
-        "hs": 0.3,
+        "hs": 0.4,
         "zbc": 0,
         "ltsz": 306.5,
         "consensus": 0,
-        "score": 32.0,
+        "score": 31.7,
         "parts": {
           "board": 4.3,
-          "seal": 20.0,
+          "seal": 19.7,
           "turn": 7.7,
           "theme": 0.0,
           "inst": 0.0,
@@ -6380,52 +6991,287 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "warn",
+              "pass": true,
+              "value": "5 日均额 1.71 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 5.92 / MA60 7.06 · 收 6.78",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "warn",
+              "pass": true,
+              "value": "收 6.78 / 前高 6.21 · 量 0.55×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "ok",
+              "pass": true,
+              "value": "5日 +18.9% · 1 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
               "name": "评分与风控",
               "level": "no",
               "pass": false,
-              "value": "评分 32.0",
+              "value": "评分 31.7",
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 1,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 0,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 6,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.52,
+            "target": 7.39,
+            "stop": 5.6,
+            "atr": 0.31,
+            "upside": 9.1,
+            "downside": -17.4,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 16.7,
+            "idx3": -1.74,
+            "dev": 18.44,
+            "limit": 20.0,
+            "remain": 1.56,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 19.17,
+            "limit10": 100.0,
+            "remain10": 80.83,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 11.7,
+            "paozi": false
+          },
+          "passed": 1,
+          "known": 6,
+          "rsi6": 90.0,
+          "price": 6.78
+        }
+      },
+      {
+        "code": "603926",
+        "name": "铁流股份",
+        "hybk": "汽车零部",
+        "lbc": 2,
+        "zdp": 10.0,
+        "hs": 8.9,
+        "zbc": 1,
+        "ltsz": 58.4,
+        "consensus": 0,
+        "score": 31.0,
+        "parts": {
+          "board": 8.6,
+          "seal": 10.5,
+          "turn": 11.9,
+          "theme": 3.0,
+          "inst": 0.0,
+          "penalty": -3.0
+        },
+        "board_role": "独苗",
+        "board_leader": "铁流股份",
+        "sector_n": 1,
+        "gates": {
+          "items": [
+            {
+              "k": "1",
+              "name": "市值与状态",
+              "level": "ok",
+              "pass": true,
+              "value": "58.4 亿",
+              "rule": "优选 30~300 亿 / 可接受 20~800 亿 · 非 ST"
+            },
+            {
+              "k": "2",
+              "name": "流动性",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 2.50 亿",
+              "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
+            },
+            {
+              "k": "3",
+              "name": "趋势过滤",
+              "level": "ok",
+              "pass": true,
+              "value": "MA20 19.81 / MA60 17.47 · 收 25.30",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
+            },
+            {
+              "k": "4",
+              "name": "量价触发",
+              "level": "ok",
+              "pass": true,
+              "value": "收 25.30 / 前高 23.00 · 量 2.23×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
+            },
+            {
+              "k": "5",
+              "name": "过热控制",
+              "level": "ok",
+              "pass": true,
+              "value": "5日 +17.7% · 2 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
+            },
+            {
+              "k": "6",
+              "name": "评分与风控",
+              "level": "no",
+              "pass": false,
+              "value": "评分 31.0",
+              "rule": "优选 ≥60 / 可接受 ≥45"
+            }
+          ],
+          "points": 10,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.67,
+            "target": 28.75,
+            "stop": 20.18,
+            "atr": 1.72,
+            "upside": 13.6,
+            "downside": -20.2,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 20.82,
+            "idx3": -1.74,
+            "dev": 22.56,
+            "limit": 20.0,
+            "remain": -2.56,
+            "risk": "高",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 23.0,
+            "limit10": 100.0,
+            "remain10": 77.0,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 79.7,
+            "paozi": false
+          },
+          "passed": 5,
+          "known": 6,
+          "rsi6": 87.8,
+          "price": 25.3
+        }
+      },
+      {
+        "code": "603728",
+        "name": "鸣志电器",
+        "hybk": "电机Ⅱ",
+        "lbc": 1,
+        "zdp": 10.01,
+        "hs": 4.3,
+        "zbc": 1,
+        "ltsz": 253.2,
+        "consensus": 0,
+        "score": 31.0,
+        "parts": {
+          "board": 4.3,
+          "seal": 20.0,
+          "turn": 9.7,
+          "theme": 0.0,
+          "inst": 0.0,
+          "penalty": -3.0
+        },
+        "board_role": "独苗",
+        "board_leader": "鸣志电器",
+        "sector_n": 1,
+        "gates": {
+          "items": [
+            {
+              "k": "1",
+              "name": "市值与状态",
+              "level": "ok",
+              "pass": true,
+              "value": "253.2 亿",
+              "rule": "优选 30~300 亿 / 可接受 20~800 亿 · 非 ST"
+            },
+            {
+              "k": "2",
+              "name": "流动性",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 5.58 亿",
+              "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
+            },
+            {
+              "k": "3",
+              "name": "趋势过滤",
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 51.76 / MA60 52.67 · 收 60.45",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
+            },
+            {
+              "k": "4",
+              "name": "量价触发",
+              "level": "ok",
+              "pass": true,
+              "value": "收 60.45 / 前高 56.23 · 量 2.33×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
+            },
+            {
+              "k": "5",
+              "name": "过热控制",
+              "level": "ok",
+              "pass": true,
+              "value": "5日 +15.1% · 1 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
+            },
+            {
+              "k": "6",
+              "name": "评分与风控",
+              "level": "no",
+              "pass": false,
+              "value": "评分 31.0",
+              "rule": "优选 ≥60 / 可接受 ≥45"
+            }
+          ],
+          "points": 9,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.69,
+            "target": 67.28,
+            "stop": 50.6,
+            "atr": 3.41,
+            "upside": 11.3,
+            "downside": -16.3,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 15.23,
+            "idx3": -1.74,
+            "dev": 16.97,
+            "limit": 20.0,
+            "remain": 3.03,
+            "risk": "中",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 16.24,
+            "limit10": 100.0,
+            "remain10": 83.76,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 26.7,
+            "paozi": false
+          },
+          "passed": 4,
+          "known": 6,
+          "rsi6": 97.9,
+          "price": 60.45
         }
       },
       {
@@ -6438,10 +7284,10 @@
         "zbc": 1,
         "ltsz": 74.6,
         "consensus": 0,
-        "score": 30.7,
+        "score": 30.4,
         "parts": {
           "board": 4.3,
-          "seal": 18.1,
+          "seal": 17.8,
           "turn": 11.3,
           "theme": 0.0,
           "inst": 0.0,
@@ -6463,92 +7309,9 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
-              "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
-            },
-            {
-              "k": "3",
-              "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
-            },
-            {
-              "k": "4",
-              "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
-            },
-            {
-              "k": "5",
-              "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
-            },
-            {
-              "k": "6",
-              "name": "评分与风控",
-              "level": "no",
-              "pass": false,
-              "value": "评分 30.7",
-              "rule": "优选 ≥60 / 可接受 ≥45"
-            }
-          ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
-        }
-      },
-      {
-        "code": "603400",
-        "name": "华之杰",
-        "hybk": "通用设备",
-        "lbc": 2,
-        "zdp": 10.0,
-        "hs": 6.0,
-        "zbc": 0,
-        "ltsz": 13.6,
-        "consensus": 0,
-        "score": 28.4,
-        "parts": {
-          "board": 8.6,
-          "seal": 3.3,
-          "turn": 10.5,
-          "theme": 6.0,
-          "inst": 0.0,
-          "penalty": -0.0
-        },
-        "board_role": "独苗",
-        "board_leader": "华之杰",
-        "sector_n": 1,
-        "gates": {
-          "items": [
-            {
-              "k": "1",
-              "name": "市值与状态",
-              "level": "no",
-              "pass": false,
-              "value": "13.6 亿",
-              "rule": "优选 30~300 亿 / 可接受 20~800 亿 · 非 ST"
-            },
-            {
-              "k": "2",
-              "name": "流动性",
-              "level": "no",
-              "pass": false,
-              "value": "5 日均额 0.70 亿",
+              "level": "ok",
+              "pass": true,
+              "value": "5 日均额 3.84 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
@@ -6556,15 +7319,15 @@
               "name": "趋势过滤",
               "level": "warn",
               "pass": true,
-              "value": "MA20 30.96 / MA60 37.73 · 收 35.78",
+              "value": "MA20 9.56 / MA60 10.29 · 收 11.33",
               "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": "ok",
-              "pass": true,
-              "value": "收 35.78 / 前高 34.10 · 量 2.82×",
+              "level": "no",
+              "pass": false,
+              "value": "收 11.33 / 前高 11.35 · 量 1.78×",
               "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
@@ -6572,7 +7335,7 @@
               "name": "过热控制",
               "level": "ok",
               "pass": true,
-              "value": "5日 +18.3% · 2 板",
+              "value": "5日 +22.9% · 1 板",
               "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
@@ -6580,41 +7343,147 @@
               "name": "评分与风控",
               "level": "no",
               "pass": false,
-              "value": "评分 28.4",
+              "value": "评分 30.4",
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 5,
+          "points": 7,
           "max_points": 12,
           "rr": {
-            "ratio": 0.63,
-            "target": 39.55,
-            "stop": 29.81,
-            "atr": 1.89,
-            "upside": 10.5,
-            "downside": -16.7,
+            "ratio": 0.64,
+            "target": 12.73,
+            "stop": 9.15,
+            "atr": 0.7,
+            "upside": 12.3,
+            "downside": -19.2,
             "ok": false
           },
           "abnormal": {
-            "dev3": 15.34,
-            "idx3": 0.0,
-            "dev": 15.34,
+            "dev3": 9.79,
+            "idx3": -1.74,
+            "dev": 11.53,
             "limit": 20.0,
-            "remain": 4.66,
-            "risk": "中",
+            "remain": 8.47,
+            "risk": "低",
             "rule": "连3日累计偏离 ≥20%（主板）",
-            "dev10": 10.67,
+            "dev10": 21.31,
             "limit10": 100.0,
-            "remain10": 89.33,
+            "remain10": 78.69,
             "risk10": "低",
             "rule10": "连10日累计偏离 ≥100%",
-            "ret20": 13.9,
+            "ret20": 17.8,
+            "paozi": false
+          },
+          "passed": 3,
+          "known": 6,
+          "rsi6": 70.2,
+          "price": 11.33
+        }
+      },
+      {
+        "code": "603196",
+        "name": "璞源材料",
+        "hybk": "电池",
+        "lbc": 1,
+        "zdp": 10.01,
+        "hs": 3.2,
+        "zbc": 1,
+        "ltsz": 36.5,
+        "consensus": 0,
+        "score": 26.3,
+        "parts": {
+          "board": 4.3,
+          "seal": 9.9,
+          "turn": 9.1,
+          "theme": 6.0,
+          "inst": 0.0,
+          "penalty": -3.0
+        },
+        "board_role": "独苗",
+        "board_leader": "紫竹高科",
+        "sector_n": 2,
+        "gates": {
+          "items": [
+            {
+              "k": "1",
+              "name": "市值与状态",
+              "level": "ok",
+              "pass": true,
+              "value": "36.5 亿",
+              "rule": "优选 30~300 亿 / 可接受 20~800 亿 · 非 ST"
+            },
+            {
+              "k": "2",
+              "name": "流动性",
+              "level": "no",
+              "pass": false,
+              "value": "5 日均额 0.47 亿",
+              "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
+            },
+            {
+              "k": "3",
+              "name": "趋势过滤",
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 13.62 / MA60 15.52 · 收 15.39",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
+            },
+            {
+              "k": "4",
+              "name": "量价触发",
+              "level": "warn",
+              "pass": true,
+              "value": "收 15.39 / 前高 14.20 · 量 3.81×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
+            },
+            {
+              "k": "5",
+              "name": "过热控制",
+              "level": "ok",
+              "pass": true,
+              "value": "5日 +15.2% · 1 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
+            },
+            {
+              "k": "6",
+              "name": "评分与风控",
+              "level": "no",
+              "pass": false,
+              "value": "评分 26.3",
+              "rule": "优选 ≥60 / 可接受 ≥45"
+            }
+          ],
+          "points": 6,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.71,
+            "target": 16.85,
+            "stop": 13.34,
+            "atr": 0.73,
+            "upside": 9.5,
+            "downside": -13.3,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 10.8,
+            "idx3": -1.74,
+            "dev": 12.54,
+            "limit": 20.0,
+            "remain": 7.46,
+            "risk": "低",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 16.18,
+            "limit10": 100.0,
+            "remain10": 83.82,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 14.4,
             "paozi": false
           },
           "passed": 2,
           "known": 6,
-          "rsi6": 95.2,
-          "price": 35.78
+          "rsi6": 87.5,
+          "price": 15.39
         }
       },
       {
@@ -6627,10 +7496,10 @@
         "zbc": 0,
         "ltsz": 27.4,
         "consensus": 0,
-        "score": 23.0,
+        "score": 23.1,
         "parts": {
           "board": 4.3,
-          "seal": 10.2,
+          "seal": 10.3,
           "turn": 8.5,
           "theme": 0.0,
           "inst": 0.0,
@@ -6652,52 +7521,75 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "no",
+              "pass": false,
+              "value": "5 日均额 0.35 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 3.55 / MA60 3.93 · 收 3.93",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "ok",
+              "pass": true,
+              "value": "收 3.93 / 前高 3.76 · 量 1.51×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "ok",
+              "pass": true,
+              "value": "5日 +12.0% · 1 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
               "name": "评分与风控",
               "level": "no",
               "pass": false,
-              "value": "评分 23.0",
+              "value": "评分 23.1",
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 1,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 0,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 6,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.66,
+            "target": 4.24,
+            "stop": 3.46,
+            "atr": 0.15,
+            "upside": 7.9,
+            "downside": -12.0,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 9.47,
+            "idx3": -1.74,
+            "dev": 11.21,
+            "limit": 20.0,
+            "remain": 8.79,
+            "risk": "低",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 14.69,
+            "limit10": 100.0,
+            "remain10": 85.31,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 7.1,
+            "paozi": false
+          },
+          "passed": 2,
+          "known": 6,
+          "rsi6": 81.0,
+          "price": 3.93
         }
       },
       {
@@ -6710,10 +7602,10 @@
         "zbc": 0,
         "ltsz": 37.3,
         "consensus": 0,
-        "score": 22.8,
+        "score": 22.2,
         "parts": {
           "board": 4.3,
-          "seal": 9.7,
+          "seal": 9.1,
           "turn": 8.8,
           "theme": 0.0,
           "inst": 0.0,
@@ -6735,52 +7627,75 @@
             {
               "k": "2",
               "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
+              "level": "no",
+              "pass": false,
+              "value": "5 日均额 0.62 亿",
               "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
             },
             {
               "k": "3",
               "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
+              "level": "warn",
+              "pass": true,
+              "value": "MA20 15.79 / MA60 17.26 · 收 17.97",
+              "rule": "优选 MA20>MA60 且 收盘≥MA20×1.02 / 可接受 收盘≥MA20"
             },
             {
               "k": "4",
               "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
+              "level": "ok",
+              "pass": true,
+              "value": "收 17.97 / 前高 16.64 · 量 1.73×",
+              "rule": "优选 放量 1.2~3 倍突破 / 可接受 突破但缩量"
             },
             {
               "k": "5",
               "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
+              "level": "ok",
+              "pass": true,
+              "value": "5日 +14.2% · 1 板",
+              "rule": "优选 ≤25% 且 ≤4 板 / 可接受 ≤35% 且 ≤6 板"
             },
             {
               "k": "6",
               "name": "评分与风控",
               "level": "no",
               "pass": false,
-              "value": "评分 22.8",
+              "value": "评分 22.2",
               "rule": "优选 ≥60 / 可接受 ≥45"
             }
           ],
-          "points": 2,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 1,
-          "known": 2,
-          "rsi6": null,
-          "price": null
+          "points": 7,
+          "max_points": 12,
+          "rr": {
+            "ratio": 0.69,
+            "target": 19.63,
+            "stop": 15.56,
+            "atr": 0.83,
+            "upside": 9.2,
+            "downside": -13.4,
+            "ok": false
+          },
+          "abnormal": {
+            "dev3": 11.82,
+            "idx3": -1.74,
+            "dev": 13.56,
+            "limit": 20.0,
+            "remain": 6.44,
+            "risk": "低",
+            "rule": "连3日累计偏离 ≥20%（主板）",
+            "dev10": 14.66,
+            "limit10": 100.0,
+            "remain10": 85.34,
+            "risk10": "低",
+            "rule10": "连10日累计偏离 ≥100%",
+            "ret20": 16.2,
+            "paozi": false
+          },
+          "passed": 3,
+          "known": 6,
+          "rsi6": 94.5,
+          "price": 17.97
         }
       },
       {
@@ -6793,10 +7708,10 @@
         "zbc": 0,
         "ltsz": 29.4,
         "consensus": 0,
-        "score": 19.6,
+        "score": 19.7,
         "parts": {
           "board": 4.3,
-          "seal": 6.7,
+          "seal": 6.8,
           "turn": 8.6,
           "theme": 0.0,
           "inst": 0.0,
@@ -6804,67 +7719,7 @@
         },
         "board_role": "独苗",
         "board_leader": "金圆股份",
-        "sector_n": 2,
-        "gates": {
-          "items": [
-            {
-              "k": "1",
-              "name": "市值与状态",
-              "level": "warn",
-              "pass": true,
-              "value": "29.4 亿",
-              "rule": "优选 30~300 亿 / 可接受 20~800 亿 · 非 ST"
-            },
-            {
-              "k": "2",
-              "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
-              "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
-            },
-            {
-              "k": "3",
-              "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
-            },
-            {
-              "k": "4",
-              "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
-            },
-            {
-              "k": "5",
-              "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
-            },
-            {
-              "k": "6",
-              "name": "评分与风控",
-              "level": "no",
-              "pass": false,
-              "value": "评分 19.6",
-              "rule": "优选 ≥60 / 可接受 ≥45"
-            }
-          ],
-          "points": 1,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 0,
-          "known": 2,
-          "rsi6": null,
-          "price": null
-        }
+        "sector_n": 2
       },
       {
         "code": "002692",
@@ -6872,14 +7727,14 @@
         "hybk": "电网设备",
         "lbc": 1,
         "zdp": 10.03,
-        "hs": 10.5,
+        "hs": 10.6,
         "zbc": 4,
         "ltsz": 29.9,
         "consensus": 0,
-        "score": 11.8,
+        "score": 11.6,
         "parts": {
           "board": 4.3,
-          "seal": 6.7,
+          "seal": 6.5,
           "turn": 12.8,
           "theme": 0.0,
           "inst": 0.0,
@@ -6887,73 +7742,19 @@
         },
         "board_role": "独苗",
         "board_leader": "远程股份",
-        "sector_n": 1,
-        "gates": {
-          "items": [
-            {
-              "k": "1",
-              "name": "市值与状态",
-              "level": "warn",
-              "pass": true,
-              "value": "29.9 亿",
-              "rule": "优选 30~300 亿 / 可接受 20~800 亿 · 非 ST"
-            },
-            {
-              "k": "2",
-              "name": "流动性",
-              "level": null,
-              "pass": null,
-              "value": "无数据",
-              "rule": "优选 ≥2 亿 / 可接受 ≥0.8 亿"
-            },
-            {
-              "k": "3",
-              "name": "趋势过滤",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "MA20>MA60"
-            },
-            {
-              "k": "4",
-              "name": "量价触发",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "突破前高 + 放量 1.2~3 倍"
-            },
-            {
-              "k": "5",
-              "name": "过热控制",
-              "level": null,
-              "pass": null,
-              "value": "K 线不足",
-              "rule": "5日涨幅 + 连板高度"
-            },
-            {
-              "k": "6",
-              "name": "评分与风控",
-              "level": "no",
-              "pass": false,
-              "value": "评分 11.8",
-              "rule": "优选 ≥60 / 可接受 ≥45"
-            }
-          ],
-          "points": 1,
-          "max_points": 4,
-          "rr": null,
-          "abnormal": null,
-          "passed": 0,
-          "known": 2,
-          "rsi6": null,
-          "price": null
-        }
+        "sector_n": 1
       }
     ]
   },
   "review": {
-    "asof": "2026-12-16 10:31",
+    "asof": "2026-12-16 10:49",
     "cluster": [
+      {
+        "name": "半导体",
+        "n": 3,
+        "max_lb": 2,
+        "stage": "发酵"
+      },
       {
         "name": "房地产开",
         "n": 2,
@@ -6961,10 +7762,10 @@
         "stage": "发酵"
       },
       {
-        "name": "半导体",
+        "name": "电池",
         "n": 2,
         "max_lb": 2,
-        "stage": "退潮"
+        "stage": "发酵"
       },
       {
         "name": "软件开发",
@@ -6977,12 +7778,6 @@
         "n": 2,
         "max_lb": 1,
         "stage": "持续"
-      },
-      {
-        "name": "装修建材",
-        "n": 1,
-        "max_lb": 3,
-        "stage": "发酵"
       }
     ],
     "lhb": {
@@ -7384,20 +8179,28 @@
             "zbc": 0
           },
           {
-            "code": "603400",
-            "name": "华之杰",
-            "lbc": 2,
-            "hybk": "通用设备",
-            "fbt": "09:30",
-            "zbc": 0
-          },
-          {
             "code": "600877",
             "name": "电科芯片",
             "lbc": 2,
             "hybk": "半导体",
             "fbt": "09:51",
             "zbc": 0
+          },
+          {
+            "code": "002058",
+            "name": "紫竹高科",
+            "lbc": 2,
+            "hybk": "电池",
+            "fbt": "10:08",
+            "zbc": 1
+          },
+          {
+            "code": "603926",
+            "name": "铁流股份",
+            "lbc": 2,
+            "hybk": "汽车零部",
+            "fbt": "10:44",
+            "zbc": 1
           }
         ],
         "首板": [
@@ -7458,11 +8261,43 @@
             "zbc": 0
           },
           {
+            "code": "002213",
+            "name": "大为股份",
+            "lbc": 1,
+            "hybk": "半导体",
+            "fbt": "10:46",
+            "zbc": 0
+          },
+          {
+            "code": "601908",
+            "name": "京运通",
+            "lbc": 1,
+            "hybk": "电力",
+            "fbt": "10:47",
+            "zbc": 0
+          },
+          {
             "code": "000676",
             "name": "智度股份",
             "lbc": 1,
             "hybk": "广告营销",
             "fbt": "09:32",
+            "zbc": 1
+          },
+          {
+            "code": "603728",
+            "name": "鸣志电器",
+            "lbc": 1,
+            "hybk": "电机Ⅱ",
+            "fbt": "09:33",
+            "zbc": 1
+          },
+          {
+            "code": "603196",
+            "name": "璞源材料",
+            "lbc": 1,
+            "hybk": "电池",
+            "fbt": "09:38",
             "zbc": 1
           },
           {
@@ -7510,14 +8345,19 @@
           "name": "中旗新材",
           "lbc": 3
         },
-        "通用设备": {
-          "code": "603400",
-          "name": "华之杰",
-          "lbc": 2
-        },
         "半导体": {
           "code": "600877",
           "name": "电科芯片",
+          "lbc": 2
+        },
+        "电池": {
+          "code": "002058",
+          "name": "紫竹高科",
+          "lbc": 2
+        },
+        "汽车零部": {
+          "code": "603926",
+          "name": "铁流股份",
           "lbc": 2
         },
         "摩托车及": {
@@ -7533,6 +8373,11 @@
         "广告营销": {
           "code": "000676",
           "name": "智度股份",
+          "lbc": 1
+        },
+        "电机Ⅱ": {
+          "code": "603728",
+          "name": "鸣志电器",
           "lbc": 1
         },
         "电网设备": {
@@ -7563,6 +8408,11 @@
         "能源金属": {
           "code": "603399",
           "name": "永杉锂业",
+          "lbc": 1
+        },
+        "电力": {
+          "code": "601908",
+          "name": "京运通",
           "lbc": 1
         }
       },
@@ -7608,11 +8458,11 @@
       }
     ],
     "mood": {
-      "n_zt": 17,
+      "n_zt": 22,
       "max_lb": 3,
-      "boom": 8,
-      "boom_rate": 29.4,
-      "rate_1to2": 8.8,
+      "boom": 12,
+      "boom_rate": 40.9,
+      "rate_1to2": 11.8,
       "rate_2to3": 40.0,
       "stage": "退潮",
       "emoji": "🌧"
@@ -7620,11 +8470,11 @@
     "expect": {
       "dir": "谨慎",
       "why": [
-        "首板晋级率 8.8%（<25%），接力效应弱",
+        "首板晋级率 11.8%（<25%），接力效应弱",
         "外围：纳指/标普最差 -1.30%，开盘受压",
-        "打板溢价：昨日涨停股今日均 +0.25%（40 只）",
-        "主线：房地产开2家、半导体2家、软件开发2家",
-        "环境闸：成交额 1.66 万亿 < 1.9 万亿；上涨家数占比 13% < 45%；涨停 17 家 < 40 家 → 总仓 ≤0%"
+        "打板溢价：昨日涨停股今日均 +1.16%（40 只）",
+        "主线：半导体3家、房地产开2家、电池2家",
+        "环境闸：成交额 1.67 万亿 < 1.9 万亿；上涨家数占比 23% < 45%；涨停 22 家 < 40 家 → 总仓 ≤0%"
       ],
       "watch": [
         "广宇集团（房地产开 后排，龙头 首开股份 3 板）",
@@ -9341,7 +10191,7 @@
   },
   "dip_pool": {
     "ok": true,
-    "asof": "2026-12-16 10:31",
+    "asof": "2026-12-16 10:49",
     "rows": [
       {
         "code": "600712",
@@ -9418,46 +10268,46 @@
           "agree": true
         },
         "flow": {
-          "main": -0.41,
-          "main_pct": -20.1,
-          "xl": -0.33,
-          "lg": -0.08
+          "main": -0.42,
+          "main_pct": -20.34,
+          "xl": -0.35,
+          "lg": -0.07
         },
         "open": 5.24,
         "live": true
       }
     ],
     "stat": {
-      "cand": 95,
+      "cand": 99,
       "no_k": 0,
-      "sealed": 17,
+      "sealed": 22,
       "no_type": 7,
-      "vol_high": 49,
-      "turn_high": 21
+      "vol_high": 53,
+      "turn_high": 16
     },
     "basis": "近3日涨停 → 今日回调未封板 → 五类位置 + 回调位赔率"
   },
   "trade_date": "2026-12-16",
   "env_gate": {
     "ok": true,
-    "asof": "2026-12-16 10:33",
-    "amt": 5949.0,
-    "amt_est": 16618.0,
-    "amt_used": 16618.0,
-    "up": 681,
-    "down": 4552,
-    "flat": 61,
-    "breadth": 0.129,
-    "zt": 17,
+    "asof": "2026-12-16 10:50",
+    "amt": 6723.0,
+    "amt_est": 16668.0,
+    "amt_used": 16668.0,
+    "up": 1224,
+    "down": 3952,
+    "flat": 118,
+    "breadth": 0.231,
+    "zt": 22,
     "flags": [
-      "成交额 1.66 万亿 < 1.9 万亿",
-      "上涨家数占比 13% < 45%",
-      "涨停 17 家 < 40 家"
+      "成交额 1.67 万亿 < 1.9 万亿",
+      "上涨家数占比 23% < 45%",
+      "涨停 22 家 < 40 家"
     ],
     "pos_cap": 0.0,
     "pass": false,
-    "up_ratio": 0.129,
-    "zt_count": 17
+    "up_ratio": 0.231,
+    "zt_count": 22
   },
   "force_close": [],
   "gate_history": {
@@ -17657,7 +18507,7 @@
       {
         "code": "001212",
         "name": "中旗新材",
-        "score": 53.2,
+        "score": 50.4,
         "close": 32.68,
         "gates": {
           "1": "ok",
@@ -17671,150 +18521,136 @@
       {
         "code": "600376",
         "name": "首开股份",
-        "score": 50.6,
-        "close": null,
+        "score": 48.5,
+        "close": 3.17,
         "gates": {
           "1": "ok",
-          "2": null,
-          "3": null,
-          "4": null,
-          "5": null,
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "warn",
           "6": "warn"
         }
       },
       {
         "code": "600877",
         "name": "电科芯片",
-        "score": 47.8,
-        "close": null,
+        "score": 47.4,
+        "close": 12.45,
         "gates": {
           "1": "ok",
-          "2": null,
-          "3": null,
-          "4": null,
-          "5": null,
+          "2": "ok",
+          "3": "warn",
+          "4": "ok",
+          "5": "ok",
           "6": "warn"
+        }
+      },
+      {
+        "code": "002213",
+        "name": "大为股份",
+        "score": 44.9,
+        "close": 22.12,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "warn",
+          "4": "ok",
+          "5": "ok",
+          "6": "no"
         }
       },
       {
         "code": "603690",
         "name": "至纯科技",
-        "score": 43.9,
-        "close": null,
+        "score": 44.1,
+        "close": 20.96,
         "gates": {
           "1": "ok",
-          "2": null,
-          "3": null,
-          "4": null,
-          "5": null,
+          "2": "ok",
+          "3": "warn",
+          "4": "ok",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "002058",
+        "name": "紫竹高科",
+        "score": 39.6,
+        "close": 23.66,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "warn",
+          "4": "ok",
+          "5": "warn",
           "6": "no"
         }
       },
       {
         "code": "300608",
         "name": "思特奇",
-        "score": 42.0,
-        "close": null,
+        "score": 39.1,
+        "close": 10.75,
         "gates": {
           "1": "ok",
-          "2": null,
-          "3": null,
-          "4": null,
-          "5": null,
-          "6": "no"
-        }
-      },
-      {
-        "code": "002212",
-        "name": "天融信",
-        "score": 35.7,
-        "close": null,
-        "gates": {
-          "1": "ok",
-          "2": null,
-          "3": null,
-          "4": null,
-          "5": null,
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "ok",
           "6": "no"
         }
       },
       {
         "code": "002045",
         "name": "国光电器",
-        "score": 34.0,
-        "close": null,
+        "score": 34.1,
+        "close": 11.13,
         "gates": {
           "1": "ok",
-          "2": null,
-          "3": null,
-          "4": null,
-          "5": null,
+          "2": "ok",
+          "3": "warn",
+          "4": "warn",
+          "5": "warn",
           "6": "no"
         }
       },
       {
         "code": "603399",
         "name": "永杉锂业",
-        "score": 33.2,
-        "close": null,
+        "score": 33.3,
+        "close": 10.74,
         "gates": {
           "1": "ok",
-          "2": null,
-          "3": null,
-          "4": null,
-          "5": null,
+          "2": "ok",
+          "3": "warn",
+          "4": "warn",
+          "5": "ok",
           "6": "no"
         }
       },
       {
-        "code": "000676",
-        "name": "智度股份",
-        "score": 32.1,
-        "close": null,
+        "code": "002212",
+        "name": "天融信",
+        "score": 32.8,
+        "close": 6.97,
         "gates": {
           "1": "ok",
-          "2": null,
-          "3": null,
-          "4": null,
-          "5": null,
+          "2": "ok",
+          "3": "warn",
+          "4": "warn",
+          "5": "ok",
           "6": "no"
         }
       },
       {
-        "code": "601777",
-        "name": "千里科技",
-        "score": 32.0,
-        "close": null,
-        "gates": {
-          "1": "warn",
-          "2": null,
-          "3": null,
-          "4": null,
-          "5": null,
-          "6": "no"
-        }
-      },
-      {
-        "code": "000818",
-        "name": "航锦科技",
-        "score": 30.7,
-        "close": null,
+        "code": "601908",
+        "name": "京运通",
+        "score": 32.8,
+        "close": 2.75,
         "gates": {
           "1": "ok",
-          "2": null,
-          "3": null,
-          "4": null,
-          "5": null,
-          "6": "no"
-        }
-      },
-      {
-        "code": "603400",
-        "name": "华之杰",
-        "score": 28.4,
-        "close": 35.78,
-        "gates": {
-          "1": "no",
           "2": "no",
           "3": "warn",
           "4": "ok",
@@ -17823,58 +18659,114 @@
         }
       },
       {
-        "code": "000546",
-        "name": "金圆股份",
-        "score": 23.0,
-        "close": null,
+        "code": "000676",
+        "name": "智度股份",
+        "score": 32.2,
+        "close": 6.79,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "warn",
+          "4": "no",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "601777",
+        "name": "千里科技",
+        "score": 31.7,
+        "close": 6.78,
         "gates": {
           "1": "warn",
-          "2": null,
-          "3": null,
-          "4": null,
-          "5": null,
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "603926",
+        "name": "铁流股份",
+        "score": 31.0,
+        "close": 25.3,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "ok",
+          "4": "ok",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "603728",
+        "name": "鸣志电器",
+        "score": 31.0,
+        "close": 60.45,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "warn",
+          "4": "ok",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "000818",
+        "name": "航锦科技",
+        "score": 30.4,
+        "close": 11.33,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "warn",
+          "4": "no",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "603196",
+        "name": "璞源材料",
+        "score": 26.3,
+        "close": 15.39,
+        "gates": {
+          "1": "ok",
+          "2": "no",
+          "3": "warn",
+          "4": "warn",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "000546",
+        "name": "金圆股份",
+        "score": 23.1,
+        "close": 3.93,
+        "gates": {
+          "1": "warn",
+          "2": "no",
+          "3": "warn",
+          "4": "ok",
+          "5": "ok",
           "6": "no"
         }
       },
       {
         "code": "603933",
         "name": "睿能科技",
-        "score": 22.8,
-        "close": null,
+        "score": 22.2,
+        "close": 17.97,
         "gates": {
           "1": "ok",
-          "2": null,
-          "3": null,
-          "4": null,
-          "5": null,
-          "6": "no"
-        }
-      },
-      {
-        "code": "000068",
-        "name": "华控赛格",
-        "score": 19.6,
-        "close": null,
-        "gates": {
-          "1": "warn",
-          "2": null,
-          "3": null,
-          "4": null,
-          "5": null,
-          "6": "no"
-        }
-      },
-      {
-        "code": "002692",
-        "name": "远程股份",
-        "score": 11.8,
-        "close": null,
-        "gates": {
-          "1": "warn",
-          "2": null,
-          "3": null,
-          "4": null,
-          "5": null,
+          "2": "no",
+          "3": "warn",
+          "4": "ok",
+          "5": "ok",
           "6": "no"
         }
       }
@@ -17897,30 +18789,30 @@
   "premium": {
     "首板": {
       "n": 34,
-      "avg": 0.21,
-      "up_rate": 0.441,
-      "zt_rate": 0.088
+      "avg": 1.3,
+      "up_rate": 0.618,
+      "zt_rate": 0.118
     },
     "2板": {
       "n": 5,
-      "avg": -0.04,
+      "avg": 0.28,
       "up_rate": 0.4,
       "zt_rate": 0.4
     },
     "3板+": {
       "n": 1,
-      "avg": 3.08,
+      "avg": 0.67,
       "up_rate": 1.0,
       "zt_rate": 0.0
     },
     "_all": {
       "n": 40,
-      "avg": 0.25
+      "avg": 1.16
     }
   },
   "overseas": {
     "ok": true,
-    "asof": "2026-12-16 10:33",
+    "asof": "2026-12-16 10:50",
     "indexes": {
       "道琼斯": {
         "px": 47713.51,
@@ -17938,9 +18830,9 @@
         "time": "2026-12-15 16:34:59"
       },
       "恒生指数": {
-        "px": 21795.92,
-        "chg": -1.49,
-        "time": "2026/12/16 10:18:03"
+        "px": 21833.27,
+        "chg": -1.32,
+        "time": "2026/12/16 10:35:42"
       }
     },
     "worst": -1.3,
@@ -28473,28 +29365,34 @@
         "hy": "房地产开"
       },
       {
+        "c": "001212",
+        "n": "中旗新材",
+        "lb": 3,
+        "hy": "装修建材"
+      },
+      {
         "c": "002133",
         "n": "广宇集团",
         "lb": 2,
         "hy": "房地产开"
       },
       {
-        "c": "603400",
-        "n": "华之杰",
-        "lb": 2,
-        "hy": "通用设备"
-      },
-      {
-        "c": "003021",
-        "n": "兆威机电",
-        "lb": 2,
-        "hy": "电机Ⅱ"
-      },
-      {
         "c": "600877",
         "n": "电科芯片",
         "lb": 2,
         "hy": "半导体"
+      },
+      {
+        "c": "002058",
+        "n": "紫竹高科",
+        "lb": 2,
+        "hy": "电池"
+      },
+      {
+        "c": "603926",
+        "n": "铁流股份",
+        "lb": 2,
+        "hy": "汽车零部"
       },
       {
         "c": "601777",
@@ -28521,12 +29419,6 @@
         "hy": "电机Ⅱ"
       },
       {
-        "c": "603337",
-        "n": "杰克科技",
-        "lb": 1,
-        "hy": "专用设备"
-      },
-      {
         "c": "002692",
         "n": "远程股份",
         "lb": 1,
@@ -28537,6 +29429,12 @@
         "n": "华控赛格",
         "lb": 1,
         "hy": "环境治理"
+      },
+      {
+        "c": "603196",
+        "n": "璞源材料",
+        "lb": 1,
+        "hy": "电池"
       },
       {
         "c": "002212",
@@ -28569,22 +29467,34 @@
         "hy": "软件开发"
       },
       {
-        "c": "603232",
-        "n": "格尔软件",
-        "lb": 1,
-        "hy": "软件开发"
-      },
-      {
         "c": "603399",
         "n": "永杉锂业",
         "lb": 1,
         "hy": "能源金属"
+      },
+      {
+        "c": "603690",
+        "n": "至纯科技",
+        "lb": 1,
+        "hy": "半导体"
+      },
+      {
+        "c": "002213",
+        "n": "大为股份",
+        "lb": 1,
+        "hy": "半导体"
+      },
+      {
+        "c": "601908",
+        "n": "京运通",
+        "lb": 1,
+        "hy": "电力"
       }
     ]
   },
   "auction_gap": {
     "ok": true,
-    "asof": "2026-12-16 10:29",
+    "asof": "2026-12-16 10:47",
     "status": "estimated",
     "note": "已过竞价窗口，量为盘中累计，仅作参考",
     "top_gap": [
@@ -28596,7 +29506,7 @@
         "gap": 10.07,
         "price": 3.17,
         "chg": 10.07,
-        "vol": 416372
+        "vol": 424789
       },
       {
         "code": "601777",
@@ -28606,7 +29516,7 @@
         "gap": 10.06,
         "price": 6.78,
         "chg": 10.06,
-        "vol": 152223
+        "vol": 159273
       },
       {
         "code": "002045",
@@ -28616,7 +29526,7 @@
         "gap": 9.98,
         "price": 11.13,
         "chg": 9.98,
-        "vol": 248038
+        "vol": 254830
       },
       {
         "code": "002133",
@@ -28626,7 +29536,7 @@
         "gap": 8.73,
         "price": 2.77,
         "chg": 9.92,
-        "vol": 419185
+        "vol": 424318
       },
       {
         "code": "600877",
@@ -28636,7 +29546,7 @@
         "gap": 8.66,
         "price": 12.45,
         "chg": 9.98,
-        "vol": 641639
+        "vol": 647058
       },
       {
         "code": "603400",
@@ -28644,19 +29554,9 @@
         "prev": 34.1,
         "open": 37.05,
         "gap": 8.65,
-        "price": 37.51,
-        "chg": 10.0,
-        "vol": 21585
-      },
-      {
-        "code": "003021",
-        "name": "兆威机电",
-        "prev": 99.88,
-        "open": 108.01,
-        "gap": 8.14,
-        "price": 104.22,
-        "chg": 4.35,
-        "vol": 137212
+        "price": 36.05,
+        "chg": 5.72,
+        "vol": 60648
       },
       {
         "code": "300608",
@@ -28666,17 +29566,7 @@
         "gap": 7.7,
         "price": 10.75,
         "chg": 19.98,
-        "vol": 431930
-      },
-      {
-        "code": "603337",
-        "name": "杰克科技",
-        "prev": 42.13,
-        "open": 43.29,
-        "gap": 2.75,
-        "price": 44.5,
-        "chg": 5.63,
-        "vol": 72558
+        "vol": 439718
       },
       {
         "code": "000068",
@@ -28686,7 +29576,7 @@
         "gap": 0.38,
         "price": 2.92,
         "chg": 10.19,
-        "vol": 217998
+        "vol": 219101
       },
       {
         "code": "600900",
@@ -28696,7 +29586,7 @@
         "gap": 0.26,
         "price": 30.79,
         "chg": 0.56,
-        "vol": 222803
+        "vol": 301358
       },
       {
         "code": "000676",
@@ -28706,7 +29596,7 @@
         "gap": 0.16,
         "price": 6.79,
         "chg": 10.05,
-        "vol": 824857
+        "vol": 833674
       },
       {
         "code": "000651",
@@ -28714,19 +29604,9 @@
         "prev": 40.1,
         "open": 40.15,
         "gap": 0.12,
-        "price": 39.87,
-        "chg": -0.57,
-        "vol": 101570
-      },
-      {
-        "code": "600036",
-        "name": "招商银行",
-        "prev": 42.3,
-        "open": 42.3,
-        "gap": 0.0,
-        "price": 42.4,
-        "chg": 0.24,
-        "vol": 238759
+        "price": 39.73,
+        "chg": -0.92,
+        "vol": 117683
       },
       {
         "code": "601111",
@@ -28734,21 +29614,61 @@
         "prev": 6.35,
         "open": 6.35,
         "gap": 0.0,
-        "price": 6.28,
-        "chg": -1.1,
-        "vol": 147187
+        "price": 6.26,
+        "chg": -1.42,
+        "vol": 167973
+      },
+      {
+        "code": "600029",
+        "name": "南方航空",
+        "prev": 5.15,
+        "open": 5.15,
+        "gap": 0.0,
+        "price": 5.09,
+        "chg": -1.17,
+        "vol": 217449
+      },
+      {
+        "code": "600036",
+        "name": "招商银行",
+        "prev": 42.3,
+        "open": 42.3,
+        "gap": 0.0,
+        "price": 42.33,
+        "chg": 0.07,
+        "vol": 281908
+      },
+      {
+        "code": "601021",
+        "name": "春秋航空",
+        "prev": 46.81,
+        "open": 46.8,
+        "gap": -0.02,
+        "price": 46.1,
+        "chg": -1.52,
+        "vol": 32018
       }
     ],
     "top_low": [
       {
-        "code": "603232",
-        "name": "格尔软件",
-        "prev": 18.68,
-        "open": 17.75,
-        "gap": -4.98,
-        "price": 19.74,
-        "chg": 5.67,
-        "vol": 529159
+        "code": "001212",
+        "name": "中旗新材",
+        "prev": 29.71,
+        "open": 28.32,
+        "gap": -4.68,
+        "price": 32.68,
+        "chg": 10.0,
+        "vol": 174299
+      },
+      {
+        "code": "603690",
+        "name": "至纯科技",
+        "prev": 19.05,
+        "open": 18.77,
+        "gap": -1.47,
+        "price": 20.96,
+        "chg": 10.03,
+        "vol": 251485
       },
       {
         "code": "600809",
@@ -28756,9 +29676,9 @@
         "prev": 150.48,
         "open": 149.1,
         "gap": -0.92,
-        "price": 146.82,
-        "chg": -2.43,
-        "vol": 54049
+        "price": 145.63,
+        "chg": -3.22,
+        "vol": 58861
       },
       {
         "code": "603259",
@@ -28766,9 +29686,9 @@
         "prev": 146.35,
         "open": 145.01,
         "gap": -0.92,
-        "price": 150.02,
-        "chg": 2.51,
-        "vol": 109138
+        "price": 149.41,
+        "chg": 2.09,
+        "vol": 128909
       },
       {
         "code": "002594",
@@ -28778,7 +29698,7 @@
         "gap": -0.86,
         "price": 74.42,
         "chg": -2.92,
-        "vol": 163527
+        "vol": 180944
       },
       {
         "code": "000546",
@@ -28788,7 +29708,7 @@
         "gap": -0.84,
         "price": 3.93,
         "chg": 10.08,
-        "vol": 130205
+        "vol": 133167
       },
       {
         "code": "600276",
@@ -28796,9 +29716,9 @@
         "prev": 48.29,
         "open": 47.9,
         "gap": -0.81,
-        "price": 48.06,
-        "chg": -0.48,
-        "vol": 117078
+        "price": 47.99,
+        "chg": -0.62,
+        "vol": 125590
       },
       {
         "code": "601888",
@@ -28806,9 +29726,9 @@
         "prev": 53.37,
         "open": 52.94,
         "gap": -0.81,
-        "price": 52.15,
-        "chg": -2.29,
-        "vol": 109175
+        "price": 51.91,
+        "chg": -2.74,
+        "vol": 136288
       },
       {
         "code": "000818",
@@ -28818,7 +29738,7 @@
         "gap": -0.78,
         "price": 11.33,
         "chg": 10.0,
-        "vol": 497259
+        "vol": 501535
       },
       {
         "code": "600588",
@@ -28826,19 +29746,9 @@
         "prev": 8.26,
         "open": 8.2,
         "gap": -0.73,
-        "price": 8.29,
-        "chg": 0.36,
-        "vol": 258185
-      },
-      {
-        "code": "601211",
-        "name": "国泰海通",
-        "prev": 15.03,
-        "open": 14.92,
-        "gap": -0.73,
-        "price": 14.92,
-        "chg": -0.73,
-        "vol": 183494
+        "price": 8.41,
+        "chg": 1.82,
+        "vol": 297635
       }
     ]
   },
@@ -29042,7 +29952,7 @@
       59,
       50,
       30,
-      19
+      22
     ],
     "height": [
       5,
