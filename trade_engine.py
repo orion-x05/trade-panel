@@ -3407,6 +3407,25 @@ def dip_type_winrate(k, typ, hold=5, target=3.0, min_n=3):
     return round(hit / tot * 100, 1), tot
 
 
+def _gate_refresh_window():
+    """环境闸只在「当天 9:25–16:00」刷新，其它时段一律保留上一份有效值。
+
+    背景（2026-12-17 复盘）：GitHub 自带 schedule 高峰期会把任务推迟 10–16 小时，
+    12-16 全天的 11 个 cron 实际在 12-17 凌晨 01:28–02:10 才放行。凌晨两点既没有
+    当日成交额、也没有涨跌家数，build_env_gate 三次重试全失败后按安全降级写成
+    「环境数据获取失败 → 禁止开仓 · 仓位 0」——把当天本该正常的环境闸直接覆盖掉，
+    白天即使有机会也被这个假信号锁死。同理，周末跑批拿到的是空数据，也会写成禁止开仓。
+
+    现在：非该窗口不刷新，data.json 里的 env_gate 保持上一份有效判断；
+    asof 字段能看出它是什么时候算的，不会假装是此刻的结论。
+    """
+    now = cn_now()
+    if now.weekday() >= 5:            # 周末没有当日行情
+        return False
+    hm = now.hour * 100 + now.minute
+    return 925 <= hm <= 1600          # 集合竞价结束后 ~ 收盘结算
+
+
 def build_env_gate(data):
     """【环境闸】决定今天该不该出手，比选哪只票更重要。
 
@@ -3416,6 +3435,11 @@ def build_env_gate(data):
       涨停 < 40 家          → 直接空仓
     盘中成交额按已交易时间线性外推到全天再比较。
     """
+    # 【时段闸】非当天 9:25–16:00 不刷新，避免凌晨/周末的空数据把有效判断覆盖成“禁止开仓”
+    if not _gate_refresh_window():
+        print(f"  🕐 环境闸：{cn_now().strftime('%m-%d %H:%M')} 不在 9:25–16:00 取数窗口，保留上一份有效值")
+        return None
+
     url = ("https://push2.eastmoney.com/api/qt/ulist.np/get?fltt=2"
            "&secids=1.000001,0.399001&fields=f2,f3,f6,f104,f105,f106")
     # 【重试】2026-11-27：355 家涨停那天，14:37 一次超时就被判「禁止开仓」，
