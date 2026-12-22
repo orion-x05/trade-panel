@@ -3407,6 +3407,46 @@ def dip_type_winrate(k, typ, hold=5, target=3.0, min_n=3):
     return round(hit / tot * 100, 1), tot
 
 
+def _tx_index_amount(secid):
+    """腾讯行情取单个指数当日成交额（元）。失败返回 None。
+
+    为什么不只用东财：2026-12-17 起 push2.eastmoney.com 对部分出口 IP 稳定返回 503
+    （upstream connect error），build_env_gate 三次重试全挂后按安全降级写
+    "环境数据获取失败 → 禁止开仓"，面板从此长期显示 0% 仓位、机器人一笔都不做。
+    qt.gtimg.cn 实测稳定可用，且无需鉴权，作为成交额的第二数据源。
+    """
+    try:
+        r = requests.get(f"https://qt.gtimg.cn/q={secid}", timeout=8,
+                         headers={"User-Agent": "Mozilla/5.0"})
+        r.encoding = "gbk"
+        for f in r.text.split("~"):
+            if f.count("/") == 2:                 # 形如 "3603.06/409394689/644187405312"
+                parts = f.split("/")
+                try:
+                    return float(parts[2])
+                except Exception:
+                    return None
+    except Exception:
+        return None
+    return None
+
+
+def _tx_market_amount():
+    """两市成交额（亿）。上证指数=沪市全部，深证综指(sz399106)=深市全部。
+
+    注意不能用 sz399001（深证成指）——它只含 500 只成分股，成交额会明显偏小。
+    返回 (amt亿, 明细字符串) 或 (None, 原因)。
+    """
+    sh = _tx_index_amount("sh000001")
+    sz = _tx_index_amount("sz399106")
+    if sh is None and sz is None:
+        return None, "腾讯两指数均取数失败"
+    amt = ((sh or 0) + (sz or 0)) / 1e8
+    if amt <= 0:
+        return None, "腾讯成交额为零"
+    return round(amt, 0), f"沪{(sh or 0)/1e8:.0f}亿+深{(sz or 0)/1e8:.0f}亿"
+
+
 def _gate_refresh_window():
     """环境闸只在「当天 9:25–16:00」刷新，其它时段一律保留上一份有效值。
 
@@ -3426,7 +3466,40 @@ def _gate_refresh_window():
     return 925 <= hm <= 1600          # 集合竞价结束后 ~ 收盘结算
 
 
-def build_env_gate(data):
+def _gate_carry_over(data, reason):
+    """取数彻底失败时的兜底：沿用上一份「成功」的环境闸，而不是写死禁止开仓。
+
+    历史教训：2026-12-18 14:33 那一次东财 503，把 env_gate 写成
+    {ok:false, pos_cap:0, flags:["环境数据获取失败 → 禁止开仓"]} 之后，
+    因为 15:00 之后的跑批都走收盘分支不再刷新，这个"禁止开仓"就一路卡到 12-22，
+    五个交易日机器人一笔没做。取数失败最多说明"此刻看不见"，不代表"市场不能做"。
+
+    规则：
+      1) 有 4 个自然日内的成功判断 → 直接沿用，标 stale 和原因；
+      2) 没有 → 才退回零仓位（真正的第一次运行、或旧值过期太久）。
+    """
+    prev = data.get("env_gate") or {}
+    if prev.get("ok") and prev.get("asof"):
+        try:
+            age = (cn_now() - datetime.strptime(str(prev["asof"])[:10], "%Y-%m-%d")).days
+        except Exception:
+            age = 99
+        if age <= 4:
+            out = dict(prev)
+            out["stale"] = True
+            out["stale_reason"] = reason
+            out["flags"] = list(prev.get("flags") or []) + [
+                f"本次取数失败，沿用 {prev['asof']} 的判断"]
+            print(f"  ♻️ 环境闸：{reason}；沿用 {prev['asof']} 的有效判断"
+                  f"（仓位 {int((prev.get('pos_cap') or 0)*100)}%，已 {age} 天）")
+            return out
+    print(f"  ⛔ 环境闸：{reason}，且没有可沿用的有效判断 → 零仓位")
+    return {"ok": False, "asof": cn_now().strftime("%Y-%m-%d %H:%M"),
+            "pos_cap": 0.0, "flags": [f"{reason} → 禁止开仓"], "pass": False,
+            "up_ratio": None, "zt_count": None, "amt_used": 0, "source": "none"}
+
+
+def build_env_gate(data, closed=False):
     """【环境闸】决定今天该不该出手，比选哪只票更重要。
 
     三条规则（来自实盘总结）：
@@ -3435,8 +3508,10 @@ def build_env_gate(data):
       涨停 < 40 家          → 直接空仓
     盘中成交额按已交易时间线性外推到全天再比较。
     """
-    # 【时段闸】非当天 9:25–16:00 不刷新，避免凌晨/周末的空数据把有效判断覆盖成“禁止开仓”
-    if not _gate_refresh_window():
+    # 【时段闸】非当天 9:25–16:00 不刷新，避免凌晨/周末的空数据把有效判断覆盖成“禁止开仓”。
+    # closed=True 表示明确按收盘口径刷新（调用方已在收盘分支里），不受该窗口限制：
+    # GitHub 的 cron 实测几乎全被推迟到 15:00 之后，收盘那一轮才是当天唯一可靠的取数时点。
+    if not closed and not _gate_refresh_window():
         print(f"  🕐 环境闸：{cn_now().strftime('%m-%d %H:%M')} 不在 9:25–16:00 取数窗口，保留上一份有效值")
         return None
 
@@ -3462,29 +3537,40 @@ def build_env_gate(data):
                 print(f"  ↻ 环境闸取数失败（第 {_try + 1} 次）：{_err}，1.5 秒后重试")
                 time.sleep(1.5)
 
+    _tx_amt, _tx_detail = (None, "")
     if len(diff) < 2:
         e = _err or "空响应"
-        print(f"  ⚠ 环境闸三次均失败：{e}")
-        # 【安全降级】参考 quant-forge：关键数据缺失一律判「禁止出手 + 零仓位」，
-        # 绝不因为拿不到数就当成“没告警”。
-        return {"ok": False, "asof": cn_now().strftime("%Y-%m-%d %H:%M"),
-                "pos_cap": 0.0, "flags": ["环境数据获取失败 → 禁止开仓"], "pass": False,
-                "up_ratio": None, "zt_count": None, "amt_used": 0}
+        print(f"  ⚠ 环境闸东财取数失败：{e}")
+        # 【第二数据源】东财挂了不等于没有数据：成交额改走腾讯，涨停家数本地已有。
+        # 只要这两项能拿到，就不该因为"东财看不见"而整天禁止开仓。
+        _tx_amt, _tx_detail = _tx_market_amount()
+        if _tx_amt:
+            print(f"  ✅ 环境闸改用腾讯成交额兜底：{_tx_detail} = {_tx_amt:.0f} 亿")
+        else:
+            print(f"  ⚠ 腾讯兜底也失败：{_tx_detail}")
     if len(diff) < 2:
-        return {"ok": False, "asof": cn_now().strftime("%Y-%m-%d %H:%M"),
-                "pos_cap": 0.0, "flags": ["环境数据不完整 → 禁止开仓"], "pass": False,
-                "up_ratio": None, "zt_count": None, "amt_used": 0}
-    up = sum(int(x.get("f104") or 0) for x in diff)
-    down = sum(int(x.get("f105") or 0) for x in diff)
-    flat = sum(int(x.get("f106") or 0) for x in diff)
-    amt = sum(float(x.get("f6") or 0) for x in diff) / 1e8        # 亿
-    tot = up + down + flat
-    breadth = round(up / tot, 3) if tot else None
+        if not _tx_amt:
+            return _gate_carry_over(data, f"环境数据获取失败（东财 {_err or '空响应'}；腾讯 {_tx_detail or '失败'}）")
+        # 腾讯兜底：成交额有、涨跌家数没有。缺的那条不参与判断，而不是拖垮整张闸。
+        up = down = flat = tot = 0
+        breadth = None
+        amt = float(_tx_amt)
+        _src, _src_note = "腾讯", f"东财不可用，成交额取自腾讯（{_tx_detail}）"
+    else:
+        up = sum(int(x.get("f104") or 0) for x in diff)
+        down = sum(int(x.get("f105") or 0) for x in diff)
+        flat = sum(int(x.get("f106") or 0) for x in diff)
+        amt = sum(float(x.get("f6") or 0) for x in diff) / 1e8        # 亿
+        tot = up + down + flat
+        breadth = round(up / tot, 3) if tot else None
+        _src, _src_note = "东财", None
 
     # 盘中成交额外推：9:30-11:30 + 13:00-15:00 = 240 分钟
     now = cn_now()
     m = now.hour * 60 + now.minute
-    if m < 570:
+    if closed:
+        elapsed = 240                      # 收盘口径：全天已走完，不做外推
+    elif m < 570:
         elapsed = 0
     elif m <= 690:
         elapsed = m - 570
@@ -3522,8 +3608,11 @@ def build_env_gate(data):
     if zt and zt < 40:
         flags.append(f"涨停 {zt} 家 < 40 家")
         cap = 0.0
-    # 【安全降级】三项全都必须有值，缺一项就禁止开仓（宁可错过，不要瞎做）
-    _missing = []
+    # 【缺项处理】缺一条只让该条失效，不再整体归零。
+    # 原逻辑是"三项缺一项就 cap=0"（宁可错过不要瞎做），在东财持续 503 时等于
+    # 永久空仓——2026-12-18 到 12-22 五个交易日一笔没做就是这么来的。
+    # 现在：缺的项单独说明、不参与判断；只有三项全缺才降到轻仓试探（仍不为零）。
+    _info, _missing = [], []
     if breadth is None:
         _missing.append("上涨占比")
     if not zt:
@@ -3531,10 +3620,13 @@ def build_env_gate(data):
     if not amt_for_gate:
         _missing.append("成交额")
     if _missing:
-        flags.append("环境数据缺失（" + "、".join(_missing) + "）→ 禁止开仓")
-        cap = 0.0
+        _info.append("本次缺 " + "、".join(_missing) + "，该条不参与判断")
+    if len(_missing) >= 3:
+        _info.append("三项全缺 → 仅轻仓试探")
+        cap = min(cap, 0.3)
     if flags and cap == 1.0:
         cap = 0.5
+    flags = flags + _info
 
     return {"ok": True, "asof": cn_now().strftime("%Y-%m-%d %H:%M"),
             "amt": round(amt, 0), "amt_est": est, "amt_used": round(amt_for_gate or 0, 0),
@@ -3543,7 +3635,10 @@ def build_env_gate(data):
             "pass": (cap >= 1.0),
             # 【字段对齐】面板读的是 up_ratio / zt_count，之前只产出 breadth / zt，
             # 面板那两格永远是 None，环境闸看起来"无告警"其实两项没检查。
-            "up_ratio": breadth, "zt_count": zt}
+            "up_ratio": breadth, "zt_count": zt,
+            # 【来源可追溯】面板要能看出这份判断是从哪来的、按什么口径算的
+            "source": _src, "source_note": _src_note, "closed": bool(closed),
+            "stale": False}
 
 
 def build_review_block(data):
@@ -4942,6 +5037,23 @@ def main():
             player["asset"] = total_value
             record_daily_asset(data, player, total_value, new_day)
         align_day_labels(data)
+        data["last_close_run"] = cn_now().isoformat()
+        # 【收盘口径刷新环境闸】GitHub 的 cron 实测几乎全被推迟到 15:00 之后，
+        # 而 is_close_time() 在这个分支里直接 return，导致 env_gate 永远停在最后一次
+        # 盘中运行。2026-12-18~12-22 就卡在 12-18 14:33 的失败值上，机器人五天没交易。
+        # 收盘后成交额是全天真实值、不需要外推，是当天最可靠的一次取数时点。
+        try:
+            _eg = build_env_gate(data, closed=True)
+            if _eg:
+                data["env_gate"] = _eg
+                print(f"  🚦 环境闸（收盘口径·{_eg.get('source')}）："
+                      f"仓位 {int((_eg.get('pos_cap') or 0) * 100)}%"
+                      f" · 成交额 {(_eg.get('amt_used') or 0) / 10000:.2f} 万亿"
+                      f" · 涨停 {_eg.get('zt_count')} 家")
+                for _f in (_eg.get("flags") or []):
+                    print(f"     · {_f}")
+        except Exception as _e:
+            print(f"  ⚠ 收盘环境闸刷新异常：{_e}")
         send_daily_summary(data, market_trend)
         save_data(data)
         return
@@ -5028,6 +5140,11 @@ def main():
         save_data(data)
         print("  ⏸️  非交易时间（已刷新并保存资产快照），退出")
         return
+
+    # 【盘中运行打点】面板靠这个字段判断"今天到底有没有在交易时段跑过"。
+    # 只靠 last_update 判断不出来：晚上补跑一次就会把它刷新成一个很新的时间，
+    # 面板看着"数据很新"，其实当天一次盘中决策都没做（2026-12 长期如此）。
+    data["last_intraday_run"] = cn_now().isoformat()
 
     # 【国家队领先指标】异动强度 → 仓位系数（先于普通情绪反应，应用到实际买入仓位）
     ntf = national_team_factor()

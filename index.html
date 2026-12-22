@@ -3215,14 +3215,45 @@ body::after{   /* 暗角 */
     const capColor = cap === 0 ? '#ef5f5f' : (cap < 100 ? '#e8b339' : '#3ecf8e');
     const breadth = e.breadth == null ? '-' : (e.breadth * 100).toFixed(0) + '%';
     const amt = e.amt_used ? (e.amt_used / 10000).toFixed(2) + ' 万亿' : '-';
+    // 【数据时点与来源】面板以前只显示结论，不显示这份结论是什么时候、从哪来的。
+    // 结果 env_gate 卡在两天前的一次取数失败上，面板看起来"正常"，机器人却一直空仓。
+    const asof = e.asof || '-';
+    const bjToday = (function () {
+      const n = new Date();
+      const bj = new Date(n.getTime() + (n.getTimezoneOffset() + 480) * 60000);
+      return bj.toISOString().slice(0, 10);
+    })();
+    const asofDay = String(asof).slice(0, 10);
+    let ageDays = null;
+    if (/^\d{4}-\d{2}-\d{2}$/.test(asofDay)) {
+      ageDays = Math.round((new Date(bjToday + 'T00:00:00') - new Date(asofDay + 'T00:00:00')) / 86400000);
+    }
+    const srcTxt = (e.source === '腾讯' ? '腾讯兜底' : e.source === '东财' ? '东方财富' : (e.source || '-'))
+      + (e.closed ? ' · 收盘口径' : '') + (e.stale ? ' · 沿用旧值' : '');
+    // flags 里混了「真告警」和「缺项说明」，以前一律标黄，看着像出事；这里分开渲染
+    const _flags = e.flags || [];
+    const _realWarn = _flags.filter(f => !/本次缺|该条不参与/.test(f));
+    const _infoNote = _flags.filter(f => /本次缺|该条不参与/.test(f));
     sec.querySelector('.body').innerHTML =
       '<div><div class="k">总仓上限 · 大盘环境</div><div class="v" style="color:' + capColor + '">' + cap + '%</div></div>' +
       '<div><div class="k">两市成交额' + (e.amt_est && e.amt_used !== e.amt ? '（外推）' : '') + '</div><div class="v">' + amt + '</div></div>' +
       '<div><div class="k">上涨家数</div><div class="v">' + breadth + '</div></div>' +
       '<div><div class="k">涨停</div><div class="v">' + (e.zt || '-') + ' 家</div></div>' +
-      ((e.flags || []).length
-        ? '<span class="flag">⚠ ' + e.flags.join('；') + '</span>'
-        : '<span class="pass">✓ 三项环境条件都达标，可以正常仓位</span>') +
+      (_realWarn.length
+        ? '<span class="flag">⚠ ' + _realWarn.join('；') + '</span>'
+        : (cap >= 1
+            ? '<span class="pass">✓ 三项环境条件都达标，可以正常仓位</span>'
+            : '<span class="flag">仓位被压到 ' + cap + '%（见上方规则）</span>')) +
+      '<span style="display:block;width:100%;font-size:11px;color:#5f6b7a;margin-top:6px">' +
+        '取数 ' + asof + ' · 来源 ' + srcTxt + '</span>' +
+      (_infoNote.length
+        ? '<span style="display:block;width:100%;font-size:11px;color:#5f6b7a">' + _infoNote.join('；') + '</span>'
+        : '') +
+      (ageDays !== null && ageDays > 0
+        ? '<span style="display:block;width:100%;font-size:11.5px;color:#ef5f5f;margin-top:6px">' +
+          '⚠ 环境闸数据停在 ' + asof + '（' + ageDays + ' 天前），引擎近期没有成功刷新过——' +
+          '这种情况下仓位上限是过期的，不能当成今天的判断</span>'
+        : '') +
       (function () {
         // 合成口径：真正能动的仓位 = min(总仓上限, 单笔上限×可持数量)
         const capEl = document.getElementById('capVal');
@@ -3249,6 +3280,80 @@ body::after{   /* 暗角 */
 })();
 </script>
 
+
+<script>
+/* ===== 补充层 v12：引擎运行健康 ===== */
+/* 面板以前只显示"数据更新到几点"，但 GitHub 的定时任务会被推迟到深夜，
+   last_update 很新 ≠ 今天在盘中做过决策。这张卡把两件事分开显示。 */
+(function () {
+  const $ = (id) => document.getElementById(id);
+  function bj() {
+    const n = new Date();
+    return new Date(n.getTime() + (n.getTimezoneOffset() + 480) * 60000);
+  }
+  function hm(ts) {
+    if (!ts) return '-';
+    const s = String(ts);
+    return s.length >= 16 ? s.slice(11, 16) : s.slice(5, 16).replace('T', ' ');
+  }
+  function sameDay(ts, day) { return String(ts || '').slice(0, 10) === day; }
+
+  function draw() {
+    const d = window.OX_DATA; if (!d) return;
+    let sec = $('oxRunCard');
+    if (!sec) {
+      const env = $('oxEnvCard');
+      const today = $('view-today');
+      if (!env && !today) return;
+      sec = document.createElement('section');
+      sec.className = 'card'; sec.id = 'oxRunCard';
+      sec.innerHTML = '<div class="card-title">引擎运行</div><div class="body ox-env"></div>';
+      if (env && env.parentNode) env.parentNode.insertBefore(sec, env.nextSibling);
+      else today.insertBefore(sec, today.firstChild);
+    }
+    const now = bj();
+    const todayStr = now.toISOString().slice(0, 10);
+    const wd = now.getDay();
+    const isTradeDay = wd >= 1 && wd <= 5;
+    const intra = d.last_intraday_run;
+    const intraOK = sameDay(intra, todayStr);
+    const closeOK = sameDay(d.last_close_run, todayStr);
+    let nT = 0;
+    (d.players || []).forEach(p => (p.trades || []).forEach(t => {
+      if (sameDay(t.time || t.date, todayStr)) nT++;
+    }));
+    const green = '#3ecf8e', red = '#ef5f5f', grey = '#8b96a5';
+    const cell = (k, v, color) =>
+      '<div><div class="k">' + k + '</div><div class="v" style="color:' + (color || '#dbe4ee') + '">' + v + '</div></div>';
+
+    let warn = '';
+    if (!isTradeDay) {
+      warn = '<span style="display:block;width:100%;font-size:11.5px;color:' + grey + ';margin-top:6px">' +
+        '今天非交易日，不产生买卖决策属正常</span>';
+    } else if (!intraOK) {
+      warn = '<span style="display:block;width:100%;font-size:11.5px;color:' + red + ';margin-top:6px">' +
+        '⚠ 今天没有在 9:30–15:00 之间运行过 → 机器人今天不会做任何买卖（' +
+        'GitHub 的定时任务被推迟到收盘后，属已知问题）</span>';
+    } else {
+      warn = '<span style="display:block;width:100%;font-size:11.5px;color:' + green + ';margin-top:6px">' +
+        '✓ 今天盘中跑过，决策链路正常</span>';
+    }
+
+    sec.querySelector('.body').innerHTML =
+      cell('最后运行', hm(d.last_update)) +
+      cell('今日盘中', intraOK ? hm(intra) : '未运行', intraOK ? green : red) +
+      cell('今日收盘结算', closeOK ? hm(d.last_close_run) : '未运行', closeOK ? green : grey) +
+      cell('今日成交', nT + ' 笔', nT ? '#dbe4ee' : grey) +
+      warn;
+  }
+
+  let n = 0;
+  const t = setInterval(() => {
+    if (window.OX_DATA) { draw(); }
+    if (++n > 80) clearInterval(t);
+  }, 400);
+})();
+</script>
 
 <script>
 /* ===== 补充层 v11：门禁命中率（历史累积） ===== */
