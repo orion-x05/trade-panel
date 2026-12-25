@@ -4716,6 +4716,52 @@ def build_score_pool(data, top_n=40):
     }
 
 
+def refresh_review_layer(data):
+    """【复盘层刷新】涨停池 / 题材雷达 / 涨跌解读 / 昨日表现 / 研报 / 评分池 / 复盘块。
+
+    为什么要单独抽一个函数：原来这套刷新只写在「非交易时段」分支里，
+    而 is_close_time()（15:00 之后任意时刻）的收盘分支在它之前就 return 了。
+    GitHub 的 cron 实测几乎全部落在 15:00 之后（12-23、12-24 无一例外），
+    于是这个分支成了唯一实际执行路径 —— 而它只刷新资产和环境闸，
+    涨停池 / 复盘 / 情绪指标就一路冻结在最后一次「盘中或盘前成功运行」的那天。
+    2026-12-22 00:37 之后，limit_decoded 再没更新过，面板 trade_date 停在 12-21，
+    涨停家数、连板高度、晋级率全是三天前的数字，看起来却"有数据"。
+    """
+    try:
+        backfill_review_blocks(data)
+    except Exception as e:
+        print(f"  ⚠ 盘后补拉异常：{e}")
+    try:
+        data["lhb"] = build_lhb()
+        _l = data["lhb"]
+        print(f"  🐯 龙虎榜：{_l.get('asof')} · {_l.get('count', 0)} 只上榜")
+    except Exception as e:
+        print(f"  ⚠ 龙虎榜异常：{e}")
+    try:
+        data["score_pool"] = build_score_pool(data)
+        _sp = data["score_pool"]
+        print(f"  🎯 评分池：{_sp['universe']} 只候选 · 前 {len(_sp['rows'])} 只")
+    except Exception as e:
+        print(f"  ⚠ 评分池异常：{e}")
+    try:
+        data["dip_pool"] = build_dip_pool(data)
+    except Exception as e:
+        print(f"  ⚠ 低吸池异常：{e}")
+    try:
+        data["review"] = build_review_block(data)
+        update_review_verify(data)
+        _rv = data["review"]
+        print(f"  🧭 复盘：{_rv['mood']['emoji']} {_rv['mood']['stage']} · 涨停 {_rv['mood']['n_zt']}"
+              f" · 最高 {_rv['mood']['max_lb']} 板 · 明日预期「{_rv['expect']['dir']}」")
+        try:
+            update_gate_track(data, data.get("score_pool") or {})
+        except Exception as e:
+            print(f"  ⚠ 门禁追踪异常：{e}")
+    except Exception as e:
+        print(f"  ⚠ 复盘块异常：{e}")
+    return data
+
+
 def backfill_review_blocks(data):
     """【盘后补拉】复盘类数据（涨停池 / 题材雷达 / 涨跌解读 / 昨日表现 / 机构研报）。
 
@@ -5054,6 +5100,9 @@ def main():
                     print(f"     · {_f}")
         except Exception as _e:
             print(f"  ⚠ 收盘环境闸刷新异常：{_e}")
+        # 【复盘层】收盘分支是唯一实际执行路径，复盘数据必须在这里刷新，
+        # 否则涨停池会冻结在最后一次盘前/盘中运行的那天（2026-12-22~12-25 就这样冻了三天）
+        refresh_review_layer(data)
         send_daily_summary(data, market_trend)
         save_data(data)
         return
