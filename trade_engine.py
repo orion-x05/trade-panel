@@ -5084,6 +5084,11 @@ def main():
             record_daily_asset(data, player, total_value, new_day)
         align_day_labels(data)
         data["last_close_run"] = cn_now().isoformat()
+        # 【先刷复盘层再算环境闸】环境闸要读涨停家数，必须用当天最新的池。
+        # 顺序颠倒过一次：先算闸时读到的还是昨天那份池（86 家），
+        # 补拉完才变成当天真实的 24 家，闸和复盘显示两套数，看着像有 bug。
+        refresh_review_layer(data)
+
         # 【收盘口径刷新环境闸】GitHub 的 cron 实测几乎全被推迟到 15:00 之后，
         # 而 is_close_time() 在这个分支里直接 return，导致 env_gate 永远停在最后一次
         # 盘中运行。2026-12-18~12-22 就卡在 12-18 14:33 的失败值上，机器人五天没交易。
@@ -5100,9 +5105,6 @@ def main():
                     print(f"     · {_f}")
         except Exception as _e:
             print(f"  ⚠ 收盘环境闸刷新异常：{_e}")
-        # 【复盘层】收盘分支是唯一实际执行路径，复盘数据必须在这里刷新，
-        # 否则涨停池会冻结在最后一次盘前/盘中运行的那天（2026-12-22~12-25 就这样冻了三天）
-        refresh_review_layer(data)
         send_daily_summary(data, market_trend)
         save_data(data)
         return
