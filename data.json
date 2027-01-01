@@ -219,6 +219,7 @@
         102113.174,
         102197.174,
         102449.174,
+        102197.174,
         102197.174
       ],
       "asset": 102197.174,
@@ -273,11 +274,12 @@
         102113.174,
         102197.174,
         102449.174,
+        102197.174,
         102197.174
       ],
       "winRate": 0.4,
       "plRatio": 3.3,
-      "sharpe": 2.45,
+      "sharpe": 2.43,
       "maxDrawdown": 0.0143
     },
     {
@@ -424,6 +426,7 @@
         99564.177,
         99564.177,
         99564.177,
+        99564.177,
         99564.177
       ],
       "asset": 99564.177,
@@ -478,10 +481,11 @@
         99564.177,
         99564.177,
         99564.177,
+        99564.177,
         99564.177
       ],
       "winRate": 0.25,
-      "sharpe": -0.8,
+      "sharpe": -0.79,
       "maxDrawdown": 0.0128,
       "plRatio": 1.96
     },
@@ -631,6 +635,7 @@
         98499.779,
         98499.779,
         98499.779,
+        98499.779,
         98499.779
       ],
       "asset": 98499.779,
@@ -685,10 +690,11 @@
         98499.779,
         98499.779,
         98499.779,
+        98499.779,
         98499.779
       ],
       "winRate": 0.25,
-      "sharpe": -3.27,
+      "sharpe": -3.23,
       "maxDrawdown": 0.0184,
       "plRatio": 0.37
     },
@@ -811,6 +817,7 @@
         102631.132,
         102631.132,
         102631.132,
+        102631.132,
         102631.132
       ],
       "asset": 102631.132,
@@ -866,11 +873,12 @@
         102631.132,
         102631.132,
         102631.132,
+        102631.132,
         102631.132
       ],
       "winRate": 0.667,
       "plRatio": 2.51,
-      "sharpe": 1.81,
+      "sharpe": 1.79,
       "maxDrawdown": 0.0087
     },
     {
@@ -1044,6 +1052,7 @@
         101378.029,
         101370.029,
         101346.522,
+        101346.522,
         101346.522
       ],
       "asset": 101346.522,
@@ -1098,11 +1107,12 @@
         101378.029,
         101370.029,
         101346.522,
+        101346.522,
         101346.522
       ],
       "winRate": 0.4,
       "plRatio": 6.37,
-      "sharpe": 1.87,
+      "sharpe": 1.85,
       "maxDrawdown": 0.0066
     },
     {
@@ -1230,6 +1240,7 @@
         99864.116,
         99864.116,
         99864.116,
+        99864.116,
         99864.116
       ],
       "asset": 99864.116,
@@ -1255,6 +1266,7 @@
         100057.0,
         100141.0,
         100090.0,
+        99864.116,
         99864.116,
         99864.116,
         99864.116,
@@ -1367,6 +1379,7 @@
         99944.422,
         99944.422,
         99944.422,
+        99944.422,
         99944.422
       ],
       "asset": 99944.422,
@@ -1416,14 +1429,15 @@
         99944.422,
         99944.422,
         99944.422,
+        99944.422,
         99944.422
       ],
       "winRate": 0.0,
-      "sharpe": -3.1,
+      "sharpe": -3.06,
       "maxDrawdown": 0.0006
     }
   ],
-  "last_update": "2026-12-31T23:35:23.470736",
+  "last_update": "2027-01-01T09:35:33.696086",
   "trades": [],
   "market_trend": "neutral",
   "tuned_roles": {
@@ -1472,7 +1486,7 @@
     "D5": 0,
     "D6": 1
   },
-  "last_record_date": "2026-12-31",
+  "last_record_date": "2027-01-01",
   "day_labels": [
     "10-21",
     "10-22",
@@ -1524,7 +1538,8 @@
     "12-25",
     "12-28",
     "12-29",
-    "12-30"
+    "12-30",
+    "12-31"
   ],
   "role_mood": {
     "D1": 0.491,
@@ -1598,7 +1613,7 @@
     }
   },
   "market_sentiment": {
-    "breadth": 0.7,
+    "breadth": 0.68,
     "divergent": false,
     "pessimism": 0.0,
     "contagion": 0.29
@@ -1875,68 +1890,10 @@
     "active_roles": 1,
     "total_trades": 25,
     "roles_count": 7,
-    "last_update": "2026-12-31T23:14:48.843341"
+    "last_update": "2026-12-31T23:35:23.470736"
   },
   "data_version": 3,
   "theme_history": {
-    "2026-11-10": {
-      "工业金属": {
-        "n": 2,
-        "max_lb": 7
-      },
-      "一般零售": {
-        "n": 2,
-        "max_lb": 3
-      },
-      "厨卫电器": {
-        "n": 1,
-        "max_lb": 3
-      },
-      "电力": {
-        "n": 1,
-        "max_lb": 3
-      },
-      "铁路公路": {
-        "n": 1,
-        "max_lb": 3
-      },
-      "汽车零部": {
-        "n": 11,
-        "max_lb": 2
-      },
-      "通用设备": {
-        "n": 6,
-        "max_lb": 2
-      },
-      "光学光电": {
-        "n": 6,
-        "max_lb": 2
-      },
-      "光伏设备": {
-        "n": 3,
-        "max_lb": 2
-      },
-      "游戏Ⅱ": {
-        "n": 3,
-        "max_lb": 2
-      },
-      "燃气Ⅱ": {
-        "n": 2,
-        "max_lb": 2
-      },
-      "焦炭Ⅱ": {
-        "n": 1,
-        "max_lb": 2
-      },
-      "工程机械": {
-        "n": 1,
-        "max_lb": 2
-      },
-      "专用设备": {
-        "n": 4,
-        "max_lb": 1
-      }
-    },
     "2026-11-11": {
       "厨卫电器": {
         "n": 1,
@@ -3618,6 +3575,64 @@
         "n": 2,
         "max_lb": 1
       }
+    },
+    "2027-01-01": {
+      "软件开发": {
+        "n": 19,
+        "max_lb": 3
+      },
+      "汽车零部": {
+        "n": 6,
+        "max_lb": 3
+      },
+      "计算机设": {
+        "n": 4,
+        "max_lb": 3
+      },
+      "IT服务Ⅱ": {
+        "n": 11,
+        "max_lb": 2
+      },
+      "专业工程": {
+        "n": 1,
+        "max_lb": 2
+      },
+      "小金属": {
+        "n": 1,
+        "max_lb": 2
+      },
+      "工程咨询": {
+        "n": 1,
+        "max_lb": 2
+      },
+      "工业金属": {
+        "n": 4,
+        "max_lb": 1
+      },
+      "军工电子": {
+        "n": 3,
+        "max_lb": 1
+      },
+      "通信设备": {
+        "n": 3,
+        "max_lb": 1
+      },
+      "通用设备": {
+        "n": 2,
+        "max_lb": 1
+      },
+      "消费电子": {
+        "n": 2,
+        "max_lb": 1
+      },
+      "风电设备": {
+        "n": 2,
+        "max_lb": 1
+      },
+      "化学制品": {
+        "n": 2,
+        "max_lb": 1
+      }
     }
   },
   "theme_radar": {
@@ -3671,8 +3686,8 @@
         "avg_lb": 1.1,
         "stage": "高潮",
         "emoji": "🔥",
-        "p_n": 2,
-        "delta_n": 17,
+        "p_n": 19,
+        "delta_n": 0,
         "sector_pct": 14.21,
         "sector_limit_count": 19,
         "sector_rank": 1
@@ -3725,8 +3740,8 @@
         "avg_lb": 1.3,
         "stage": "高潮",
         "emoji": "🔥",
-        "p_n": 1,
-        "delta_n": 5,
+        "p_n": 6,
+        "delta_n": 0,
         "sector_pct": 10.0,
         "sector_limit_count": 6,
         "sector_rank": 2
@@ -3767,8 +3782,8 @@
         "avg_lb": 1.5,
         "stage": "发酵",
         "emoji": "🚀",
-        "p_n": 1,
-        "delta_n": 3,
+        "p_n": 4,
+        "delta_n": 0,
         "sector_pct": 12.5,
         "sector_limit_count": 4,
         "sector_rank": 3
@@ -3821,8 +3836,8 @@
         "avg_lb": 1.1,
         "stage": "发酵",
         "emoji": "🚀",
-        "p_n": 2,
-        "delta_n": 9,
+        "p_n": 11,
+        "delta_n": 0,
         "sector_pct": 12.73,
         "sector_limit_count": 11,
         "sector_rank": 4
@@ -3843,10 +3858,10 @@
           }
         ],
         "avg_lb": 2.0,
-        "stage": "退潮",
-        "emoji": "🌊",
-        "p_n": 2,
-        "delta_n": -1,
+        "stage": "发酵",
+        "emoji": "🚀",
+        "p_n": 1,
+        "delta_n": 0,
         "sector_pct": 9.92,
         "sector_limit_count": 1,
         "sector_rank": 5
@@ -3867,10 +3882,10 @@
           }
         ],
         "avg_lb": 2.0,
-        "stage": "退潮",
-        "emoji": "🌊",
-        "p_n": 3,
-        "delta_n": -2,
+        "stage": "发酵",
+        "emoji": "🚀",
+        "p_n": 1,
+        "delta_n": 0,
         "sector_pct": 9.98,
         "sector_limit_count": 1,
         "sector_rank": 6
@@ -3893,8 +3908,8 @@
         "avg_lb": 2.0,
         "stage": "发酵",
         "emoji": "🚀",
-        "p_n": 0,
-        "delta_n": 1,
+        "p_n": 1,
+        "delta_n": 0,
         "sector_pct": 9.94,
         "sector_limit_count": 1,
         "sector_rank": 7
@@ -3935,8 +3950,8 @@
         "avg_lb": 1.0,
         "stage": "持续",
         "emoji": "▶️",
-        "p_n": 1,
-        "delta_n": 3,
+        "p_n": 4,
+        "delta_n": 0,
         "sector_pct": 10.0,
         "sector_limit_count": 4,
         "sector_rank": 8
@@ -3969,10 +3984,10 @@
           }
         ],
         "avg_lb": 1.0,
-        "stage": "启动",
-        "emoji": "🌱",
-        "p_n": 0,
-        "delta_n": 3,
+        "stage": "持续",
+        "emoji": "▶️",
+        "p_n": 3,
+        "delta_n": 0,
         "sector_pct": 13.34,
         "sector_limit_count": 3,
         "sector_rank": 9
@@ -4005,10 +4020,10 @@
           }
         ],
         "avg_lb": 1.0,
-        "stage": "启动",
-        "emoji": "🌱",
-        "p_n": 0,
-        "delta_n": 3,
+        "stage": "持续",
+        "emoji": "▶️",
+        "p_n": 3,
+        "delta_n": 0,
         "sector_pct": 13.35,
         "sector_limit_count": 3,
         "sector_rank": 10
@@ -4035,10 +4050,10 @@
           }
         ],
         "avg_lb": 1.0,
-        "stage": "启动",
-        "emoji": "🌱",
-        "p_n": 0,
-        "delta_n": 2,
+        "stage": "持续",
+        "emoji": "▶️",
+        "p_n": 2,
+        "delta_n": 0,
         "sector_pct": 9.97,
         "sector_limit_count": 2,
         "sector_rank": 11
@@ -4065,10 +4080,10 @@
           }
         ],
         "avg_lb": 1.0,
-        "stage": "启动",
-        "emoji": "🌱",
-        "p_n": 0,
-        "delta_n": 2,
+        "stage": "持续",
+        "emoji": "▶️",
+        "p_n": 2,
+        "delta_n": 0,
         "sector_pct": 10.0,
         "sector_limit_count": 2,
         "sector_rank": 12
@@ -4095,10 +4110,10 @@
           }
         ],
         "avg_lb": 1.0,
-        "stage": "启动",
-        "emoji": "🌱",
-        "p_n": 0,
-        "delta_n": 2,
+        "stage": "持续",
+        "emoji": "▶️",
+        "p_n": 2,
+        "delta_n": 0,
         "sector_pct": 15.01,
         "sector_limit_count": 2,
         "sector_rank": 13
@@ -4127,8 +4142,8 @@
         "avg_lb": 1.0,
         "stage": "持续",
         "emoji": "▶️",
-        "p_n": 1,
-        "delta_n": 1,
+        "p_n": 2,
+        "delta_n": 0,
         "sector_pct": 10.02,
         "sector_limit_count": 2,
         "sector_rank": 14
@@ -4686,7 +4701,7 @@
     "dt_count": 16,
     "zt_tc": 77,
     "dt_tc": 16,
-    "asof": "2026-12-31 16:32"
+    "asof": "2027-01-01 09:33"
   },
   "limit_decoded": {
     "ok": true,
@@ -5926,12 +5941,180 @@
     "seal_sum": 61.9,
     "mood": "活跃",
     "mood_emoji": "📈",
-    "asof": "2026-12-31 16:32",
+    "asof": "2027-01-01 09:33",
     "trade_date": "2026-12-31"
   },
   "research_feed": {
     "ok": true,
     "reports": [
+      {
+        "title": "公司信息更新报告：大幅上调股权激励业绩考核目标，彰显公司坚定信心",
+        "code": "301165",
+        "name": "锐捷网络",
+        "org": "开源证券",
+        "rating": "买入",
+        "aim": null,
+        "pe": null,
+        "industry": "",
+        "date": "2026-12-31",
+        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833532547"
+      },
+      {
+        "title": "新股覆盖研究：季丰电子",
+        "code": "301700",
+        "name": "季丰电子",
+        "org": "华金证券",
+        "rating": "",
+        "aim": null,
+        "pe": null,
+        "industry": "",
+        "date": "2026-12-31",
+        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833528692"
+      },
+      {
+        "title": "乘调味品健康化东风，步入清洁标签新篇章",
+        "code": "603027",
+        "name": "千禾味业",
+        "org": "西南证券",
+        "rating": "买入",
+        "aim": 9.0,
+        "pe": 24.8,
+        "industry": "",
+        "date": "2026-12-31",
+        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833526689"
+      },
+      {
+        "title": "国产半导体设备特殊涂层零部件龙头，先进制程国产替代加速",
+        "code": "301717",
+        "name": "超纯应材",
+        "org": "东吴证券",
+        "rating": "买入",
+        "aim": null,
+        "pe": 91.8,
+        "industry": "",
+        "date": "2026-12-31",
+        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833522882"
+      },
+      {
+        "title": "半导体洁净室乘扩产东风，中国电子云拓AI新局",
+        "code": "000032",
+        "name": "深桑达A",
+        "org": "国盛证券",
+        "rating": "买入",
+        "aim": null,
+        "pe": 263.6,
+        "industry": "",
+        "date": "2026-12-31",
+        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833522123"
+      },
+      {
+        "title": "高端检测设备国产替代提速，平台化布局打开成长空间",
+        "code": "688531",
+        "name": "日联科技",
+        "org": "国盛证券",
+        "rating": "买入",
+        "aim": null,
+        "pe": 35.6,
+        "industry": "",
+        "date": "2026-12-31",
+        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833522106"
+      },
+      {
+        "title": "智能设备ODM龙头，拓新AI硬件赛道",
+        "code": "603341",
+        "name": "龙旗科技",
+        "org": "国盛证券",
+        "rating": "买入",
+        "aim": null,
+        "pe": 27.2,
+        "industry": "",
+        "date": "2026-12-31",
+        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833522071"
+      },
+      {
+        "title": "中国银行2026年三季报点评：利息净收入双位数增长，对公贷款支撑扩表",
+        "code": "601988",
+        "name": "中国银行",
+        "org": "太平洋",
+        "rating": "增持",
+        "aim": null,
+        "pe": 9.2,
+        "industry": "",
+        "date": "2026-12-31",
+        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833519077"
+      },
+      {
+        "title": "东方财富2026年三季报点评：三项收入均衡增长，债券投资规模扩张",
+        "code": "300059",
+        "name": "东方财富",
+        "org": "太平洋",
+        "rating": "买入",
+        "aim": null,
+        "pe": 19.4,
+        "industry": "",
+        "date": "2026-12-31",
+        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833519061"
+      },
+      {
+        "title": "2026年四季度业绩预计同比增长47%-113%，在手订单保持充裕",
+        "code": "301291",
+        "name": "明阳电气",
+        "org": "国信证券",
+        "rating": "增持",
+        "aim": null,
+        "pe": 29.1,
+        "industry": "",
+        "date": "2026-12-31",
+        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833518935"
+      },
+      {
+        "title": "全球缝制设备龙头，AI+机器人打造第二增长曲线",
+        "code": "603337",
+        "name": "杰克科技",
+        "org": "国盛证券",
+        "rating": "买入",
+        "aim": null,
+        "pe": 24.4,
+        "industry": "",
+        "date": "2026-12-31",
+        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833518654"
+      },
+      {
+        "title": "公司动态研究报告：云计算业务高速增长，AI基础设施与AI安全布局持续深化",
+        "code": "300454",
+        "name": "深信服",
+        "org": "华鑫证券",
+        "rating": "买入",
+        "aim": null,
+        "pe": 106.5,
+        "industry": "",
+        "date": "2026-12-31",
+        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833515966"
+      },
+      {
+        "title": "公司事件点评报告：培育钻石量价齐升，金刚石功能材料打开第二增长曲线",
+        "code": "301071",
+        "name": "力量钻石",
+        "org": "华鑫证券",
+        "rating": "买入",
+        "aim": null,
+        "pe": 50.9,
+        "industry": "",
+        "date": "2026-12-31",
+        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833515866"
+      },
+      {
+        "title": "全栈制造，智领终端",
+        "code": "300433",
+        "name": "蓝思科技",
+        "org": "中邮证券",
+        "rating": "买入",
+        "aim": null,
+        "pe": 48.8,
+        "industry": "",
+        "date": "2026-12-31",
+        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612311833514120"
+      },
       {
         "title": "汽车主业继续拓展市场份额，机器人业务向集成模组延伸",
         "code": "601689",
@@ -6243,174 +6426,6 @@
         "industry": "",
         "date": "2026-12-30",
         "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612301833379483"
-      },
-      {
-        "title": "公司动态研究报告：橡胶密封主业稳步增长，布局机器人电子皮肤赛道",
-        "code": "300320",
-        "name": "海达股份",
-        "org": "华鑫证券",
-        "rating": "买入",
-        "aim": null,
-        "pe": 24.4,
-        "industry": "",
-        "date": "2026-12-30",
-        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612301833379084"
-      },
-      {
-        "title": "光模块产业快速发展，27年市场仍将供不应求",
-        "code": "300502",
-        "name": "新易盛",
-        "org": "群益证券",
-        "rating": "增持",
-        "aim": 200.0,
-        "pe": 13.0,
-        "industry": "",
-        "date": "2026-12-30",
-        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612301833379031"
-      },
-      {
-        "title": "倍尔泊肽携手艾伯维出海，国内减重上市申请获受理",
-        "code": "002317",
-        "name": "众生药业",
-        "org": "华安证券",
-        "rating": "买入",
-        "aim": null,
-        "pe": 83.2,
-        "industry": "",
-        "date": "2026-12-30",
-        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612301833376983"
-      },
-      {
-        "title": "《超自然行动组》长青属性持续验证，分红率提升彰显长期价值",
-        "code": "002558",
-        "name": "巨人网络",
-        "org": "中邮证券",
-        "rating": "买入",
-        "aim": null,
-        "pe": 9.2,
-        "industry": "",
-        "date": "2026-12-30",
-        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612301833374049"
-      },
-      {
-        "title": "深耕机器视觉，光模块与半导体配套打开成长空间",
-        "code": "300802",
-        "name": "矩子科技",
-        "org": "国盛证券",
-        "rating": "买入",
-        "aim": null,
-        "pe": 34.8,
-        "industry": "",
-        "date": "2026-12-30",
-        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612301833372963"
-      },
-      {
-        "title": "公路红利核心资产，扩建与外延释放成长动能",
-        "code": "600012",
-        "name": "皖通高速",
-        "org": "国盛证券",
-        "rating": "买入",
-        "aim": 20.49,
-        "pe": 14.3,
-        "industry": "",
-        "date": "2026-12-30",
-        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612301833372962"
-      },
-      {
-        "title": "半导体设备国产化加速，龙头公司估值提升",
-        "code": "688012",
-        "name": "中微公司",
-        "org": "群益证券",
-        "rating": "增持",
-        "aim": 290.0,
-        "pe": 49.2,
-        "industry": "",
-        "date": "2026-12-30",
-        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612301833368732"
-      },
-      {
-        "title": "广深铁路，2026年Q3点评，扣非利润继续增长，分红稳健",
-        "code": "601333",
-        "name": "广深铁路",
-        "org": "太平洋",
-        "rating": "增持",
-        "aim": null,
-        "pe": 16.0,
-        "industry": "",
-        "date": "2026-12-30",
-        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612301833357144"
-      },
-      {
-        "title": "锦江酒店Q3点评：降本驱动利润高增，扩张持续",
-        "code": "600754",
-        "name": "锦江酒店",
-        "org": "太平洋",
-        "rating": "买入",
-        "aim": null,
-        "pe": 19.4,
-        "industry": "",
-        "date": "2026-12-30",
-        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612301833337887"
-      },
-      {
-        "title": "设备自研构筑扩产壁垒，高端化与全球化打开成长空间",
-        "code": "301377",
-        "name": "鼎泰高科",
-        "org": "华安证券",
-        "rating": "买入",
-        "aim": null,
-        "pe": 36.7,
-        "industry": "",
-        "date": "2026-12-30",
-        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612301833335355"
-      },
-      {
-        "title": "国内3D打印头部企业，下游应用持续拓展",
-        "code": "688433",
-        "name": "华曙高科",
-        "org": "华安证券",
-        "rating": "增持",
-        "aim": null,
-        "pe": 330.2,
-        "industry": "",
-        "date": "2026-12-30",
-        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612291833327963"
-      },
-      {
-        "title": "靶材与零部件协同发展，产能建设持续推进",
-        "code": "300666",
-        "name": "江丰电子",
-        "org": "太平洋",
-        "rating": "买入",
-        "aim": null,
-        "pe": 58.1,
-        "industry": "",
-        "date": "2026-12-29",
-        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612291833325855"
-      },
-      {
-        "title": "安克创新深度报告：充电储能筑牢基本盘，AI赋能打开全场景增长天花板",
-        "code": "300866",
-        "name": "安克创新",
-        "org": "太平洋",
-        "rating": "买入",
-        "aim": null,
-        "pe": 22.0,
-        "industry": "",
-        "date": "2026-12-29",
-        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612291833325841"
-      },
-      {
-        "title": "需求拉动业绩增长，功率产品与先进封装持续突破",
-        "code": "688396",
-        "name": "华润微",
-        "org": "太平洋",
-        "rating": "买入",
-        "aim": null,
-        "pe": 44.9,
-        "industry": "",
-        "date": "2026-12-29",
-        "url": "https://data.eastmoney.com/report/zw_stock.jshtml?infocode=AP202612291833314611"
       }
     ],
     "consensus": [
@@ -6448,26 +6463,17 @@
         "code": "000088",
         "name": "盐田港",
         "date": "2026-12-30",
-        "orgs": "南方基金",
-        "num": 4,
-        "sum": 9,
-        "way": "路演活动"
-      },
-      {
-        "code": "000088",
-        "name": "盐田港",
-        "date": "2026-12-30",
-        "orgs": "高致投资",
-        "num": 5,
-        "sum": 9,
-        "way": "路演活动"
-      },
-      {
-        "code": "000088",
-        "name": "盐田港",
-        "date": "2026-12-30",
         "orgs": "宝盈基金",
         "num": 3,
+        "sum": 9,
+        "way": "路演活动"
+      },
+      {
+        "code": "000088",
+        "name": "盐田港",
+        "date": "2026-12-30",
+        "orgs": "南方基金",
+        "num": 4,
         "sum": 9,
         "way": "路演活动"
       },
@@ -6493,17 +6499,8 @@
         "code": "000088",
         "name": "盐田港",
         "date": "2026-12-30",
-        "orgs": "海港人寿",
-        "num": 6,
-        "sum": 9,
-        "way": "路演活动"
-      },
-      {
-        "code": "000088",
-        "name": "盐田港",
-        "date": "2026-12-30",
-        "orgs": "招商证券",
-        "num": 9,
+        "orgs": "高致投资",
+        "num": 5,
         "sum": 9,
         "way": "路演活动"
       },
@@ -6520,19 +6517,28 @@
         "code": "000088",
         "name": "盐田港",
         "date": "2026-12-30",
-        "orgs": "华夏基金",
-        "num": 7,
+        "orgs": "招商证券",
+        "num": 9,
         "sum": 9,
         "way": "路演活动"
       },
       {
-        "code": "000564",
-        "name": "供销大集",
+        "code": "000088",
+        "name": "盐田港",
         "date": "2026-12-30",
-        "orgs": "南方基金管理股份有限公司",
-        "num": 2,
-        "sum": 2,
-        "way": "特定对象调研,电话会议"
+        "orgs": "海港人寿",
+        "num": 6,
+        "sum": 9,
+        "way": "路演活动"
+      },
+      {
+        "code": "000088",
+        "name": "盐田港",
+        "date": "2026-12-30",
+        "orgs": "华夏基金",
+        "num": 7,
+        "sum": 9,
+        "way": "路演活动"
       },
       {
         "code": "000564",
@@ -6544,13 +6550,13 @@
         "way": "特定对象调研,电话会议"
       },
       {
-        "code": "000603",
-        "name": "盛达资源",
+        "code": "000564",
+        "name": "供销大集",
         "date": "2026-12-30",
-        "orgs": "创金合信基金",
+        "orgs": "南方基金管理股份有限公司",
         "num": 2,
         "sum": 2,
-        "way": "特定对象调研,现场会议"
+        "way": "特定对象调研,电话会议"
       },
       {
         "code": "000603",
@@ -6558,6 +6564,15 @@
         "date": "2026-12-30",
         "orgs": "东吴证券",
         "num": 1,
+        "sum": 2,
+        "way": "特定对象调研,现场会议"
+      },
+      {
+        "code": "000603",
+        "name": "盛达资源",
+        "date": "2026-12-30",
+        "orgs": "创金合信基金",
+        "num": 2,
         "sum": 2,
         "way": "特定对象调研,现场会议"
       },
@@ -6574,8 +6589,8 @@
         "code": "001257",
         "name": "盛龙股份",
         "date": "2026-12-30",
-        "orgs": "中信证券",
-        "num": 2,
+        "orgs": "山西证券",
+        "num": 1,
         "sum": 2,
         "way": "特定对象调研,现场调研"
       },
@@ -6583,8 +6598,8 @@
         "code": "001257",
         "name": "盛龙股份",
         "date": "2026-12-30",
-        "orgs": "山西证券",
-        "num": 1,
+        "orgs": "中信证券",
+        "num": 2,
         "sum": 2,
         "way": "特定对象调研,现场调研"
       },
@@ -6601,8 +6616,17 @@
         "code": "002162",
         "name": "悦心健康",
         "date": "2026-12-30",
-        "orgs": "上海大学企业家商学院",
-        "num": 4,
+        "orgs": "金浦投资基金",
+        "num": 1,
+        "sum": 6,
+        "way": "特定对象调研,现场参观,现场会议"
+      },
+      {
+        "code": "002162",
+        "name": "悦心健康",
+        "date": "2026-12-30",
+        "orgs": "上市公司俱乐部",
+        "num": 2,
         "sum": 6,
         "way": "特定对象调研,现场参观,现场会议"
       },
@@ -6637,17 +6661,8 @@
         "code": "002162",
         "name": "悦心健康",
         "date": "2026-12-30",
-        "orgs": "金浦投资基金",
-        "num": 1,
-        "sum": 6,
-        "way": "特定对象调研,现场参观,现场会议"
-      },
-      {
-        "code": "002162",
-        "name": "悦心健康",
-        "date": "2026-12-30",
-        "orgs": "上市公司俱乐部",
-        "num": 2,
+        "orgs": "上海大学企业家商学院",
+        "num": 4,
         "sum": 6,
         "way": "特定对象调研,现场参观,现场会议"
       },
@@ -6664,38 +6679,22 @@
         "code": "002304",
         "name": "洋河股份",
         "date": "2026-12-29",
-        "orgs": "安信基金",
-        "num": 6,
+        "orgs": "博时基金",
+        "num": 4,
         "sum": 12,
         "way": "分析师会议,路演活动,现场交流"
       }
     ],
-    "asof": "2026-12-31 16:33"
+    "asof": "2027-01-01 09:34"
   },
   "yesterday_perf": {
     "ok": true,
     "rows": [
       {
-        "code": "002543",
-        "name": "万和电气",
-        "yesterday_board_count": 1,
-        "today_pct": -5.48,
-        "is_zt_today": false,
-        "lbc_today": 0
-      },
-      {
         "code": "000402",
         "name": "金 融 街",
         "yesterday_board_count": 2,
         "today_pct": -9.19,
-        "is_zt_today": false,
-        "lbc_today": 0
-      },
-      {
-        "code": "002482",
-        "name": "广田集团",
-        "yesterday_board_count": 1,
-        "today_pct": -3.94,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -6706,6 +6705,22 @@
         "today_pct": 9.99,
         "is_zt_today": true,
         "lbc_today": 3
+      },
+      {
+        "code": "002482",
+        "name": "广田集团",
+        "yesterday_board_count": 1,
+        "today_pct": -3.94,
+        "is_zt_today": false,
+        "lbc_today": 0
+      },
+      {
+        "code": "002543",
+        "name": "万和电气",
+        "yesterday_board_count": 1,
+        "today_pct": -5.48,
+        "is_zt_today": false,
+        "lbc_today": 0
       },
       {
         "code": "600665",
@@ -6732,18 +6747,18 @@
         "lbc_today": 0
       },
       {
-        "code": "002474",
-        "name": "榕基软件",
-        "yesterday_board_count": 1,
-        "today_pct": 3.16,
-        "is_zt_today": false,
-        "lbc_today": 0
-      },
-      {
         "code": "300779",
         "name": "惠城环保",
         "yesterday_board_count": 2,
         "today_pct": -5.8,
+        "is_zt_today": false,
+        "lbc_today": 0
+      },
+      {
+        "code": "002474",
+        "name": "榕基软件",
+        "yesterday_board_count": 1,
+        "today_pct": 3.16,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -6764,70 +6779,6 @@
         "lbc_today": 2
       },
       {
-        "code": "605366",
-        "name": "宏柏新材",
-        "yesterday_board_count": 1,
-        "today_pct": 5.01,
-        "is_zt_today": false,
-        "lbc_today": 0
-      },
-      {
-        "code": "002116",
-        "name": "中国海诚",
-        "yesterday_board_count": 1,
-        "today_pct": 7.19,
-        "is_zt_today": false,
-        "lbc_today": 0
-      },
-      {
-        "code": "600241",
-        "name": "时代万恒",
-        "yesterday_board_count": 1,
-        "today_pct": 6.82,
-        "is_zt_today": false,
-        "lbc_today": 0
-      },
-      {
-        "code": "000151",
-        "name": "中成股份",
-        "yesterday_board_count": 1,
-        "today_pct": 3.29,
-        "is_zt_today": false,
-        "lbc_today": 0
-      },
-      {
-        "code": "300374",
-        "name": "中铁装配",
-        "yesterday_board_count": 1,
-        "today_pct": 4.74,
-        "is_zt_today": false,
-        "lbc_today": 0
-      },
-      {
-        "code": "000717",
-        "name": "中南股份",
-        "yesterday_board_count": 1,
-        "today_pct": -5.35,
-        "is_zt_today": false,
-        "lbc_today": 0
-      },
-      {
-        "code": "603876",
-        "name": "鼎胜新材",
-        "yesterday_board_count": 1,
-        "today_pct": 1.47,
-        "is_zt_today": false,
-        "lbc_today": 0
-      },
-      {
-        "code": "601106",
-        "name": "中国一重",
-        "yesterday_board_count": 1,
-        "today_pct": -3.48,
-        "is_zt_today": false,
-        "lbc_today": 0
-      },
-      {
         "code": "603458",
         "name": "勘设股份",
         "yesterday_board_count": 1,
@@ -6836,10 +6787,26 @@
         "lbc_today": 2
       },
       {
+        "code": "000839",
+        "name": "国安股份",
+        "yesterday_board_count": 1,
+        "today_pct": 0.0,
+        "is_zt_today": false,
+        "lbc_today": 0
+      },
+      {
         "code": "002439",
         "name": "启明星辰",
         "yesterday_board_count": 2,
         "today_pct": 7.14,
+        "is_zt_today": false,
+        "lbc_today": 0
+      },
+      {
+        "code": "002105",
+        "name": "信隆健康",
+        "yesterday_board_count": 1,
+        "today_pct": -7.33,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -6852,20 +6819,20 @@
         "lbc_today": 0
       },
       {
+        "code": "301292",
+        "name": "海科新源",
+        "yesterday_board_count": 1,
+        "today_pct": -2.69,
+        "is_zt_today": false,
+        "lbc_today": 0
+      },
+      {
         "code": "001306",
         "name": "夏厦精密",
         "yesterday_board_count": 1,
         "today_pct": 4.94,
         "is_zt_today": false,
         "lbc_today": 0
-      },
-      {
-        "code": "601068",
-        "name": "龙蟠科技",
-        "yesterday_board_count": 1,
-        "today_pct": 9.92,
-        "is_zt_today": true,
-        "lbc_today": 2
       },
       {
         "code": "603906",
@@ -6900,10 +6867,34 @@
         "lbc_today": 0
       },
       {
+        "code": "002221",
+        "name": "东华能源",
+        "yesterday_board_count": 1,
+        "today_pct": -8.81,
+        "is_zt_today": false,
+        "lbc_today": 0
+      },
+      {
         "code": "000695",
         "name": "滨海能源",
         "yesterday_board_count": 1,
         "today_pct": -2.19,
+        "is_zt_today": false,
+        "lbc_today": 0
+      },
+      {
+        "code": "001257",
+        "name": "盛龙股份",
+        "yesterday_board_count": 1,
+        "today_pct": 9.98,
+        "is_zt_today": true,
+        "lbc_today": 2
+      },
+      {
+        "code": "002378",
+        "name": "章源钨业",
+        "yesterday_board_count": 1,
+        "today_pct": 2.75,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -6920,6 +6911,14 @@
         "name": "深华发Ａ",
         "yesterday_board_count": 1,
         "today_pct": 9.22,
+        "is_zt_today": false,
+        "lbc_today": 0
+      },
+      {
+        "code": "000688",
+        "name": "国城矿业",
+        "yesterday_board_count": 1,
+        "today_pct": 1.27,
         "is_zt_today": false,
         "lbc_today": 0
       },
@@ -6941,14 +6940,14 @@
       }
     ],
     "promote": {
-      "base_1to2": 25,
+      "base_1to2": 23,
       "hit_1to2": 3,
       "base_2to3": 7,
       "hit_2to3": 3
     },
     "basis": "昨日池实绩",
     "reason": "",
-    "asof": "2026-12-31 16:33"
+    "asof": "2027-01-01 09:34"
   },
   "margin_leverage": {
     "signal": {
@@ -6985,7 +6984,7 @@
   "last_month_push": "2026-12",
   "score_pool": {
     "ok": true,
-    "asof": "2026-12-31 16:32",
+    "asof": "2027-01-01 09:33",
     "universe": 77,
     "basis": "涨停梯队 + 题材热度 + 机构共识",
     "rows": [
@@ -9572,7 +9571,7 @@
     ]
   },
   "review": {
-    "asof": "2026-12-31 16:32",
+    "asof": "2027-01-01 09:33",
     "cluster": [
       {
         "name": "软件开发",
@@ -10977,7 +10976,7 @@
       "max_lb": 3,
       "boom": 64,
       "boom_rate": 48.1,
-      "rate_1to2": 12.0,
+      "rate_1to2": 13.0,
       "rate_2to3": 42.9,
       "stage": "偏暖",
       "emoji": "🌤"
@@ -10985,10 +10984,10 @@
     "expect": {
       "dir": "谨慎",
       "why": [
-        "首板晋级率 12.0%（<25%），接力效应弱",
-        "外围：纳指/标普最差 -1.02%，开盘受压",
-        "打板溢价：昨日涨停股今日均 +2.72%（33 只）",
-        "主线：软件开发19家、IT服务Ⅱ11家、汽车零部6家"
+        "首板晋级率 13.0%（<25%），接力效应弱",
+        "打板溢价：昨日涨停股今日均 +1.78%（31 只）",
+        "主线：软件开发19家、IT服务Ⅱ11家、汽车零部6家",
+        "环境闸：成交额 1.31 万亿 < 1.9 万亿 → 总仓 ≤50%"
       ],
       "watch": [
         "同有科技（计算机设 后排，龙头 中新赛克 3 板）",
@@ -12812,7 +12811,7 @@
   },
   "dip_pool": {
     "ok": false,
-    "asof": "2026-12-31 16:32",
+    "asof": "2027-01-01 09:33",
     "rows": [],
     "stat": {
       "cand": 154,
@@ -12826,7 +12825,7 @@
   "trade_date": "2026-12-31",
   "env_gate": {
     "ok": true,
-    "asof": "2026-12-31 23:35",
+    "asof": "2027-01-01 09:35",
     "amt": 13094.0,
     "amt_est": null,
     "amt_used": 13094.0,
@@ -12844,293 +12843,11 @@
     "zt_count": 77,
     "source": "东财",
     "source_note": null,
-    "closed": true,
+    "closed": false,
     "stale": false
   },
   "force_close": [],
   "gate_history": {
-    "2026-11-19": [
-      {
-        "code": "002771",
-        "name": "真视通",
-        "score": 56.6,
-        "close": 14.38,
-        "gates": {
-          "1": "warn",
-          "2": "warn",
-          "3": "warn",
-          "4": "warn",
-          "5": "warn",
-          "6": "warn"
-        }
-      },
-      {
-        "code": "603030",
-        "name": "全筑股份",
-        "score": 43.2,
-        "close": 2.34,
-        "gates": {
-          "1": "ok",
-          "2": "no",
-          "3": "warn",
-          "4": "warn",
-          "5": "warn",
-          "6": "no"
-        }
-      },
-      {
-        "code": "603324",
-        "name": "盛剑科技",
-        "score": 35.7,
-        "close": 25.19,
-        "gates": {
-          "1": "ok",
-          "2": "warn",
-          "3": "warn",
-          "4": "warn",
-          "5": "ok",
-          "6": "no"
-        }
-      },
-      {
-        "code": "002420",
-        "name": "毅昌科技",
-        "score": 32.7,
-        "close": 6.42,
-        "gates": {
-          "1": "warn",
-          "2": "no",
-          "3": "ok",
-          "4": "no",
-          "5": "ok",
-          "6": "no"
-        }
-      },
-      {
-        "code": "000711",
-        "name": "京蓝科技",
-        "score": 30.6,
-        "close": 3.83,
-        "gates": {
-          "1": "ok",
-          "2": "ok",
-          "3": "warn",
-          "4": "warn",
-          "5": "ok",
-          "6": "no"
-        }
-      },
-      {
-        "code": "002579",
-        "name": "中京电子",
-        "score": 28.6,
-        "close": 12.17,
-        "gates": {
-          "1": "ok",
-          "2": "ok",
-          "3": "warn",
-          "4": "no",
-          "5": "ok",
-          "6": "no"
-        }
-      },
-      {
-        "code": "603078",
-        "name": "江化微",
-        "score": 26.6,
-        "close": 26.86,
-        "gates": {
-          "1": "ok",
-          "2": "ok",
-          "3": "warn",
-          "4": "ok",
-          "5": "ok",
-          "6": "no"
-        }
-      },
-      {
-        "code": "600156",
-        "name": "华升股份",
-        "score": 21.7,
-        "close": 8.9,
-        "gates": {
-          "1": "ok",
-          "2": "ok",
-          "3": "warn",
-          "4": "ok",
-          "5": "warn",
-          "6": "no"
-        }
-      },
-      {
-        "code": "600520",
-        "name": "三佳科技",
-        "score": 21.0,
-        "close": 22.17,
-        "gates": {
-          "1": "ok",
-          "2": "warn",
-          "3": "warn",
-          "4": "ok",
-          "5": "ok",
-          "6": "no"
-        }
-      },
-      {
-        "code": "002165",
-        "name": "红 宝 丽",
-        "score": 20.9,
-        "close": 6.3,
-        "gates": {
-          "1": "ok",
-          "2": "warn",
-          "3": "warn",
-          "4": "ok",
-          "5": "ok",
-          "6": "no"
-        }
-      },
-      {
-        "code": "002418",
-        "name": "康盛股份",
-        "score": 20.2,
-        "close": 4.02,
-        "gates": {
-          "1": "ok",
-          "2": "warn",
-          "3": "warn",
-          "4": "ok",
-          "5": "ok",
-          "6": "no"
-        }
-      },
-      {
-        "code": "603813",
-        "name": "原尚股份",
-        "score": 20.2,
-        "close": 22.9,
-        "gates": {
-          "1": "warn",
-          "2": "no",
-          "3": "warn",
-          "4": "no",
-          "5": "ok",
-          "6": "no"
-        }
-      },
-      {
-        "code": "600619",
-        "name": "海立股份",
-        "score": 19.6,
-        "close": 15.07,
-        "gates": {
-          "1": "ok",
-          "2": "ok",
-          "3": "warn",
-          "4": "ok",
-          "5": "warn",
-          "6": "no"
-        }
-      },
-      {
-        "code": "301348",
-        "name": "蓝箭电子",
-        "score": 19.2,
-        "close": 21.66,
-        "gates": {
-          "1": "ok",
-          "2": "ok",
-          "3": "warn",
-          "4": "warn",
-          "5": "ok",
-          "6": "no"
-        }
-      },
-      {
-        "code": "605178",
-        "name": "时空科技",
-        "score": 19.2,
-        "close": 53.25,
-        "gates": {
-          "1": "ok",
-          "2": "warn",
-          "3": "no",
-          "4": "no",
-          "5": "ok",
-          "6": "no"
-        }
-      },
-      {
-        "code": "603931",
-        "name": "格林达",
-        "score": 18.7,
-        "close": 29.15,
-        "gates": {
-          "1": "ok",
-          "2": "warn",
-          "3": "warn",
-          "4": "warn",
-          "5": "ok",
-          "6": "no"
-        }
-      },
-      {
-        "code": "601616",
-        "name": "广电电气",
-        "score": 16.6,
-        "close": 3.74,
-        "gates": {
-          "1": "ok",
-          "2": "no",
-          "3": "warn",
-          "4": "warn",
-          "5": "ok",
-          "6": "no"
-        }
-      },
-      {
-        "code": "002077",
-        "name": "大港股份",
-        "score": 15.9,
-        "close": 12.11,
-        "gates": {
-          "1": "ok",
-          "2": "ok",
-          "3": "warn",
-          "4": "no",
-          "5": "ok",
-          "6": "no"
-        }
-      },
-      {
-        "code": "000656",
-        "name": "金科股份",
-        "score": 13.1,
-        "close": 1.02,
-        "gates": {
-          "1": "ok",
-          "2": "ok",
-          "3": "no",
-          "4": "no",
-          "5": "ok",
-          "6": "no"
-        }
-      },
-      {
-        "code": "603928",
-        "name": "兴业股份",
-        "score": 13.0,
-        "close": 12.38,
-        "gates": {
-          "1": "ok",
-          "2": "ok",
-          "3": "warn",
-          "4": "ok",
-          "5": "ok",
-          "6": "no"
-        }
-      }
-    ],
     "2026-11-20": [
       {
         "code": "002771",
@@ -21308,10 +21025,292 @@
           "6": "no"
         }
       }
+    ],
+    "2027-01-01": [
+      {
+        "code": "002912",
+        "name": "中新赛克",
+        "score": 50.8,
+        "close": 31.28,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "warn",
+          "4": "warn",
+          "5": "no",
+          "6": "warn"
+        }
+      },
+      {
+        "code": "601360",
+        "name": "三六零",
+        "score": 49.5,
+        "close": 11.04,
+        "gates": {
+          "1": "warn",
+          "2": "ok",
+          "3": "ok",
+          "4": "warn",
+          "5": "ok",
+          "6": "warn"
+        }
+      },
+      {
+        "code": "002987",
+        "name": "京北方",
+        "score": 47.6,
+        "close": 13.99,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "ok",
+          "4": "warn",
+          "5": "ok",
+          "6": "warn"
+        }
+      },
+      {
+        "code": "003029",
+        "name": "吉大正元",
+        "score": 46.2,
+        "close": 31.42,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "ok",
+          "4": "warn",
+          "5": "warn",
+          "6": "warn"
+        }
+      },
+      {
+        "code": "688435",
+        "name": "英方软件",
+        "score": 45.1,
+        "close": 45.6,
+        "gates": {
+          "1": "warn",
+          "2": "ok",
+          "3": "ok",
+          "4": "warn",
+          "5": "warn",
+          "6": "warn"
+        }
+      },
+      {
+        "code": "300017",
+        "name": "网宿科技",
+        "score": 43.2,
+        "close": 23.41,
+        "gates": {
+          "1": "warn",
+          "2": "ok",
+          "3": "ok",
+          "4": "ok",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "688561",
+        "name": "奇安信-U",
+        "score": 42.7,
+        "close": 47.45,
+        "gates": {
+          "1": "warn",
+          "2": "ok",
+          "3": "ok",
+          "4": "ok",
+          "5": "no",
+          "6": "no"
+        }
+      },
+      {
+        "code": "603138",
+        "name": "海量数据",
+        "score": 42.2,
+        "close": 17.41,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "warn",
+          "4": "warn",
+          "5": "warn",
+          "6": "no"
+        }
+      },
+      {
+        "code": "002212",
+        "name": "天融信",
+        "score": 41.9,
+        "close": 11.47,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "ok",
+          "4": "ok",
+          "5": "no",
+          "6": "no"
+        }
+      },
+      {
+        "code": "000938",
+        "name": "紫光股份",
+        "score": 40.4,
+        "close": 27.9,
+        "gates": {
+          "1": "warn",
+          "2": "ok",
+          "3": "warn",
+          "4": "ok",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "600850",
+        "name": "电科数字",
+        "score": 40.1,
+        "close": 18.65,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "ok",
+          "4": "warn",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "600571",
+        "name": "信雅达",
+        "score": 39.8,
+        "close": 12.79,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "ok",
+          "4": "warn",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "603039",
+        "name": "泛微网络",
+        "score": 38.3,
+        "close": 35.97,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "warn",
+          "4": "ok",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "000158",
+        "name": "常山北明",
+        "score": 37.8,
+        "close": 16.1,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "no",
+          "4": "no",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "688030",
+        "name": "山石网科",
+        "score": 37.2,
+        "close": 28.34,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "ok",
+          "4": "ok",
+          "5": "no",
+          "6": "no"
+        }
+      },
+      {
+        "code": "000948",
+        "name": "南天信息",
+        "score": 36.8,
+        "close": 16.83,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "ok",
+          "4": "warn",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "002164",
+        "name": "宁波东力",
+        "score": 36.1,
+        "close": 28.58,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "ok",
+          "4": "warn",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "300768",
+        "name": "迪普科技",
+        "score": 35.4,
+        "close": 25.13,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "ok",
+          "4": "ok",
+          "5": "no",
+          "6": "no"
+        }
+      },
+      {
+        "code": "688031",
+        "name": "星环科技-U",
+        "score": 34.4,
+        "close": 66.72,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "warn",
+          "4": "ok",
+          "5": "ok",
+          "6": "no"
+        }
+      },
+      {
+        "code": "000700",
+        "name": "模塑科技",
+        "score": 34.4,
+        "close": 20.35,
+        "gates": {
+          "1": "ok",
+          "2": "ok",
+          "3": "ok",
+          "4": "no",
+          "5": "ok",
+          "6": "no"
+        }
+      }
     ]
   },
   "gate_stats": {},
-  "last_margin_push": "2026-12-31",
+  "last_margin_push": "2027-01-01",
   "last_margin_level": "bottom",
   "bull_only": true,
   "watch_stats": {
@@ -21326,10 +21325,10 @@
   "llm_observe_day": "2026-12-29",
   "premium": {
     "首板": {
-      "n": 25,
-      "avg": 2.8,
-      "up_rate": 0.76,
-      "zt_rate": 0.12
+      "n": 23,
+      "avg": 1.55,
+      "up_rate": 0.652,
+      "zt_rate": 0.13
     },
     "2板": {
       "n": 7,
@@ -21344,28 +21343,28 @@
       "zt_rate": 0.0
     },
     "_all": {
-      "n": 33,
-      "avg": 2.72
+      "n": 31,
+      "avg": 1.78
     }
   },
   "overseas": {
     "ok": true,
-    "asof": "2026-12-31 23:35",
+    "asof": "2027-01-01 09:35",
     "indexes": {
       "道琼斯": {
-        "px": 49577.29,
-        "chg": -0.77,
-        "time": "2026-12-31 10:35:00"
+        "px": 49520.78,
+        "chg": -0.88,
+        "time": "2026-12-31 16:30:41"
       },
       "纳斯达克": {
-        "px": 24478.68,
-        "chg": -1.02,
-        "time": "2026-12-31 10:35:00"
+        "px": 24493.17,
+        "chg": -0.96,
+        "time": "2026-12-31 17:15:59"
       },
       "标普500": {
-        "px": 7272.53,
-        "chg": -0.8,
-        "time": "2026-12-31 10:35:00"
+        "px": 7265.61,
+        "chg": -0.9,
+        "time": "2026-12-31 16:30:26"
       },
       "恒生指数": {
         "px": 22773.48,
@@ -21373,8 +21372,8 @@
         "time": "2026/12/31 18:31:29"
       }
     },
-    "worst": -1.02,
-    "risk": "中"
+    "worst": -0.96,
+    "risk": "低"
   },
   "zt_archive": {
     "2026-11-06": [
@@ -34176,19 +34175,19 @@
   },
   "auction_gap": {
     "ok": true,
-    "asof": "2026-12-31 23:33",
-    "status": "estimated",
-    "note": "已过竞价窗口，量为盘中累计，仅作参考",
+    "asof": "2027-01-01 09:32",
+    "status": "available",
+    "note": "竞价量口径准确",
     "top_gap": [
       {
-        "code": "002912",
-        "name": "中新赛克",
-        "prev": 28.44,
-        "open": 31.28,
-        "gap": 9.99,
-        "price": 31.28,
-        "chg": 9.99,
-        "vol": 45997
+        "code": "688435",
+        "name": "英方软件",
+        "prev": 38.0,
+        "open": 45.6,
+        "gap": 20.0,
+        "price": 45.6,
+        "chg": 20.0,
+        "vol": 7334161
       },
       {
         "code": "003029",
@@ -34199,26 +34198,6 @@
         "price": 31.42,
         "chg": 10.01,
         "vol": 301506
-      },
-      {
-        "code": "601068",
-        "name": "中铝国际",
-        "prev": 3.93,
-        "open": 4.32,
-        "gap": 9.92,
-        "price": 4.32,
-        "chg": 9.92,
-        "vol": 102662
-      },
-      {
-        "code": "000017",
-        "name": "深中华A",
-        "prev": 4.88,
-        "open": 5.14,
-        "gap": 5.33,
-        "price": 5.37,
-        "chg": 10.04,
-        "vol": 288007
       },
       {
         "code": "001208",
@@ -34241,14 +34220,24 @@
         "vol": 17448272
       },
       {
-        "code": "002343",
-        "name": "慈文传媒",
-        "prev": 4.93,
-        "open": 5.13,
-        "gap": 4.06,
-        "price": 5.42,
-        "chg": 9.94,
-        "vol": 522020
+        "code": "688031",
+        "name": "星环科技-U",
+        "prev": 55.6,
+        "open": 57.84,
+        "gap": 4.03,
+        "price": 66.72,
+        "chg": 20.0,
+        "vol": 15847240
+      },
+      {
+        "code": "300302",
+        "name": "同有科技",
+        "prev": 20.02,
+        "open": 20.8,
+        "gap": 3.9,
+        "price": 24.02,
+        "chg": 19.98,
+        "vol": 585546
       },
       {
         "code": "300768",
@@ -34261,14 +34250,14 @@
         "vol": 675242
       },
       {
-        "code": "002212",
-        "name": "天融信",
-        "prev": 10.43,
-        "open": 10.8,
-        "gap": 3.55,
-        "price": 11.47,
-        "chg": 9.97,
-        "vol": 3936167
+        "code": "301231",
+        "name": "荣信文化",
+        "prev": 26.08,
+        "open": 26.95,
+        "gap": 3.34,
+        "price": 31.3,
+        "chg": 20.02,
+        "vol": 104946
       },
       {
         "code": "603232",
@@ -34281,36 +34270,6 @@
         "vol": 670610
       },
       {
-        "code": "002853",
-        "name": "皮阿诺",
-        "prev": 18.36,
-        "open": 18.76,
-        "gap": 2.18,
-        "price": 20.2,
-        "chg": 10.02,
-        "vol": 27464
-      },
-      {
-        "code": "002197",
-        "name": "证通电子",
-        "prev": 7.85,
-        "open": 8.01,
-        "gap": 2.04,
-        "price": 8.64,
-        "chg": 10.06,
-        "vol": 449784
-      },
-      {
-        "code": "601360",
-        "name": "三六零",
-        "prev": 10.04,
-        "open": 10.23,
-        "gap": 1.89,
-        "price": 11.04,
-        "chg": 9.96,
-        "vol": 3824651
-      },
-      {
         "code": "000547",
         "name": "航天发展",
         "prev": 9.69,
@@ -34321,27 +34280,57 @@
         "vol": 1019138
       },
       {
-        "code": "688030",
-        "name": "山石网科",
-        "prev": 23.62,
-        "open": 23.99,
-        "gap": 1.57,
-        "price": 28.34,
-        "chg": 19.98,
-        "vol": 29892046
+        "code": "603496",
+        "name": "恒为科技",
+        "prev": 21.35,
+        "open": 21.6,
+        "gap": 1.17,
+        "price": 23.49,
+        "chg": 10.02,
+        "vol": 333519
+      },
+      {
+        "code": "003040",
+        "name": "楚天龙",
+        "prev": 13.38,
+        "open": 13.53,
+        "gap": 1.12,
+        "price": 14.72,
+        "chg": 10.01,
+        "vol": 450481
+      },
+      {
+        "code": "002869",
+        "name": "金溢科技",
+        "prev": 13.3,
+        "open": 13.42,
+        "gap": 0.9,
+        "price": 14.63,
+        "chg": 10.0,
+        "vol": 66946
+      },
+      {
+        "code": "603912",
+        "name": "佳力图",
+        "prev": 5.64,
+        "open": 5.69,
+        "gap": 0.89,
+        "price": 6.2,
+        "chg": 9.93,
+        "vol": 165779
+      },
+      {
+        "code": "603063",
+        "name": "禾望电气",
+        "prev": 16.26,
+        "open": 16.38,
+        "gap": 0.74,
+        "price": 17.89,
+        "chg": 10.02,
+        "vol": 196560
       }
     ],
     "top_low": [
-      {
-        "code": "000573",
-        "name": "粤宏远Ａ",
-        "prev": 7.11,
-        "open": 6.66,
-        "gap": -6.33,
-        "price": 7.82,
-        "chg": 9.99,
-        "vol": 1947135
-      },
       {
         "code": "002164",
         "name": "宁波东力",
@@ -34353,6 +34342,16 @@
         "vol": 638379
       },
       {
+        "code": "003033",
+        "name": "征和工业",
+        "prev": 84.91,
+        "open": 83.24,
+        "gap": -1.97,
+        "price": 93.4,
+        "chg": 10.0,
+        "vol": 48557
+      },
+      {
         "code": "002048",
         "name": "宁波华翔",
         "prev": 20.78,
@@ -34361,6 +34360,16 @@
         "price": 22.86,
         "chg": 10.01,
         "vol": 497039
+      },
+      {
+        "code": "605255",
+        "name": "天普股份",
+        "prev": 29.81,
+        "open": 29.31,
+        "gap": -1.68,
+        "price": 32.79,
+        "chg": 10.0,
+        "vol": 70842
       },
       {
         "code": "001326",
@@ -34383,14 +34392,14 @@
         "vol": 1048915
       },
       {
-        "code": "600809",
-        "name": "山西汾酒",
-        "prev": 158.7,
-        "open": 157.11,
-        "gap": -1.0,
-        "price": 158.06,
-        "chg": -0.4,
-        "vol": 50777
+        "code": "603626",
+        "name": "科森科技",
+        "prev": 29.9,
+        "open": 29.58,
+        "gap": -1.07,
+        "price": 32.89,
+        "chg": 10.0,
+        "vol": 370995
       },
       {
         "code": "000776",
@@ -34411,16 +34420,6 @@
         "price": 13.38,
         "chg": 10.03,
         "vol": 4054611
-      },
-      {
-        "code": "002253",
-        "name": "川大智胜",
-        "prev": 6.75,
-        "open": 6.7,
-        "gap": -0.74,
-        "price": 7.43,
-        "chg": 10.07,
-        "vol": 117380
       },
       {
         "code": "605398",
@@ -34715,5 +34714,5 @@
     "SELL|2026-12-30|D5|000333|时间止损：持有20天仅+"
   ],
   "last_close_run": "2026-12-31T23:33:22.641987",
-  "last_intraday_run": "2026-12-31T14:31:10.735634"
+  "last_intraday_run": "2027-01-01T09:32:56.538690"
 }
